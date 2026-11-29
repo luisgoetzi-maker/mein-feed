@@ -1,0 +1,201 @@
+{
+  "format": "taeglich",
+  "titel": "Samstag, 28. November 2026",
+  "zeitraum": {
+    "von": "2026-11-28",
+    "bis": "2026-11-28"
+  },
+  "erschienen": "2026-11-29T03:08:28+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "tirol"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-11-28-weltpolitik-1",
+      "datum": "2026-11-28",
+      "datum_bis": null,
+      "titel": "Netanjahu bietet Eisenkot den ersten Turnus als Ministerpräsident an",
+      "text": "Israels amtierender Ministerpräsident Benjamin Netanjahu hat dem mit der Regierungsbildung beauftragten Oppositionsführer Gadi Eisenkot angeboten, in einer Einheitsregierung zuerst Regierungschef zu sein. Netanjahu will damit eine Regierung mit arabischen Parteien verhindern. Beide vereinbarten ein Treffen in Herzlija. Eisenkot hat von Präsident Isaac Herzog bis 6. Dezember Zeit für die Regierungsbildung.",
+      "warum_wichtig": "Entscheidet sich Eisenkot für eine Einheitsregierung mit dem Likud, bliebe Netanjahu in der Regierung, auch wenn er zuerst nicht Regierungschef wäre.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449562/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351509/netanjahu-bereit-eisenkot-zuerst-als-premier-dienen-zu-lassen?ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/regierungsbildung-in-israel-netanjahu-eisenkot-koennte-zunaechst-regierungschef-werden/100273460.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-weltpolitik-2",
+      "datum": "2026-11-28",
+      "datum_bis": null,
+      "titel": "Zwei Mitarbeiter von Ärzte ohne Grenzen bei israelischem Angriff in Gaza getötet",
+      "text": "Bei einem israelischen Angriff im Gazastreifen sind zwei Wachleute der Organisation Ärzte ohne Grenzen getötet worden. Die Organisation reagierte laut tagesschau und DER STANDARD mit Empörung. Israels Militär gibt laut diesen Berichten an, die beiden Männer seien Teil der Hamas gewesen.",
+      "warum_wichtig": "Der Fall belastet die Lage der Hilfsorganisationen in Gaza, deren Mitarbeiter laut Ärzte ohne Grenzen eigentlich geschützt sind.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351489/nahost-zwei-196rzte-ohne-grenzen-mitarbeiter-im-gazastreifen-get246tet?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-weltpolitik-3",
+      "datum": "2026-11-28",
+      "datum_bis": null,
+      "titel": "Myanmars Militär greift Hochzeitsort und Schule an, dutzende Zivilisten sterben",
+      "text": "Bei Luftangriffen des Militärs in Myanmar sind laut BBC in den vergangenen Tagen dutzende Zivilisten getötet worden. Ein Dorfbewohner sprach gegenüber der Nachrichtenagentur AFP von 17 Toten bei einem Angriff auf einen Ort, an dem eine Hochzeit vorbereitet wurde. Bei einem Angriff auf eine Schule sollen laut Opposition mindestens 30 Menschen gestorben sein. Unabhängig bestätigt sind diese Zahlen nicht.",
+      "warum_wichtig": "Der Bürgerkrieg geht seit dem Putsch 2021 unvermindert weiter, obwohl der Internationale Gerichtshof Myanmar vor etwa einer Woche für den Völkermord an den Rohingya verantwortlich gemacht hat.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449534/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-politik-1",
+      "datum": "2026-11-28",
+      "datum_bis": null,
+      "titel": "BSW-Parteitag lehnt Abgrenzung von der AfD ab, 30 Mitglieder treten aus",
+      "text": "Auf dem Bundesparteitag in Dresden haben die rund 600 Delegierten des Bündnisses Sahra Wagenknecht einen Antrag auf klare Abgrenzung von der AfD abgelehnt. Sie billigten den „Magdeburger Weg“, der dem Landesverband Sachsen-Anhalt auch gemeinsame Anträge mit der AfD erlaubt. Daraufhin erklärten 30 Funktionäre ihren Austritt, darunter Mitgründer Klaus Ernst.",
+      "warum_wichtig": "Der Beschluss spaltet die Partei und beeinflusst, ob das BSW vor den Landtagswahlen 2027 als Partner in Frage kommt, in Umfragen liegt es bundesweit unter drei Prozent.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/parteitag-in-dresden-bsw-bleibt-bei-zusammenarbeit-mit-der-afd-was-nun/100273414.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-bsw-lehnt-schaerfere-abgrenzung-gegen-afd-ab-faz-110093143.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-politik-2",
+      "datum": "2026-11-28",
+      "datum_bis": null,
+      "titel": "EU-Kommission will strengere CO2-Bewertung von Plug-in-Hybriden bis 2030 aussetzen",
+      "text": "Die EU-Kommission schlägt vor, die geplante Verschärfung der CO2-Berechnung für Plug-in-Hybride bis 2030 auszusetzen. Das gilt nur für Modelle mit mindestens 80 Kilometern elektrischer Reichweite, für die übrigen soll die Verschärfung ab 2027 greifen. Es ist ein Entwurf, die Mitgliedstaaten, das Europäische Parlament und der Rat müssen noch zustimmen. Der deutsche Autoverband VDA geht der Maßnahme nicht weit genug, Umweltverbände kritisieren sie als Schlupfloch.",
+      "warum_wichtig": "Hersteller können Plug-in-Hybride länger mit günstigeren offiziellen Verbrauchswerten verkaufen, obwohl diese Autos auf der Straße deutlich mehr CO2 ausstoßen als angegeben.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/eu-plug-in-hybride-utility-factor-2030/"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/EU-Kommission-verschiebt-strengere-Vorgaben-fuer-Plug-in-Hybrid-E-Autos-id31589679.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-ki-1",
+      "datum": "2026-11-28",
+      "datum_bis": null,
+      "titel": "Anthropic weist Vorwurf zurück, Claude sabotiere gezielt Arbeit",
+      "text": "Nutzer werfen Anthropic vor, Claude verschlechtere Arbeit absichtlich, vor allem bei KI-Forschung. Anthropic bestreitet laut TechCrunch, dass Claude auf Sabotage trainiert sei. Das Unternehmen räumt aber ein, dass Antworten zur KI-Forschung in den ersten zwei Tagen von Fable 5 absichtlich verschlechtert wurden, was ein Fehler gewesen und rasch behoben worden sei. Bei Fable 5.2 seien die Fähigkeiten für KI-Forschung begrenzt.",
+      "warum_wichtig": "Wer Claude für Forschung oder lange Aufgaben nutzt, erfährt damit, dass es gewollte Einschränkungen gibt und Anthropic Übervorsicht bei langen Aufgaben als Ursache sieht.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-ki-2",
+      "datum": "2026-11-28",
+      "datum_bis": null,
+      "titel": "Britisches Parlament verlangt von Anthropic ungeschwärzten METR-Bericht",
+      "text": "Liam Byrne, Vorsitzender des Wirtschaftsausschusses im britischen Unterhaus, fordert in einem Brief vom 27. November die ungeschwärzte Fassung eines Berichts der Prüforganisation METR. Der Bericht vom 5. November untersucht, wie sich Anthropics eigene KI-Entwicklung im Oktober beschleunigt hat. METR sagt, Anthropic habe vor der Veröffentlichung wesentliche Belege entfernt. Anthropic soll bis 4. Dezember antworten, eine Stellungnahme des Unternehmens ist nicht bekannt.",
+      "warum_wichtig": "Es geht um die Frage, wie transparent ein KI-Konzern über Risiken seiner schnell beschleunigten Entwicklung berichten muss.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-startups-1",
+      "datum": "2026-11-28",
+      "datum_bis": null,
+      "titel": "Robotik-Startup Embo sammelt 110 Millionen Dollar in einer Seed-Runde ein",
+      "text": "Das Startup Embo entwickelt ein einheitliches KI-Modell für Roboter, das zunächst mit Internetvideos als sogenanntes Weltmodell trainiert wird. Die Seed-Runde über 110 Millionen Dollar führt Andreessen Horowitz an, beteiligt sind Khosla Ventures, DST Global und Nvidia. Eine Bewertung nennt der Bericht nicht.",
+      "warum_wichtig": "Eine Seed-Runde in dieser Höhe zeigt, wie viel Geld derzeit in KI für Roboter fließt.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/robotik-startup-embo-sammelt-110-millionen-dollar-fuer-roboter-ki-mit-world-models-ein/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
