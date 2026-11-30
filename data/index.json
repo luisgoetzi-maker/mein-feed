@@ -1,7 +1,18 @@
 {
-  "aktualisiert": "2026-11-29T03:43:46+01:00",
+  "aktualisiert": "2026-11-30T03:11:03+01:00",
   "start": "2026-11-08",
   "ausgaben": [
+    {
+      "format": "taeglich",
+      "titel": "Sonntag, 29. November 2026",
+      "zeitraum": {
+        "von": "2026-11-29",
+        "bis": "2026-11-29"
+      },
+      "datei": "data/taeglich/2026-11-29.json",
+      "status": "ok",
+      "erschienen": "2026-11-30T03:08:37+01:00"
+    },
     {
       "format": "taeglich",
       "titel": "Samstag, 28. November 2026",
@@ -78,83 +89,6 @@
       "datei": "data/taeglich/2026-11-22.json",
       "status": "ok",
       "erschienen": "2026-11-23T03:08:14+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Samstag, 21. November 2026",
-      "zeitraum": {
-        "von": "2026-11-21",
-        "bis": "2026-11-21"
-      },
-      "datei": "data/taeglich/2026-11-21.json",
-      "status": "ok",
-      "erschienen": "2026-11-22T03:08:16+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Freitag, 20. November 2026",
-      "zeitraum": {
-        "von": "2026-11-20",
-        "bis": "2026-11-20"
-      },
-      "datei": "data/taeglich/2026-11-20.json",
-      "status": "ok",
-      "erschienen": "2026-11-21T03:07:48+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Donnerstag, 19. November 2026",
-      "zeitraum": {
-        "von": "2026-11-19",
-        "bis": "2026-11-19"
-      },
-      "datei": "data/taeglich/2026-11-19.json",
-      "status": "ok",
-      "erschienen": "2026-11-20T03:08:40+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Mittwoch, 18. November 2026",
-      "zeitraum": {
-        "von": "2026-11-18",
-        "bis": "2026-11-18"
-      },
-      "datei": "data/taeglich/2026-11-18.json",
-      "status": "ok",
-      "erschienen": "2026-11-19T14:46:28+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Dienstag, 17. November 2026",
-      "zeitraum": {
-        "von": "2026-11-17",
-        "bis": "2026-11-17"
-      },
-      "datei": "data/taeglich/2026-11-17.json",
-      "status": "ok",
-      "erschienen": "2026-11-18T03:08:39+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Montag, 16. November 2026",
-      "zeitraum": {
-        "von": "2026-11-16",
-        "bis": "2026-11-16"
-      },
-      "datei": "data/taeglich/2026-11-16.json",
-      "status": "ok",
-      "erschienen": "2026-11-17T03:08:11+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Sonntag, 15. November 2026",
-      "zeitraum": {
-        "von": "2026-11-15",
-        "bis": "2026-11-15"
-      },
-      "datei": "data/taeglich/2026-11-15.json",
-      "status": "ok",
-      "erschienen": "2026-11-16T03:08:10+01:00"
     },
     {
       "format": "woechentlich",

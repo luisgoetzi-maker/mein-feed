@@ -1,0 +1,256 @@
+{
+  "format": "taeglich",
+  "titel": "Sonntag, 29. November 2026",
+  "zeitraum": {
+    "von": "2026-11-29",
+    "bis": "2026-11-29"
+  },
+  "erschienen": "2026-11-30T03:08:37+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-11-29-weltpolitik-1",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Netanjahu und Eisenkot beenden Gespräch über Regierungsbildung ohne Einigung",
+      "text": "Der mit der Regierungsbildung beauftragte Oppositionschef Gadi Eisenkot und der geschäftsführende Ministerpräsident Benjamin Netanjahu haben sich am Sonntag getroffen. Netanjahu hatte am Samstag angeboten, dass Eisenkot bei einer Rotation zuerst Regierungschef wird. Laut ORF und BBC beschrieben beide Seiten das Gespräch als sachlich, es brachte aber kein konkretes Ergebnis, ein weiteres Treffen wurde abgesagt.",
+      "warum_wichtig": "Ohne Einigung bleibt offen, wer Israels nächste Regierung führt und ob eine Einheitsregierung zustande kommt.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449603/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351531/eisenkot-trifft-netanyahu-zu-gespr228ch-252ber-einheitsregierung?ref=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-weltpolitik-2",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Israel kündigt erstmals Anklage mit Todesstrafe gegen einen Palästinenser an",
+      "text": "Die israelische Militärstaatsanwaltschaft hat die Familie eines Opfers über eine geplante Anklage informiert, bei der die Todesstrafe vorgesehen ist. Der Palästinenser soll im September nahe Ramallah einen Siedler mit israelisch-französischer Staatsbürgerschaft erschossen haben. Es wäre der erste Fall seit einer Gesetzesreform, die im März beschlossen wurde und seit Mai gilt und für terroristische Morde im Westjordanland die Todesstrafe vorschreibt.",
+      "warum_wichtig": "Die Anklage ist der erste Anwendungsfall eines stark umstrittenen Gesetzes und kann international für Kritik sorgen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449626/"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-will-erstmals-palaestinenser-zum-tode-verurteilen-lassen-faz-200583539.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-weltpolitik-3",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Schweizer stimmen für gelockerte Waffenexporte und ein Böllerverbot",
+      "text": "Laut Hochrechnung des Instituts gfs.bern haben rund 54 Prozent der Stimmberechtigten die Lockerung der Regeln für Waffenexporte angenommen. Sie erlaubt Ausfuhren in 36 Partnerländer, darunter EU-Staaten, Großbritannien und die USA. Zugleich stimmten 59,8 Prozent für ein Verbot lauter Feuerwerkskörper für Privatpersonen, öffentliche Feuerwerke bleiben erlaubt.",
+      "warum_wichtig": "Die Schweiz rückt bei Rüstungsexporten von ihrer strengen Neutralitätspraxis ab, Gegner warnen vor Waffen in Kriegsgebieten.",
+      "themen": [
+        "weltpolitik",
+        "politik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449601/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351555/ne-lockerung-von-ruestungsexporten-in-der-schweiz?ref=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-politik-1",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Spanien wählt rechts: PP und Vox erreichen Mehrheit, Sánchez räumt Niederlage ein",
+      "text": "Bei der Parlamentswahl wurde die konservative Volkspartei PP unter Alberto Núñez Feijóo laut vorläufigem Ergebnis mit 132 Sitzen stärkste Kraft, die Sozialisten von Pedro Sánchez kamen auf 116 und die rechte Vox auf 52 Sitze. PP und Vox haben zusammen eine Mehrheit, nötig sind 176 von 350 Sitzen. Die Beteiligung lag laut DER STANDARD bei 78,9 Prozent. Sánchez gestand seine Niederlage ein, Feijóo muss sich nun mit Vox auf eine Zusammenarbeit einigen.",
+      "warum_wichtig": "Spanien bekommt nach acht Jahren einen Machtwechsel, und die Rechtspopulisten von Vox könnten erstmals im Land mitregieren.",
+      "themen": [
+        "politik",
+        "weltpolitik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449620/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351668/spanien-entschied-sich-fuer-die-rechtswende?ref=rss"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-rechtes-lager-aus-pp-und-vox-siegt-accg-201728153.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-politik-2",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Schwedens Zentrumspartei stützt Kristersson, Mitte-rechts-Minderheitsregierung zeichnet sich ab",
+      "text": "Die Zentrumspartei hat das Lager gewechselt und will Ministerpräsident Ulf Kristersson im Parlament unterstützen. Damit kann er voraussichtlich eine Mitte-rechts-Minderheitsregierung bilden. Die rechtspopulistischen Schwedendemokraten gehören nicht zur geplanten Koalition aus vier Parteien, wollen sich aber nicht gegen ihn stellen. Die Abstimmung im neuen Parlament steht noch aus.",
+      "warum_wichtig": "Kristerssons Verbleib im Amt wäre gesichert, und die Opposition um die Sozialdemokratin Magdalena Andersson verliert die Regierungsbildung.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449636/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351669/schwedens-premier-kristersson-sichert-sich-offenbar-verbleib-im-amt?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-politik-3",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Österreich verbietet Smart Glasses an Schulen ab dem Sommersemester 2027",
+      "text": "Bildungsminister Christoph Wiederkehr hat eine Verordnung angekündigt, die das Tragen von Smart Glasses an Schulen ab dem Sommersemester 2027 verbietet. Ausgenommen sind medizinische Sehhilfen und Assistenzgeräte für Menschen mit Behinderungen.",
+      "warum_wichtig": "Schülerinnen und Schüler dürfen Brillen mit eingebauter Kamera bald nicht mehr in den Unterricht mitbringen.",
+      "themen": [
+        "politik",
+        "ki"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351537/smart-glasses-werden-ab-sommersemester-an-schulen-verboten?ref=rss"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Oesterrreich-verbietet-Smart-Glasses-in-Schulen-11541876.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-ki-1",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Google stoppt Bau eines KI-Rechenzentrums in Belgien nach Streit um Genehmigung",
+      "text": "Google hat den Bau seines Rechenzentrums in der belgischen Region Wallonien gestoppt. Die Regionalbehörden werfen dem Konzern illegale Bauarbeiten vor, es gibt einen Streit um die Genehmigung. Laut BBC wächst weltweit der Widerstand gegen Rechenzentren wegen Umweltbedenken.",
+      "warum_wichtig": "Genehmigungsstreit und Umweltkritik können den Ausbau von KI-Rechenzentren in Europa verzögern.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-wirtschaft-1",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Opec plus einigt sich nicht auf Fördermengen für 2027",
+      "text": "Die Opec plus hat sich bei ihrem Treffen am Sonntag nicht auf Fördermengen für 2027 geeinigt. Die Allianz wollte die Mengen erstmals anhand der möglichen Kapazitäten der Mitgliedsländer festlegen, die Verhandlungen darüber scheiterten laut n-tv. Für das erste Quartal sollen die Förderziele laut Handelsblatt unverändert bleiben, das nächste Gespräch könnte erst im Juni stattfinden.",
+      "warum_wichtig": "Ohne klare Mengen für 2027 bleibt der Ölpreis anfälliger für Schwankungen, besonders wenn die Preise weiter fallen.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Opec-erzielt-keine-Einigung-ueber-Foerdermengen-fuer-2027-id31591720.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/oel-opec-plus-will-foerderziele-im-ersten-quartal-unveraendert-lassen/100273527.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-tirol-1",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Land Tirol verlangt von der privaten Universität UMIT einen Sanierungsplan",
+      "text": "Die Tiroler Landesregierung zieht bei der finanziell angeschlagenen privaten Landesuniversität UMIT die Notbremse. Die Universität muss einen Sanierungsplan vorlegen, zusätzliches Geld gibt es laut Tiroler Tageszeitung nicht. Im Frühjahr fällt die Entscheidung über die Zukunft der Hochschule.",
+      "warum_wichtig": "Für Studierende und Beschäftigte der UMIT steht fest, dass das Land nicht weiter einspringt und im Frühjahr über den Fortbestand entscheidet.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948014/geduld-endgueltig-zu-ende-land-zieht-bei-der-privatuni-umit-notbremse"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-startups-1",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Indisches KI-Startup Rocket stellt den Betrieb zum 31. Dezember ein",
+      "text": "Rocket, ein indischer Konkurrent von Lovable und Replit für KI-gestütztes Programmieren, schließt Ende Dezember. Investoren hatten eine geplante Finanzierungsrunde von 40 bis 50 Millionen Dollar abgesagt, dem Unternehmen blieb nur noch Geld für wenige Monate. Rocket hatte laut TechCrunch zuvor 15 Millionen Dollar in einer Seed-Runde unter Führung von Salesforce Ventures eingesammelt. Nutzer sollen ihren Code und ihre Daten bis dahin herunterladen.",
+      "warum_wichtig": "Die Pleite zeigt, dass auch Startups in der gefragten Nische der KI-Programmierwerkzeuge ohne frisches Kapital rasch scheitern können.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
