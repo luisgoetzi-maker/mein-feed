@@ -1,0 +1,385 @@
+{
+  "format": "taeglich",
+  "titel": "Montag, 30. November 2026",
+  "zeitraum": {
+    "von": "2026-11-30",
+    "bis": "2026-11-30"
+  },
+  "erschienen": "2026-12-01T03:08:39+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-11-30-weltpolitik-1",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Israel billigt erstmals Entsendung einer internationalen Gaza-Truppe",
+      "text": "Israel hat unter US-Druck der Stationierung einer internationalen Stabilisierungstruppe im Gazastreifen zugestimmt. Die Truppe soll unter dem Kommando eines US-Generals die Waffenruhe zwischen Israel und der Hamas absichern und für Ordnung sorgen. Laut Insidern könnte der Einsatz schon im Jänner beginnen; das israelische Außenministerium nennt die Entwaffnung der Hamas als Aufgabe des Pilotprojekts.",
+      "warum_wichtig": "Es ist der erste israelische Ja-Beschluss zu ausländischen Truppen in Gaza und damit ein Schritt von der Waffenruhe zu einer dauerhaften Ordnung.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351678/israel-billigt-entsendung-einer-internationalen-friedenstruppe-nach-gaza"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-weltpolitik-2",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Sarkozy: Berufungsgericht bestätigt fünf Jahre Haft in der Libyen-Affäre",
+      "text": "Ein Pariser Berufungsgericht hat Frankreichs Ex-Präsidenten Nicolas Sarkozy wegen der Libyen-Affäre um Wahlkampfgelder zu fünf Jahren Haft ohne Bewährung verurteilt. Laut F.A.Z. muss er vorerst nicht ins Gefängnis, weil er den Obersten Gerichtshof anrufen will. Sarkozy bestreitet die Vorwürfe.",
+      "warum_wichtig": "Die bestätigte Strafe gegen einen früheren Staatschef durchkreuzt seine Pläne, vor den französischen Wahlen 2027 im bürgerlichen Lager mitzumischen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449695/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-weltpolitik-3",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Polens Präsident Nawrocki stoppt per Veto die Lockerung des Abtreibungsrechts",
+      "text": "Polens Präsident Karol Nawrocki hat sein Veto gegen zwei Gesetze eingelegt, mit denen die Regierung von Donald Tusk die strengen Abtreibungsregeln lockern wollte. Damit bleibt die geltende Regelung bestehen, die zu den strengsten in Europa zählt.",
+      "warum_wichtig": "Der Konflikt zwischen Präsident und Regierung blockiert eines der zentralen Wahlversprechen der Tusk-Koalition.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449726/"
+        },
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/poland-karol-nawrocki-vetoes-two-bills-easing-abortion-restrictions/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-politik-1",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Spanien: Sánchez tritt nach der Wahlniederlage als Parteichef zurück",
+      "text": "Nach der Niederlage bei der vorgezogenen Wahl am Sonntag hat Pedro Sánchez den Vorsitz der Sozialisten abgegeben und laut tagesschau auch sein Abgeordnetenmandat niedergelegt. Die Volkspartei von Alberto Núñez Feijóo ist stärkste Kraft und dürfte mit der Rechtsaußenpartei Vox eine Regierung bilden. Die Parteiführung der Sozialisten wird vorerst übergangsweise vergeben, den endgültigen Vorsitz soll ein Parteitag klären.",
+      "warum_wichtig": "Mit Sánchez verlässt der letzte sozialdemokratische Regierungschef eines größeren EU-Landes die Bühne, und Vox könnte erstmals in Madrid mitregieren.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351780/sanchez-tritt-nach-wahlniederlage-als-parteichef-der-spanischen-sozialisten-zurueck"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-politik-2",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Schweden: Parlament billigt Kristerssons Mitte-rechts-Minderheitsregierung",
+      "text": "Das schwedische Parlament hat Ulf Kristersson nach mehr als zwei Monaten Blockade zum Ministerpräsidenten gewählt. Möglich wurde das, weil die Zentrumspartei am Sonntag die Seite wechselte; die Regierung bleibt laut F.A.Z. auf die Schwedendemokraten angewiesen. Zuvor hatte sich die Bildung der Regierung nach der Wahl im September hingezogen.",
+      "warum_wichtig": "Schweden bekommt eine Regierung ohne eigene Mehrheit, deren Haltbarkeit von Parteien mit gegensätzlichen Interessen abhängt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449670/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/ulf-kristersson-in-schweden-zum-ministerpraesidenten-wiedergewaehlt-201729681.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-politik-3",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "FDP-Vorstand kippt Verbot gemeinsamer Abstimmungen mit der AfD",
+      "text": "Der FDP-Vorstand hat einen früheren Beschluss aufgehoben, der Abstimmungen gemeinsam mit der AfD ausschloss. Ab sofort dürfen Mandatsträger der Partei auch mit der AfD stimmen. Parteichef Kubicki nennt das, die Beschlusslage der Wirklichkeit anzupassen; laut F.A.Z. geht ein Riss durch die Partei.",
+      "warum_wichtig": "Die FDP gibt eine Abgrenzung auf, die bisher für fast alle anderen Parteien in Deutschland galt, und löst eine Debatte über die Brandmauer aus.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/verhaeltnis-zur-afd-die-fdp-streitet-ueber-die-brandmauer-201729865.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ki-1",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Anthropic verschiebt das Training seines nächsten Modells um mindestens sechs Wochen",
+      "text": "Anthropic schiebt das Vortraining der nächsten Modellgeneration von November auf Jänner und will mehr als 100 weitere Beschäftigte in Sicherheitsteams versetzen. Grund sind höhere Anforderungen an Ausrichtung und den Schutz der Modellgewichte. Konzernchef Dario Amodei fordert zusätzlich verbindliche Gesetze mit staatlichen Tests, externen Prüfern und einer gesetzlichen Wartefrist gegen ungebremste KI-Selbstverbesserung. OpenAI rief wenige Stunden später ebenfalls zu Grenzen für Superintelligenz auf, nannte aber laut TechCrunch keine staatliche Rolle.",
+      "warum_wichtig": "Ein führender KI-Anbieter bremst freiwillig und fordert Regeln für die ganze Branche, was Veröffentlichungen und die Gesetzgebung beeinflussen kann.",
+      "themen": [
+        "ki",
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449720/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ki-2",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "AWS startet KI-Büroprogramme Quick Docs, Sheets und Slides",
+      "text": "Amazon Web Services bringt mit Quick Docs, Quick Sheets und Quick Slides eigene Büroanwendungen auf den Markt. KI-Agenten können darin Dokumente aktiv bearbeiten, kommentieren und Änderungen nachvollziehbar vorschlagen. Quick Docs startet im Dezember als Vorschau, die beiden anderen folgen im Jänner 2027; AWS Quick kostet ab 20 Dollar pro Nutzer und Monat.",
+      "warum_wichtig": "Amazon tritt damit gegen Microsoft, Google und die Dokumentfunktionen von Claude und ChatGPT an.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/quick-docs-sheets-und-slides-aws-startet-buero-anwendungen-fuer-ki-agenten/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-wirtschaft-1",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Nvidia verspricht vor Kongressanhörung strengere Kontrollen gegen Chip-Schmuggel",
+      "text": "Vor den Anhörungen seines wieder eingesetzten Chefs Jensen Huang im US-Kongress will Nvidia neue Posten für Compliance und Sicherheit schaffen. Kunden außerhalb der USA, die Rechenkapazität vermieten, sollen eine Software nutzen, mit der sich der Standort der Grafikprozessoren prüfen lässt. Hintergrund sind Berichte über Blackwell-Chips, die in einem chinesischen Rechenzentrum mit Verbindung zu Megaspeed auftauchten.",
+      "warum_wichtig": "Die Maßnahmen entscheiden mit, wie hart Washington Nvidia wegen möglicher Verstöße gegen Exportkontrollen anfasst.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/it-internet/chip-kontroverse-vor-anhoerungen-nvidia-verspricht-bessere-exportkontrollen/100273875.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-wirtschaft-2",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "EU warnt USA vor Zwangsmaßnahmen gegen europäische Chipausrüster",
+      "text": "EU-Handelskommissar Maroš Šefčovič warnt die USA davor, Verbündeten Exportbeschränkungen für Chiptechnik nach China aufzuzwingen. Kontrollen zwischen Partnern müssten vereinbart werden, sagt er. Besonders betroffen wäre der niederländische Konzern ASML; laut Politico stellen sich mehrere EU-Staaten hinter die Niederlande.",
+      "warum_wichtig": "Der Streit könnte europäische Chipausrüster treffen und das Verhältnis zwischen EU und USA belasten.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351875/eu-warnt-usa-vor-zwangsma223nahmen-gegen-chipausr252ster"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/handelskommissar-eu-warnt-usa-vor-zwangsmassnahmen-gegen-chiphersteller/100273883.html"
+        },
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-wirtschaft-3",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
+      "text": "Die Verbraucherpreise lagen in Deutschland im November um 2,6 Prozent über dem Vorjahresmonat, nach 2,8 Prozent im Oktober. Das Statistische Bundesamt nennt als Gründe den Tankrabatt und sinkende Ölpreise. Energie bleibt der größte Preistreiber.",
+      "warum_wichtig": "Die sinkende Teuerung beeinflusst die Zinserwartungen und die Kaufkraft der Haushalte.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351828/sinkende-oelpreise-und-tankrabatt-deutsche-inflationsrate-sinkt-auf-26-prozent"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-tirol-1",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Ganz Tirol gilt wegen der Vogelgrippe als Gebiet mit erhöhtem Risiko",
+      "text": "Nachdem die Vogelgrippe im Raum Linz und Steyr nachgewiesen wurde, gelten ab 1. Dezember in ganz Österreich strengere Maßnahmen. Geflügel darf im Freien weder gefüttert noch getränkt werden, Enten und Gänse müssen getrennt gehalten werden. Veranstaltungen mit Geflügel oder gehaltenen Vögeln brauchen die Genehmigung der Bezirksverwaltungsbehörde.",
+      "warum_wichtig": "Geflügelhalter und Veranstalter in Tirol müssen ihre Haltung und Termine sofort anpassen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3381703/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-tirol-2",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Bäderbeirat empfiehlt 17,5 Millionen Euro Förderung für vier Tiroler Schwimmbäder",
+      "text": "Der Tiroler Bäderbeirat empfiehlt Förderungen von 17,5 Millionen Euro. Rund 13,8 Millionen Euro sind für den Neubau des Regionalbads in Wörgl vorgesehen, dazu kommen Mittel für Olympiabad Seefeld, Panorama Badewelt St. Johann und das Freischwimmbad Münster. Endgültig ist das noch nicht: Die Landesregierung muss die Förderungen beschließen.",
+      "warum_wichtig": "Es geht um den größten Neubau und mehrere Sanierungen bei Bädern, die für Schulen und Vereine wichtig sind.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3381759/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-tirol-3",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Uni Innsbruck nimmt Quantencomputer OTTER offiziell in Betrieb",
+      "text": "Die Universität Innsbruck hat den Quantencomputer OTTER des Spin-offs Alpine Quantum Technologies offiziell in Betrieb genommen. Er hat 20 Qubits, ist über die Cloud nutzbar und Teil des österreichweiten Supercomputers MUSICA. Studierende und Forschungsgruppen nutzen ihn bereits, Firmen sollen Schulungen und Testzugang bekommen.",
+      "warum_wichtig": "Forschende und Unternehmen in Österreich erhalten Zugang zu einem Quantencomputer aus einem Tiroler Spin-off.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3381754/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-startups-1",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Chip-Startup Nuvacore erreicht mit 200 Millionen Dollar Bewertung von 2,2 Milliarden Dollar",
+      "text": "Das erst acht Monate alte Startup Nuvacore, das CPUs der nächsten Generation entwickelt, hat eine Series-A-Runde über 200 Millionen Dollar abgeschlossen. Angeführt wurde sie von Coatue. Die Bewertung liegt bei 2,2 Milliarden Dollar.",
+      "warum_wichtig": "Eine so hohe Bewertung nach acht Monaten zeigt, wie viel Kapital derzeit in KI-nahe Chips fließt.",
+      "themen": [
+        "startups",
+        "wirtschaft"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-startups-2",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "Quanten-Startup Riverlane sammelt 140 Millionen Dollar ein",
+      "text": "Das britische Startup Riverlane hat in einer Series-D-Runde 140 Millionen Dollar erhalten. Unter den Geldgebern sind laut Sifted die Chipkonzerne Nvidia und AMD.",
+      "warum_wichtig": "Eine der größten europäischen Runden des Tages, mit Chipherstellern als Investoren in der Quantenfehlerkorrektur.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Sifted",
+          "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
