@@ -1,0 +1,1490 @@
+{
+  "format": "monatlich",
+  "titel": "November 2026 (ab 8. November)",
+  "zeitraum": {
+    "von": "2026-11-01",
+    "bis": "2026-11-30"
+  },
+  "erschienen": "2026-12-01T04:08:34+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-11-weltpolitik-1",
+      "datum": "2026-11-09",
+      "datum_bis": "2026-11-27",
+      "titel": "Iran-Krieg: Trump erklärt ihn für vorüber, doch Angriffe auf Tanker und Golfstaaten gehen weiter",
+      "text": "Präsident Trump erklärte am 9. November den Krieg gegen den Iran militärisch für effektiv vorüber, die Seeblockade blieb bestehen. In der Straße von Hormus wurden danach laut ORF mehrere Tanker beschädigt, und der Iran griff nach eigenen Angaben Kuwait und Bahrain an. Die USA verlegten einen dritten Flugzeugträger in die Region, und der US-Senat lehnte am 19. November mit 51 zu 48 Stimmen eine Resolution ab, die Trump zur Zustimmung des Kongresses verpflichtet hätte. Bei einem Drohnenangriff in Kuwait starben zwei italienische Techniker, Italien macht den Iran verantwortlich, Teheran weist das laut tagesschau zurück.",
+      "warum_wichtig": "Der Krieg kostete die USA laut ORF und DER STANDARD bis Mitte November mehr als 48 Milliarden Dollar, und die Schifffahrt am Golf bleibt gefährdet.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/nach-den-midterms-trump-iran-krieg-ist-militaerisch-effektiv-vorueber/100268567.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3448401/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000350157/us-senat-keine-mehrheit-fuer-resolution-gegen-trumps-iran-kurs"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/iran-revolutionsgarde-angriff-bahrain-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351276/zwei-italienische-techniker-bei-drohnenangriff-im-kuwait-get246tet?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-weltpolitik-2",
+      "datum": "2026-11-09",
+      "datum_bis": "2026-11-27",
+      "titel": "Ukraine-Krieg: Europa verhandelt mit, Angriffe nehmen zu, Waffenruhe im Schwarzen Meer vorgeschlagen",
+      "text": "Russland und die Ukraine verhandelten Anfang November in Abu Dhabi erstmals seit acht Monaten direkt und einigten sich auf einen Gefangenenaustausch. Europäische Unterhändler beraten seit dem 16. November mit Kiew und den USA, der Kreml widerspricht einer europäischen Teilnahme. Die Ukraine zerstörte am 17. November einen Hauptbogen der Krim-Brücke, Russland griff in der Nacht auf den 20. November Kiew mit mehr als 110 Raketen und über 400 Drohnen an, laut Bürgermeister Klitschko starben sieben Menschen. Ende November bot Kiew eine Waffenruhe im Schwarzen Meer an, Präsident Selenskyj sagte der BBC, die jüngste Runde in Abu Dhabi habe keine erkennbaren Fortschritte gebracht, die nächste soll im Dezember folgen.",
+      "warum_wichtig": "Ein Ende des Krieges ist nicht in Sicht, obwohl Europa erstmals direkt mitverhandelt.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/ukraine-russland-verhandlungen-abu-dhabi-104.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3447982/"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3448395/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000349438/eu-partner-wollen-gespraeche-mit-russland-zur-ukraine-nach-europa-holen"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449483/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-weltpolitik-3",
+      "datum": "2026-11-15",
+      "datum_bis": "2026-11-25",
+      "titel": "Russland und Europa: Grenzschließung, Sabotage und abgestürzte Marschflugkörper",
+      "text": "Estland schließt ab 1. Dezember seine drei Grenzübergänge zu Russland, nachdem laut Geheimdienst der russische Militärgeheimdienst GRU einen Brandanschlag auf einen Drohnenhersteller bei Tallinn angeordnet hatte. Am 20. November stürzten laut Polen drei russische Flugobjekte, darunter ein Marschflugkörper, im Südosten des Landes ab, Warschau bereitet an der Grenze zur Ukraine eine Flugverbotszone vor. Dänemark wies einen russischen Verteidigungsattaché wegen eines mutmaßlich vom Geheimdienst gesteuerten Anschlagsplans aus. Am 21. November geriet der russische Frachter Sparta 2 nach einem Drohnenangriff in Brand, Finnland vermutet laut Handelsblatt die Ukraine dahinter.",
+      "warum_wichtig": "Die Vorfälle zeigen, wie nah der Krieg an NATO-Staaten heranrückt.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-geschlossen-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/daenemark-attentatsversuch-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ostsee-russisches-frachtschiff-nach-drohnenangriff-vor-finnland-in-brand/100271784.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/marschflugkoerper-in-polen-russland-leugnet-urheberschaft-accg-201715509.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-weltpolitik-4",
+      "datum": "2026-11-08",
+      "datum_bis": "2026-11-30",
+      "titel": "Israel: Gaza-Offensive, Streit um die Regierungsbildung und Zustimmung zu einer internationalen Truppe",
+      "text": "Israel startete Mitte November erstmals seit der Waffenruhe von 2025 wieder eine Bodenoffensive im Zentrum des Gazastreifens, die Hamas sprach von einem Bruch der Waffenruhe. Am 30. November stimmte Israel unter US-Druck der Stationierung einer internationalen Stabilisierungstruppe unter US-Kommando zu, der Einsatz könnte laut Insidern schon im Jänner beginnen. Politisch beauftragte Präsident Herzog den Oppositionsführer Gadi Eisenkot mit der Regierungsbildung, Ministerpräsident Netanjahu bot ihm eine Rotation mit Eisenkot als erstem Regierungschef an. Ihr Treffen am 29. November brachte laut ORF und BBC kein konkretes Ergebnis.",
+      "warum_wichtig": "Ob die Waffenruhe im Gazastreifen hält und wer Israel künftig regiert, ist weiter offen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-gaza-bodenoffensive-104.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000349917/israelische-panzer-r252cken-im-gazastreifen-vor-hamas-spricht-von-eskalation"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351678/israel-billigt-entsendung-einer-internationalen-friedenstruppe-nach-gaza"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3447618/"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449603/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-weltpolitik-5",
+      "datum": "2026-11-09",
+      "datum_bis": "2026-11-12",
+      "titel": "USA nach den Midterms: Republikaner wählen Jordan zum Minderheitsführer, Demokraten wachsen im Senat",
+      "text": "Nach der Wahlniederlage wählten die Republikaner im Repräsentantenhaus Jim Jordan zum Minderheitsführer. Im Senat gewann der Demokrat Scott Colom in Mississippi, die Demokraten kommen ab Jänner laut tagesschau auf 55 von 100 Sitzen. Der republikanische Abgeordnete Thomas Massie beantragte ein Amtsenthebungsverfahren gegen Verteidigungsminister Pete Hegseth wegen des Iran-Kriegs. In Kalifornien lehnten die Wähler eine einmalige Vermögensteuer für Milliardäre ab.",
+      "warum_wichtig": "Die Machtverhältnisse im US-Kongress verschieben sich ab Jänner zulasten der Republikaner.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3447848/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000348618/republikaner-jordan-wird-minderheitsf252hrer-im-us-repr228sentantenhaus?ref=rss"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-amtsenthebungsverfahren-hegseth-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/demokrat-mississippi-sieg-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-milliardaerssteuer-abgelehnt-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-weltpolitik-6",
+      "datum": "2026-11-25",
+      "datum_bis": null,
+      "titel": "USA kündigen neue Zölle gegen die EU und 13 weitere Handelspartner an",
+      "text": "Das Büro des US-Handelsbeauftragten Jamieson Greer schlägt nach einer achtmonatigen Untersuchung wegen angeblicher Überkapazitäten neue Zölle vor: 15 Prozent für die EU und 20 Prozent für China, jeweils zusätzlich zu den bestehenden Abgaben. Sie könnten frühestens im Jänner in Kraft treten, vorher sind Anhörungen vorgesehen. Die EU-Kommission weist die Begründung entschieden zurück.",
+      "warum_wichtig": "Die Zölle würden den Handel zwischen den USA und der EU im neuen Jahr deutlich belasten.",
+      "themen": [
+        "weltpolitik",
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449253/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html"
+        },
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-rejects-donald-trump-case-for-new-tariffs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-weltpolitik-7",
+      "datum": "2026-11-19",
+      "datum_bis": null,
+      "titel": "Trump, Xi und Putin treffen sich erstmals zu dritt und veröffentlichen eine Erklärung",
+      "text": "Am Rande des APEC-Gipfels in Shenzhen sprachen die drei Staatschefs rund eineinhalb Stunden miteinander. Die gemeinsame Erklärung nennt einen Dialog über atomare Risiken, eine Reform der UNO und mehr Förderung und Lieferung von Erdölprodukten. Der Ukraine-Krieg kommt darin nicht vor, und laut ORF gibt es keine verbindlichen Zusagen.",
+      "warum_wichtig": "Es war das erste Dreiertreffen der Staatschefs, doch für den Ukraine-Krieg brachte es nichts.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3448675/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/dreiergipfel-xi-trump-putin-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-weltpolitik-8",
+      "datum": "2026-11-19",
+      "datum_bis": null,
+      "titel": "Internationaler Gerichtshof stuft Myanmars Vorgehen gegen die Rohingya als Völkermord ein",
+      "text": "Das höchste UN-Gericht in Den Haag urteilte, Myanmars Sicherheitskräfte hätten 2017 einen wesentlichen Teil der Rohingya vernichten wollen. Die Klage hatte Gambia Ende 2019 eingereicht. Myanmar bestreitet den Vorwurf und spricht von rechtmäßiger Terrorismusbekämpfung. Die Offensive trieb rund 750.000 Menschen nach Bangladesch.",
+      "warum_wichtig": "Das höchste UN-Gericht hat die Vorwürfe gegen Myanmar damit nach rund sieben Jahren rechtlich bestätigt.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/urteil-voelkermord-rohingya-myanmar-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c804wzp20ddvo"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000350028/uno-weltgericht-stellt-genozid-an-rohingya-durch-myanmar-fest"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-politik-1",
+      "datum": "2026-11-09",
+      "datum_bis": "2026-11-14",
+      "titel": "Bundespräsidentenwahl: Union nominiert Ilse Aigner, AfD schickt Thomas Berthold",
+      "text": "Kanzler Merz und die CSU-Politikerin Ilse Aigner stellten am Montag, dem 9. November, vor, dass die Union Aigner als Bundespräsidentin vorschlägt, sie wäre die erste Frau im Amt. Am Samstag nominierte die AfD den früheren Fußballweltmeister Thomas Berthold. Die Bundesversammlung wählt laut Handelsblatt am 30. Jänner den Nachfolger von Frank-Walter Steinmeier, als Favoritin gilt Aigner.",
+      "warum_wichtig": "Im Jänner wird entschieden, wer Steinmeier als deutsches Staatsoberhaupt nachfolgt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-merz-bundespraesidentin-100.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/steinmeier-nachfolge-merz-praesentiert-aigner-als-kandidatin-der-union-201665638.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000349239/afd-nominiert-ex-profi-fussballer-thomas-berthold-als-bundespraesident?ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundespraesidenten-wahl-afd-schickt-ex-fussballer-berthold-ins-rennen-um-bellevue/100269893.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-politik-2",
+      "datum": "2026-11-11",
+      "datum_bis": "2026-11-27",
+      "titel": "Deutschland: Bundestag beschließt Haushalt 2027, Koalition senkt die Stromsteuer, Streit um die Rente",
+      "text": "Der Haushaltsausschuss des Bundestags schloss Mitte November den Haushalt 2027 mit Ausgaben von 560,9 Milliarden Euro ab, zunächst ohne Senkung der Stromsteuer. Nach acht Stunden Beratung einigte sich der Koalitionsausschuss am 18. November doch auf eine Senkung der Stromsteuer auf das europäische Mindestniveau, finanziert nur für 2027, und auf einen zeitlich begrenzten Spritpreisdeckel. Der Bundestag verabschiedete den Haushalt am 27. November mit 317 gegen 260 Stimmen, das Begleitgesetz bringt auch eine Zuckersteuer auf Getränke ab 2028. Am selben Tag legte das SPD-geführte Arbeitsministerium einen Rentenentwurf vor, der laut Handelsblatt nicht mit der Koalition abgestimmt war, die Union widerspricht deutlich.",
+      "warum_wichtig": "Der Haushalt steht, doch die Rentenreform droht zum Streitpunkt der Koalition zu werden.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/haushalt-stromsteuer-wird-vorerst-nicht-gesenkt-zuckersteuer-verschoben/100267083.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/koalitionsausschuss-einigung-stromsteuer-spritpreisdeckel-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449471/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-zuckersteuer-stromsteuer-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/reformplaene-schweitzer-kuendigt-eine-der-groessten-rentenreformen-an/100273140.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-politik-3",
+      "datum": "2026-11-10",
+      "datum_bis": "2026-11-26",
+      "titel": "EU einigt sich auf Haushalt 2027, der Sondergipfel zum Finanzrahmen ab 2028 endet ohne Durchbruch",
+      "text": "Unterhändler der Mitgliedstaaten und des EU-Parlaments einigten sich auf einen Haushalt von 199,7 Milliarden Euro für 2027, nach 190 Milliarden im Jahr 2026. Ratspräsident Costa legte am 21. November einen gekürzten Entwurf für 2028 bis 2034 vor: rund 1,78 Billionen Euro und eine Digitalabgabe von 3 Prozent auf große Konzerne. Der Sondergipfel am 26. November endete vorzeitig ohne Einigung, Deutschland und die sparsamen Staaten, darunter Österreich, halten den Entwurf für zu hoch, Frankreich und Italien kritisieren die Kürzungen. Weiterverhandelt wird beim EU-Gipfel am 17. Dezember.",
+      "warum_wichtig": "Ohne Einigung bis Jahresende sinkt laut dem irischen Ratsvorsitz die Chance auf einen Beschluss im ersten Halbjahr 2027 deutlich.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000348650/einigung-auf-eu-budget-f252r-2027?ref=rss"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30946681/einigung-auf-budget-eu-kann-2027-knapp-200-milliarden-euro-ausgeben"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3448878/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000350372/streit-um-eu-budget-costa-k252rzt-und-schl228gt-digitalsteuer-vor"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449395/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-ukraine-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-politik-4",
+      "datum": "2026-11-17",
+      "datum_bis": "2026-11-26",
+      "titel": "EZB: Lagarde tritt zurück, EU-Staaten einigen sich auf Hernández de Cos als Nachfolger",
+      "text": "EZB-Präsidentin Christine Lagarde tritt vorzeitig am 7. Februar zurück. Die Staats- und Regierungschefs einigten sich beim Gipfel am 26. November einstimmig auf den Spanier Pablo Hernández de Cos, derzeit Chef der Bank für Internationalen Zahlungsausgleich. Die formelle Ernennung ist für den Gipfel im Dezember vorgesehen. Deutschland hatte zuvor den Ökonomen Markus Brunnermeier als EZB-Chefvolkswirt vorgeschlagen.",
+      "warum_wichtig": "Die Europäische Zentralbank bekommt mitten in einer Phase steigender Inflation eine neue Führung.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449372/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351104/spanier-hernandez-de-cos-soll-lagarde-als-chefin-der-eurozentralbank-abloesen?ref=rss"
+        },
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-leaders-clear-path-for-spains-pablo-hernandez-de-cos-to-lead-ecb/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-lob-fuer-nominierung-von-markus-brunnermeier-zum-chefvolkswirt/100270602.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-politik-5",
+      "datum": "2026-11-12",
+      "datum_bis": "2026-11-19",
+      "titel": "Österreich: Für Wehrdienstreform und Bundesstaatsanwaltschaft braucht die Regierung die Grünen",
+      "text": "Für zwei Vorhaben braucht die Koalition aus ÖVP, SPÖ und NEOS eine Zweidrittelmehrheit im Nationalrat. Die Wehrdienstreform sieht neun Monate Grundwehrdienst und elf Monate Zivildienst vor, der Zivildienst-Teil soll aber nicht sofort gelten, die FPÖ geht von einem Abbruch der Gespräche aus. Für die Bundesstaatsanwaltschaft legte die Koalition am 17. November einen überarbeiteten Entwurf vor, die dreiköpfige Weisungsspitze soll neun statt sechs Jahre im Amt bleiben. Die Grünen begrüßen die Änderungen, die Frage der Bestellung bleibt offen.",
+      "warum_wichtig": "Beide Vorhaben scheitern ohne die Stimmen der Grünen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3447980/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000350159/wehrpflicht-f252r-zweidrittelmehrheit-nur-noch-die-gr252nen-im-rennen"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000349621/koalition-einigt-sich-auf-bundesstaatsanwaltschaft"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41462609/regierung-einigt-sich-auf-neuen-entwurf-zur-bundesstaatsanwaltschaft"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-politik-6",
+      "datum": "2026-11-16",
+      "datum_bis": null,
+      "titel": "Fünf EU-Staaten wollen ab 2027 ein Abschiebezentrum in Ruanda betreiben",
+      "text": "Österreich, Deutschland, Dänemark, die Niederlande und Griechenland verhandeln mit Ruanda über ein Rückkehrzentrum für abgelehnte Asylwerber, das im Lauf des Jahres 2027 starten soll. Geplant ist laut ORF zunächst ein Pilotprojekt mit rund zwanzig Personen pro Land, ohne geschlossene Haft. Kanzler Stocker sprach von einem historischen Paradigmenwechsel, der Völkerrechtler Manfred Nowak hält das Vorhaben für rechtlich sehr zweifelhaft.",
+      "warum_wichtig": "Mehrere EU-Staaten planen gemeinsam ein Rückkehrzentrum in einem Drittstaat, rechtlich ist das umstritten.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3448356/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000349301/ruanda-als-partner-fuer-umstrittenen-return-hub-offiziell-bestaetigt-erste-ueberstellungen-2027-geplant"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-staaten-abschiebungen-asylbewerber-ruanda-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-politik-7",
+      "datum": "2026-11-29",
+      "datum_bis": "2026-11-30",
+      "titel": "Spanien wählt rechts, Sánchez tritt als Parteichef zurück",
+      "text": "Bei der Parlamentswahl wurde die konservative Volkspartei unter Alberto Núñez Feijóo laut vorläufigem Ergebnis mit 132 Sitzen stärkste Kraft, die Sozialisten kamen auf 116, die rechte Vox auf 52 Sitze. Volkspartei und Vox haben zusammen mehr als die nötigen 176 von 350 Sitzen. Pedro Sánchez gestand die Niederlage ein und gab den Vorsitz der Sozialisten ab, laut tagesschau legte er auch sein Abgeordnetenmandat nieder. Feijóo muss sich nun mit Vox auf eine Zusammenarbeit einigen.",
+      "warum_wichtig": "Spanien steht vor einem Regierungswechsel nach rechts.",
+      "themen": [
+        "politik",
+        "weltpolitik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449620/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351668/spanien-entschied-sich-fuer-die-rechtswende?ref=rss"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-rechtes-lager-aus-pp-und-vox-siegt-accg-201728153.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351780/sanchez-tritt-nach-wahlniederlage-als-parteichef-der-spanischen-sozialisten-zurueck"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-politik-8",
+      "datum": "2026-11-13",
+      "datum_bis": null,
+      "titel": "Bundestag beschließt umstrittene Reform der Nachrichtendienste",
+      "text": "Der Bundestag hat mit den Stimmen von CDU, CSU und SPD ein Gesetz beschlossen, das dem Bundesnachrichtendienst und dem Verfassungsschutz deutlich mehr Befugnisse gibt. Der Bundesnachrichtendienst darf demnach unter Auflagen heimlich Wohnungen betreten, etwa um Spionagesoftware zu installieren, und nach Cyberangriffen zurückhacken. Kritiker warnen vor einem Bruch mit der Trennung von Polizei und Geheimdiensten. Als Nächstes befasst sich der Bundesrat damit, eine Prüfung durch das Bundesverfassungsgericht gilt als wahrscheinlich.",
+      "warum_wichtig": "Die Geheimdienste bekommen deutlich weitreichendere Befugnisse, die vermutlich vor dem Bundesverfassungsgericht landen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Lizenz-zum-Einbruch-Bundestag-winkt-umkaempfte-Geheimdienstreform-durch-11524886.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/nachrichtendienst-reform-beschlossen-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-ki-1",
+      "datum": "2026-11-09",
+      "datum_bis": "2026-11-14",
+      "titel": "Anthropic stellt Claude Fable 5.2 und Mythos 5.2 vor, Opus 5.5 wird Standardmodell",
+      "text": "Anthropic hat am 9. November Claude Fable 5.2 und Claude Mythos 5.2 veröffentlicht, nach eigenen Angaben seine bisher stärksten Modelle für anspruchsvolle technische Aufgaben. Fable 5.2 ist für alle Nutzer verfügbar und kostet 8 Dollar je Million Eingabe-Tokens und 40 Dollar je Million Ausgabe-Tokens, bisher waren es 10 und 50 Dollar; Mythos 5.2 mit weniger Sicherheitssperren steht nur geprüften Organisationen offen. Claude Code unterstützt Fable 5.2 seit Version 2.1.321. Opus 5.5 ist laut The Decoder bei Pro, Max, Ultra und Team das Standardmodell, Anthropic empfiehlt, mit mittlerem Aufwand zu starten.",
+      "warum_wichtig": "Die stärksten Claude-Modelle sind jetzt für alle Nutzer zu einem niedrigeren Preis verfügbar.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/zurueck-an-die-ki-spitze-anthropic-stellt-claude-fable-5-2-und-mythos-5-2-vor/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-erklaert-welche-prompting-gewohnheiten-nutzer-bei-claude-opus-5-5-ablegen-sollten/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-ki-2",
+      "datum": "2026-11-10",
+      "datum_bis": "2026-11-13",
+      "titel": "Claude für Teams: Meetings, Sheets, Whiteboards und ein Plugin für die Fertigung",
+      "text": "Mit Claude Meetings nimmt Claude als sichtbarer Teilnehmer an Videocalls teil, beantwortet Fragen im Chat und legt danach Notizen und Aufgaben in claude.ai ab; es startet laut TechCrunch als Beta für Team- und Enterprise-Tarife, zunächst mit Google Meet. Dazu kommen Claude Sheets für gemeinsame Tabellen, Claude Whiteboards und Interactive Connectors, über die Partner wie Adobe und Atlassian ihre Apps in Claude einbetten. Am Freitag folgte Claude for Manufacturing, ein Plugin mit 17 Fähigkeiten und Zugriff auf Industriesoftware wie Autodesk Fusion und Oracle NetSuite.",
+      "warum_wichtig": "Claude wird damit zu einem Werkzeug für die Zusammenarbeit im Team, nicht nur für den Chat.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/claude-app-bekommt-tabellen-whiteboards-und-eingebettete-partner-apps/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/claude-for-manufacturing-anthropics-neues-plugin-macht-ki-zum-assistenten-in-der-industrieautomation/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-ki-3",
+      "datum": "2026-11-23",
+      "datum_bis": null,
+      "titel": "Anthropic startet Claude Ship: KI-Agenten prüfen, reparieren und genehmigen Code",
+      "text": "Claude Ship bündelt drei Funktionen für GitHub-Repositories. Code Review ist allgemein verfügbar, PR Steward kümmert sich in der Beta um fehlgeschlagene Tests, Merge-Konflikte und Review-Hinweise, und Claude Approvals gibt in der Beta Änderungen nach einer Regel frei, die das Team als Datei im Repository ablegt. Verfügbar ist es für Claude Team und Enterprise, Anthropic empfiehlt, die Freigabe zunächst nur im Beobachtungsmodus zu testen.",
+      "warum_wichtig": "KI-Agenten übernehmen damit auch das Prüfen und Freigeben von Code, nicht nur das Schreiben.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/claude-ship-anthropic-code-freigabe/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-ki-4",
+      "datum": "2026-11-16",
+      "datum_bis": "2026-11-28",
+      "titel": "Weitere Claude-Neuerungen: 3D-Artifacts, Artifacts als Desktop-Apps, Diagramme in Claude Code, Skills über MCP",
+      "text": "Claude kann in Artifacts jetzt mit der Technik HTML-in-Canvas aufwendige Grafiken und 3D-Effekte einbauen, man muss im Prompt ausdrücklich darum bitten. Seit dem 24. November laufen Artifacts in einer Betaversion außerdem als eigenständige Apps für macOS und Windows, mit Zugriff auf Menüleiste, Benachrichtigungen und Connectoren. Claude Code 2.1.330 bringt mit easel eine Erweiterung mit, die auf Nachfrage Diagramme zeichnet. Das Model Context Protocol, kurz MCP, wird um Skills und Hintergrundaufgaben erweitert, in Claude Code 2.1.332 gibt es dazu eine Betafunktion.",
+      "warum_wichtig": "Es sind Funktionen, die man in Claude und Claude Code direkt ausprobieren kann.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/vibecoding-slop-ade-neue-funktion-bringt-bizarre-flash-aesthetik-in-claudes-artifacts/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://www.the-decoder.de/anthropic-macht-claude-artifacts-zu-eigenstaendigen-desktop-apps-fuer-macos-und-windows/"
+        },
+        {
+          "name": "Claude Code Änderungsprotokoll",
+          "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://www.the-decoder.de/anthropic-baut-model-context-protocol-mcp-fuer-autonomere-ki-agenten-aus/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-ki-5",
+      "datum": "2026-11-10",
+      "datum_bis": "2026-11-27",
+      "titel": "Anthropic-Börsengang: Ausgabepreis 83 Dollar, Aktie schwankt stark",
+      "text": "Anthropic legte für den Börsengang an der Nasdaq unter dem Kürzel ANT den Ausgabepreis auf 83 Dollar fest, über der geplanten Spanne von 70 bis 78 Dollar. Am 19. November eröffnete die Aktie bei 111,50 Dollar und schloss bei rund 97 Dollar, je nach Quelle liegt der Erlös bei gut 81 oder 107 Milliarden Dollar, es ist der größte Börsengang der Geschichte. Am 24. November fiel die Aktie unter den Ausgabepreis, zum verkürzten Handel am Black Friday lag sie laut Handelsblatt wieder darüber.",
+      "warum_wichtig": "Mit dem Börsengang ist Anthropic ein börsennotiertes Unternehmen, dessen Kurs im Zusammenhang mit dem KI-Ausverkauf stark schwankt.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3448697/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/aktien/boersengang-anthropic-schliesst-17-prozent-im-plus-kursrueckgang-im-handelsverlauf/100270027.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Anthropic-Aktie-faellt-unter-den-Ausgabepreis-id31572716.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-anthropic-wieder-ueber-ausgabepreis/100273324.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-ki-6",
+      "datum": "2026-11-20",
+      "datum_bis": "2026-11-26",
+      "titel": "Riemannsche Vermutung: Mit Claude gefundener Beweis bestätigt und um mehr als 99 Prozent gekürzt",
+      "text": "Der bei Anthropic angestellte Mathematiker Levent Alpöge hat nach eigenen Angaben mit Claude einen Beweis der Riemannschen Vermutung gefunden, eines der berühmtesten ungelösten Probleme der Mathematik. Die Lean- und Mathlib-Community bestätigte ihn am 22. November als korrekt, der Beweiscode umfasste rund 17 Millionen Zeilen. Am 25. November stellte Luke Sernau zwei kürzere Fassungen mit etwa 113.000 und 477.000 Zeilen vor, die er mit Kollegen und Claude erarbeitet hat. Die Mathematiker Andrew Sutherland und Michael Rubinstein haben sie unabhängig maschinell geprüft und bestätigen, dass sie dieselben Aussagen beweisen.",
+      "warum_wichtig": "Eine KI hat damit nach eigenen Angaben von Anthropic bei einem der berühmtesten offenen Probleme der Mathematik geholfen, und der Beweis lässt sich vom Computer prüfen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/lean-community-bestaetigt-offiziell-den-beweis-der-riemannschen-vermutung/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Riemannsche-Vermutung-Claude-kuerzt-KI-Beweis-um-mehr-als-99-Prozent-11539145.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-ki-7",
+      "datum": "2026-11-28",
+      "datum_bis": "2026-11-30",
+      "titel": "Anthropic verschiebt das Training des nächsten Modells und weist Sabotagevorwurf zurück",
+      "text": "Anthropic schiebt das Vortraining der nächsten Modellgeneration von November auf Jänner und will mehr als 100 weitere Beschäftigte in Sicherheitsteams versetzen. Konzernchef Dario Amodei fordert zusätzlich verbindliche Gesetze mit staatlichen Tests, externen Prüfern und einer gesetzlichen Wartefrist gegen ungebremste KI-Selbstverbesserung. Zuvor hatte Anthropic den Vorwurf zurückgewiesen, Claude sei auf Sabotage von Arbeit trainiert, und eingeräumt, dass Antworten zur KI-Forschung in den ersten zwei Tagen von Fable 5 absichtlich verschlechtert wurden, das sei ein Fehler gewesen.",
+      "warum_wichtig": "Ein führender KI-Anbieter bremst die eigene Entwicklung und verlangt gesetzliche Grenzen.",
+      "themen": [
+        "ki",
+        "politik"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449720/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-ki-8",
+      "datum": "2026-11-10",
+      "datum_bis": "2026-11-21",
+      "titel": "Neue Modelle von Google, OpenAI, Alibaba und Thinking Machines",
+      "text": "Google gab Gemini 4 Carbon für zahlende Entwickler frei, ergänzte das günstige Gemini 4 Hydrogen und veröffentlichte später Gemini 4 Neon. OpenAI brachte am 17. November GPT-6.2 Astra und Sol, Astra liegt im Ranking von Artificial Analysis laut Trending Topics hinter Claude Fable 5.2 auf Platz 2 und kostet 20 Prozent weniger als der Vorgänger. Alibabas Qwen4-Max soll laut Alibaba die Kosten pro Testaufgabe um 62 Prozent senken. Thinking Machines gab Inkling 2 Mini unter der Apache-Lizenz frei, das Modell läuft lokal auf Macs mit mindestens 32 Gigabyte Arbeitsspeicher.",
+      "warum_wichtig": "Die Konkurrenz zieht bei Leistung und Preis nach, im Ranking bleibt Claude Fable 5.2 vorn.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/google-startet-gemini-4-carbon-mit-neuer-agenten-schwarm-funktion/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/google-stellt-gemini-4-hydrogen-vor-schnelles-ki-modell-fuer-den-alltag-fuer-weniger-geld/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/google-veroeffentlicht-gemini-4-neon-als-neues-frontier-modell-fuer-komplexe-aufgaben/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-bringt-gpt-6-2-astra-und-sol-mehr-leistung-bei-sinkenden-preisen/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/gpt-6-2-astra-openai-takes-second-place-behind-anthropics-fable-5-2/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/inkling-2-mini-neues-ki-modell-denkt-in-schleifen-und-laeuft-trotzdem-auf-dem-laptop/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-wirtschaft-1",
+      "datum": "2026-11-08",
+      "datum_bis": "2026-11-30",
+      "titel": "Nvidia: Huang tritt zurück und kehrt zurück, Börsenaufsicht prüft die Bilanzierung",
+      "text": "Jensen Huang räumte am 8. November eine Affäre mit einer Frau ein, die laut Financial Times und New York Times für Chinas Geheimdienst gearbeitet haben soll, und trat am 12. November als Nvidia-Chef zurück, das FBI ermittelt. Nvidia verdoppelte im Quartal Umsatz und Gewinn auf 115,8 Milliarden Dollar Umsatz, doch die Börsenaufsicht SEC prüft laut Reuters die Bilanzierung, die Aktie fiel am 20. November um 14 Prozent. Der Verwaltungsrat setzte Huang am 23. November wieder ein, die Aktie stieg um mehr als 31 Prozent, die Ratingagentur S&P erwägt eine Herabstufung. Vor Anhörungen im US-Kongress kündigte Nvidia am 30. November strengere Kontrollen gegen Chip-Schmuggel an.",
+      "warum_wichtig": "Nvidia ist der wichtigste Chip-Lieferant der KI-Branche, seine Führungskrise bewegte die ganze Börse.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-ruecktritt-100.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqn70vxp5p4no"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Nvidia-setzt-Jensen-Huang-wieder-als-CEO-ein-11534936.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-wirtschaft-2",
+      "datum": "2026-11-16",
+      "datum_bis": "2026-11-30",
+      "titel": "Chip-Exportkontrollen: USA verlangen Lizenzen weltweit, Nvidia stoppt Lieferungen nach Südostasien",
+      "text": "Das US-Handelsministerium verlangt seit 16. November Lizenzen für den Export von KI-Chips und Servern an Rechenzentren, die Rechenleistung an Firmen in China liefern könnten, auch Lieferungen nach Malaysia, Singapur, Indonesien, Thailand und Brasilien brauchen eine Lizenz. Das Ministerium setzte das Singapurer Cloud-Unternehmen Megaspeed auf eine Sperrliste, Nvidia stoppte vorerst Serverlieferungen in vier südostasiatische Länder. Präsident Trump kündigte an, US-Firmen den Bau von Rechenzentren im Ausland nicht zu erlauben, eine rechtliche Grundlage nannte er nicht. EU-Handelskommissar Maroš Šefčovič warnte die USA am 30. November davor, Verbündeten Exportbeschränkungen für Chiptechnik aufzuzwingen, besonders betroffen wäre der niederländische Konzern ASML.",
+      "warum_wichtig": "Die Regeln treffen Chipfirmen und Cloudanbieter weltweit und verschärfen den Streit zwischen den USA und ihren Verbündeten.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ki-industrie-trump-warnt-us-konzerne-vor-bau-von-ki-rechenzentren-im-ausland/100271667.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/megaspeed-us-regierung-sperrliste-100.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351875/eu-warnt-usa-vor-zwangsma223nahmen-gegen-chipausr252ster"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-wirtschaft-3",
+      "datum": "2026-11-11",
+      "datum_bis": "2026-11-27",
+      "titel": "KI-Aktien zwischen Erholung, Bärenmarkt und Kurssprung",
+      "text": "CoreWeave übertraf am 11. November die Erwartungen und hob die Jahresprognose an, die Aktie stieg um 25 Prozent. Am 20. November verlor der Nasdaq 100 dann 5,6 Prozent, in der Woche 10,4 Prozent, und lag laut Financial Times rund 20 Prozent unter dem Oktoberhoch, der S&P 500 fiel um 3,7 Prozent auf 6910 Punkte. Genannt werden Zweifel an den KI-Investitionen, hohe Bewertungen, die Nvidia-Krise und hartnäckige Inflation. Nach Huangs Rückkehr als Nvidia-Chef schloss die Nasdaq mit plus 6,5 Prozent, der S&P 500 mit plus 4,7 Prozent.",
+      "warum_wichtig": "Die Kursausschläge zeigen, wie stark die Börse derzeit an den Erwartungen an die KI hängt.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/ki-us-cloud-anbieter-coreweave-uebertrifft-erwartungen-aktie-steigt/100268896.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Wall-Street-geht-tiefrot-ins-Wochenende-id31560776.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-anthropic-102.html"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/us-techmarkt-im-freien-fall-perfekter-sturm-aus-ki-zweifeln-skandalen-und-inflationsangst/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-jones-sp-500-nasdaq-nasdaq-schliesst-nach-huang-rueckkehr-mehr-als-sechs-prozent-im-plus/100272031.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-wirtschaft-4",
+      "datum": "2026-11-10",
+      "datum_bis": "2026-11-30",
+      "titel": "Hohe Inflation: Fed und EZB steuern auf Zinserhöhungen im Dezember zu",
+      "text": "In den USA stiegen die Verbraucherpreise im Oktober um 0,4 Prozent zum Vormonat, die Rendite zweijähriger Staatsanleihen kletterte auf bis zu 4,76 Prozent, den höchsten Stand seit mehr als zwei Jahren. Fed-Gouverneur Christopher Waller sagte, im Dezember müsse eine Anhebung um 0,5 Prozentpunkte erwogen werden, EZB-Chefvolkswirt Philip Lane hält eine dritte Zinserhöhung in diesem Jahr für klug. Im Euroraum lag die Inflation im Oktober laut Eurostat bei 4,0 Prozent, dem höchsten Wert seit September 2023. In Deutschland sank sie im November auf 2,6 Prozent, nach 2,8 Prozent im Oktober.",
+      "warum_wichtig": "Höhere Leitzinsen verteuern Kredite und belasten Aktien und Anleihen.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/usa-hohe-inflation-treibt-wichtige-anleiherendite-ueber-zwei-jahres-hoch/100268295.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000348416/ezb-chefvolkswirt-stimmt-finanzm228rkte-auf-weitere-zinserh246hung-ein?ref=rss"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000349837/hoechster-stand-seit-drei-jahren-inflationsrate-in-der-eurozone-steigt-auf-4-prozent"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-wirtschaft-5",
+      "datum": "2026-11-16",
+      "datum_bis": "2026-11-19",
+      "titel": "UniCredit darf die Commerzbank übernehmen, auch der Bund stimmt zu",
+      "text": "Die EU-Kommission genehmigte die Übernahme der Commerzbank durch UniCredit am 16. November ohne Auflagen. Am 19. November einigten sich Finanzminister Klingbeil und UniCredit-Chef Orcel: UniCredit sichert den Standort Deutschland und die Rechte der Beschäftigten zu, die Commerzbank bleibt börsennotiert in Frankfurt. Der Bund verzichtet auf zwei Aufsichtsratssitze, ob er seinen Anteil von 13,3 Prozent verkauft, ließ Klingbeil offen.",
+      "warum_wichtig": "Die Übernahme ist damit von der EU-Kommission und der deutschen Regierung freigegeben.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/unicredit-bundesregierung-100.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/EU-gibt-Unicredit-gruenes-Licht-fuer-Commerzbank-Uebernahme-id31538214.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-wirtschaft-6",
+      "datum": "2026-11-23",
+      "datum_bis": "2026-11-27",
+      "titel": "Zwei Milliardenübernahmen: CrowdStrike kauft Zscaler, Uber sichert sich Delivery Hero",
+      "text": "CrowdStrike übernimmt Zscaler für rund 44 Milliarden Dollar, komplett in Aktien: Zscaler-Aktionäre erhalten 1,135 CrowdStrike-Aktien je Anteil. Uber hat sich nach Ablauf der zweiten Annahmefrist mehr als 87 Prozent von Delivery Hero gesichert, das Angebot lag bei 41,50 Euro je Aktie und das Geschäft ist bis zu 13 Milliarden Euro schwer. Um Kartellprobleme zu vermeiden, verkauft Delivery Hero sein Geschäft in 14 Ländern, darunter Österreich mit foodora, für 1,4 Milliarden Euro an den Finanzinvestor SSW Partners.",
+      "warum_wichtig": "Beide Deals brauchen noch die Zustimmung der Wettbewerbsbehörden und sind nicht vor 2027 abgeschlossen.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Mega-Deal-CrowdStrike-uebernimmt-Zscaler-11535354.html"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/crowdstrike-kauft-zscaler-43-9-milliarden-dollar/"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449462/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-wirtschaft-7",
+      "datum": "2026-11-12",
+      "datum_bis": null,
+      "titel": "Mercedes stoppt Investitionen in Deutschland, IG Metall beschließt ganztägige Warnstreiks",
+      "text": "Mercedes-Benz stoppt laut tagesschau alle weiteren Investitionen in die deutschen Standorte und prüft die Schließung von Werken. Der Konzern begründet das mit einem Gewinneinbruch im Pkw-Geschäft und will, dass die Beschäftigten länger ohne Lohnausgleich arbeiten. Die IG Metall beschloss in der Metallindustrie erstmals seit acht Jahren Warnstreiks über 24 Stunden.",
+      "warum_wichtig": "Die Autoindustrie, Deutschlands wichtigste Branche, steht unter erheblichem Druck, mit Folgen für Arbeitsplätze und Zulieferer.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-stopp-investitionen-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000349022/mercedes-benz-pr252ft-werksschlie223ungen-in-deutschland-arbeit-zu-teuer?ref=rss"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ig-metall-streiks-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-wirtschaft-8",
+      "datum": "2026-11-19",
+      "datum_bis": "2026-11-29",
+      "titel": "Strom für Rechenzentren: IEA warnt vor Netzengpässen, Google stoppt Bau in Belgien",
+      "text": "Der Stromverbrauch von Rechenzentren soll sich laut Internationaler Energieagentur bis 2030 von etwa 485 auf rund 950 Terawattstunden verdoppeln. Problematisch ist vor allem die Konzentration: In einigen Wachstumsmärkten würden geplante Rechenzentren mehr Strom brauchen, als die Netze zur Spitzenzeit liefern, Netzanschlüsse dauern vielerorts fünf bis zehn Jahre. Google stoppte den Bau seines Rechenzentrums in der belgischen Region Wallonien nach einem Streit um die Genehmigung, laut BBC wächst weltweit der Widerstand gegen Rechenzentren.",
+      "warum_wichtig": "Die Stromversorgung wird zum Engpass für den Ausbau der KI-Infrastruktur.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/iea-ki-rechenzentren-stromnetze-limit/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000349915/energieagentur-report-atomkraft-comeback-und-weltweit-steigender-kuehlbedarf"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-tirol-1",
+      "datum": "2026-11-09",
+      "datum_bis": "2026-11-10",
+      "titel": "Benko: Rechtsmittel gegen das Urteil, Liechtensteiner Gericht sichert 50 Millionen Euro aus der Stiftung",
+      "text": "Nach der Verurteilung von René Benko am Landesgericht Innsbruck zu einer Zusatzstrafe von zwei Jahren unbedingter Haft legten sein Anwalt und die Wirtschafts- und Korruptionsstaatsanwaltschaft Rechtsmittel ein. Der Oberste Gerichtshof Liechtensteins gab zudem dem Insolvenzverwalter recht und sicherte 50 Millionen Euro der Ingbe-Stiftung der Familie Benko für das Verfahren. Das Geld darf vorerst nicht an Begünstigte aus der Familie ausgeschüttet werden.",
+      "warum_wichtig": "Das Urteil ist nicht rechtskräftig, und die Gläubiger haben auf 50 Millionen Euro Zugriff.",
+      "themen": [
+        "tirol",
+        "wirtschaft"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3378770/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000348228/benko-anwalt-legt-gegen-betrugsurteil-rechtsmittel-ein?ref=rss"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000348613/benko-masseverwalter-sichert-50-mio-euro-f252r-insolvenzverfahren?ref=rss"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30946616/liechtensteiner-gericht-laesst-50-millionen-euro-aus-benko-stiftung-sichern"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-tirol-2",
+      "datum": "2026-11-09",
+      "datum_bis": "2026-11-19",
+      "titel": "Brenner-Basistunnel: Lösegeldforderung nach Cyberangriff, Arbeiter kritisieren die Sicherheit",
+      "text": "Die Brenner-Basistunnel-Gesellschaft BBT SE bestätigte nach einem Cyberangriff vom 17. Oktober, bei dem 812 Gigabyte Daten erbeutet wurden, erstmals eine Lösegeldforderung, der Baubetrieb ist laut BBT SE nicht betroffen. Nach dem sechsten tödlichen Arbeitsunfall seit Baubeginn schildern Arbeiter dem ORF Tirol anonym Zeitdruck, schlechte Belüftung und mangelhaft geprüftes Hebezeug. Die Betreiber verweisen auf ein Safety Support Team, eine neue Ombudsstelle und ein anonymes Hinweisgebersystem. Die Gewerkschaft Fillea/GBH fordert unabhängige Kontrollen.",
+      "warum_wichtig": "Am größten Bauprojekt Tirols stehen Datensicherheit und Arbeitssicherheit in der Kritik.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3378789/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000348239/brenner-basistunnel-loesegeldforderung-fuer-812-gb-gestohlene-daten?ref=rss"
+        },
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3380298/"
+        },
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3379913/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30947301/zwischen-zeitdruck-und-sicherheit-bbt-wehrt-sich-gegen-kritik"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-tirol-3",
+      "datum": "2026-11-24",
+      "datum_bis": null,
+      "titel": "Brenner-Basistunnel: Vortrieb der beiden Haupttunnelröhren abgeschlossen",
+      "text": "Die Tunnelbohrmaschine Olga ist am 24. November am Ziel durchgebrochen und hat damit den letzten maschinellen Vortrieb beim Brenner-Basistunnel beendet. Zuletzt legte sie 7,6 Kilometer zurück. Einige Querstollen und Schächte müssen noch im Sprengvortrieb ausgebrochen werden.",
+      "warum_wichtig": "Ein wichtiger Meilenstein beim Bau des längsten Eisenbahntunnels der Alpen ist erreicht.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3380829/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30947649/durchschlag-im-bbt-bohrmaschine-olga-ist-an-ihrem-ziel"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-tirol-4",
+      "datum": "2026-11-11",
+      "datum_bis": "2026-11-25",
+      "titel": "Neues Luftgütegesetz soll Tirols Lkw-Fahrverbote absichern",
+      "text": "Österreich muss bis 11. Dezember die strengere EU-Luftgüterichtlinie umsetzen, der Grenzwert für Stickstoffdioxid halbiert sich auf 20 Mikrogramm. Tirol will damit das Nachtfahrverbot und das sektorale Fahrverbot für Lkw rechtlich absichern. ÖVP, SPÖ und NEOS einigten sich Ende November auf die Novelle des Immissionsschutzgesetzes-Luft, die strengere Grenzwerte ab 2030 vorsieht, der Beschluss im Nationalrat soll im Dezember folgen. Das Urteil des Europäischen Gerichtshofs zur Klage Italiens wird bis Jahresende erwartet.",
+      "warum_wichtig": "Von dem Gesetz hängt ab, ob Tirol seine Lkw-Fahrverbote im Streit mit Italien halten kann.",
+      "themen": [
+        "tirol",
+        "politik"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3379110/"
+        },
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3381114/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30947721/einigung-auf-den-letzten-metern-regierung-zurrt-neues-ig-luft-im-bund-fest"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-tirol-5",
+      "datum": "2026-11-13",
+      "datum_bis": "2026-11-27",
+      "titel": "Verkehr: Wintereinbruch legt Tirol lahm, drei Dauerbaustellen enden",
+      "text": "Am 26. November legte starker Schneefall den Verkehr in Tirol über Stunden lahm: Auf der Brennerautobahn blieben Lkw hängen, der Westast bei Innsbruck war mehrere Stunden gesperrt, am Brenner galt ein Einreiseverbot für Lkw, und am Flughafen Innsbruck fielen Verbindungen aus. Dagegen gingen drei Baustellen zu Ende: Die Wendlinger Brücke in Kufstein ist seit 13. November nach acht Monaten Sanierung wieder in beide Richtungen offen, die Pitztalbrücke seit 25. November, und die neue Kanzelgalerie an der Reschenstraße seit 27. November.",
+      "warum_wichtig": "Pendler und Reisende hatten mit Ausfällen zu kämpfen, auf drei wichtigen Strecken ist der Verkehr wieder frei.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3381159/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30947771/unfaelle-staus-wartezeiten-wintereinbruch-sorgte-fuer-verkehrschaos-in-tirol"
+        },
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3379066/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30946789/wendlinger-bruecke-in-kufstein-nach-general-sanierung-ab-freitag-wieder-geoeffnet"
+        },
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3380588/"
+        },
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3381316/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-tirol-6",
+      "datum": "2026-11-18",
+      "datum_bis": null,
+      "titel": "Eiskanal in Igls erhält internationale Zulassung bis 2031, die Rodel-WM ist gesichert",
+      "text": "Der Internationale Rodelverband hat den für 30 Millionen Euro umgebauten Eiskanal in Igls zugelassen. Die Freigabe gilt bis zum Saisonende 2030/31 und ergänzt die Zulassung des Bob- und Skeletonverbands von Ende Oktober. Im November 2025 war die Bahn im zweiten Anlauf an der Zulassung gescheitert. Die Weltmeisterschaft im Februar 2027 ist laut ORF damit endgültig frei.",
+      "warum_wichtig": "Die Rodel-Weltmeisterschaft im Februar 2027 kann in Innsbruck stattfinden.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3380153/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-tirol-7",
+      "datum": "2026-11-21",
+      "datum_bis": null,
+      "titel": "Tiroler SPÖ wählt Philip Wohlgemuth mit 95,74 Prozent zum Spitzenkandidaten",
+      "text": "Beim außerordentlichen Parteitag in Seefeld wurde SPÖ-Tirol-Chef Philip Wohlgemuth mit 95,74 Prozent der Stimmen zum Spitzenkandidaten für die Landtagswahl 2027 gewählt. Er will eine Regierungsbeteiligung der FPÖ verhindern und die SPÖ als Juniorpartner der ÖVP in der Landesregierung halten. Ziel ist ein Plus gegenüber den 17,48 Prozent der letzten Wahl.",
+      "warum_wichtig": "Die Parteien gehen damit in Stellung für die Tiroler Landtagswahl 2027.",
+      "themen": [
+        "tirol",
+        "politik"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3380473/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000350380/spoe-tirol-waehlt-philip-wohlgemuth-zum-spitzenkandidaten"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-tirol-8",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Land Tirol verlangt von der privaten Universität UMIT einen Sanierungsplan",
+      "text": "Die Tiroler Landesregierung zieht bei der finanziell angeschlagenen privaten Landesuniversität UMIT die Notbremse. Die Universität muss einen Sanierungsplan vorlegen, zusätzliches Geld gibt es laut Tiroler Tageszeitung nicht. Im Frühjahr fällt die Entscheidung über die Zukunft der Hochschule.",
+      "warum_wichtig": "Die Zukunft der Hochschule hängt vom Sanierungsplan ab, das Land gibt kein zusätzliches Geld.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948014/geduld-endgueltig-zu-ende-land-zieht-bei-der-privatuni-umit-notbremse"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-startups-1",
+      "datum": "2026-11-17",
+      "datum_bis": null,
+      "titel": "Isomorphic Labs sammelt fünf Milliarden Dollar für KI-Medikamentenentwicklung ein",
+      "text": "Die Alphabet-Tochter Isomorphic Labs hat fünf Milliarden Dollar eingesammelt, angeführt von Greenoaks und Sequoia Capital, zusammen mit Andreessen Horowitz und Alphabet. Es ist die zweite Milliardenrunde binnen sechs Monaten, im Mai waren es 2,1 Milliarden Dollar. Ein zugelassenes Medikament gibt es bisher nicht.",
+      "warum_wichtig": "Die Runde zeigt, wie viel Geld in KI für die Medikamentenentwicklung fließt, bevor ein Produkt auf dem Markt ist.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/alphabet-tochter-isomorphic-labs-sammelt-5-milliarden-dollar-fuer-ki-medikamentenentwicklung-ein/"
+        },
+        {
+          "name": "Sifted",
+          "url": "https://sifted.eu/articles/isomorphic-labs-raises-5bn-backed-by-sequoia-and-a16z/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-startups-2",
+      "datum": "2026-11-23",
+      "datum_bis": null,
+      "titel": "KI-Agenten-Startup Sierra sammelt 1,75 Milliarden Dollar bei 30 Milliarden Dollar Bewertung ein",
+      "text": "Die Serie-F-Runde führen Greenoaks und Lightspeed an, auch Benchmark, Sequoia, GV und Tiger Global sind dabei. Die Bewertung hat sich seit dem Frühjahr verdoppelt, der laufende Jahresumsatz stieg laut Sierra innerhalb von fünf Monaten auf 400 Millionen Dollar. Das Startup von Bret Taylor und Clay Bavor baut außerdem ein Team in München auf.",
+      "warum_wichtig": "Die Runde ist die größte des Monats für ein Startup mit KI-Agenten für den Kundenservice.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/sierra-ki-agenten-finanzierung-30-milliarden/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-startups-3",
+      "datum": "2026-11-11",
+      "datum_bis": "2026-11-13",
+      "titel": "Europäische Großrunden: Fractile, Uforce, Agile Robots und Onodrim",
+      "text": "Das britische KI-Chip-Startup Fractile schloss eine Series C über 720 Millionen Dollar ab, angeführt von Thrive Capital, Founders Fund, Lightspeed und Redpoint. Das Drohnen-Startup Uforce erhält laut Sifted 700 Millionen Dollar. Das Münchner Robotik-Unternehmen Agile Robots sammelt 500 Millionen Dollar ein, angeführt von SoftBank, neu dabei sind Nvidia, Hitachi und die Telekom-Tochter T.Capital, die Bewertung liegt laut Trending Topics bei 8,5 Milliarden Dollar. Das Amsterdamer Unternehmen Onodrim holte 300 Millionen Dollar, um europäische Rüstungszulieferer zu kaufen.",
+      "warum_wichtig": "Chips, Robotik und Verteidigung ziehen in Europa Rekordsummen an.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/"
+        },
+        {
+          "name": "Sifted",
+          "url": "https://sifted.eu/articles/fractile-confirms-540m-raise-first-revealed-by-sifted/"
+        },
+        {
+          "name": "Sifted",
+          "url": "https://sifted.eu/articles/drone-startup-uforce-fundraise-uk-national-wealth-fund-scoop/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/agile-robots-500-million-softbank-nvidia/"
+        },
+        {
+          "name": "brutkasten",
+          "url": "https://brutkasten.com/artikel/13-milliarden-us-dollar-bewertung-onodrim-holt-300-millionen-us-dollar-fuer-europaeische-ruestungsplattform"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-startups-4",
+      "datum": "2026-11-13",
+      "datum_bis": "2026-11-28",
+      "titel": "LangChain sammelt 300 Millionen Dollar ein, Robotik-Startup Embo 110 Millionen Dollar",
+      "text": "LangChain, ein Anbieter von Werkzeugen für KI-Agenten, erhielt in einer Serie-C-Runde 300 Millionen Dollar, angeführt von CapitalG. Die Bewertung liegt bei drei Milliarden Dollar und damit mehr als doppelt so hoch wie vor etwa einem Jahr. Das Startup Embo entwickelt ein einheitliches KI-Modell für Roboter und sammelte in einer Seed-Runde 110 Millionen Dollar ein, angeführt von Andreessen Horowitz, beteiligt sind auch Khosla Ventures, DST Global und Nvidia.",
+      "warum_wichtig": "Investoren setzen weiter auf Werkzeuge für KI-Agenten und auf KI für Roboter.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/langchain-series-c-300-millionen-dollar/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/robotik-startup-embo-sammelt-110-millionen-dollar-fuer-roboter-ki-mit-world-models-ein/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-startups-5",
+      "datum": "2026-11-19",
+      "datum_bis": null,
+      "titel": "Deutsche Telekom investiert 100 Millionen Euro in Mistral AI",
+      "text": "Der Investmentfonds T.Capital der Deutschen Telekom beteiligt sich mit 100 Millionen Euro an der Series-D-Runde des Pariser KI-Startups Mistral. Es ist der erste Schritt zu einer Partnerschaft, die Unternehmen und Behörden in Deutschland vertrauenswürdige KI aus Europa bringen soll. Mistral hatte im September in der bisher größten europäischen Runde drei Milliarden Euro eingesammelt.",
+      "warum_wichtig": "Ein großer europäischer Konzern setzt auf eine europäische Alternative zu den US-Anbietern.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/telekom-tcapital-mistral-100-millionen/"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Telekom-steigt-bei-europaeischer-KI-Hoffnung-Mistral-ein-id31551993.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-startups-6",
+      "datum": "2026-11-16",
+      "datum_bis": "2026-11-21",
+      "titel": "Österreich: Startup-Dachfonds mit 500 Millionen Euro, US-Konzern steigt bei Bali Care ein",
+      "text": "Der österreichische Startup-Dachfonds heißt jetzt Austrian Venture and Growth Fund of Funds und soll 500 Millionen Euro mobilisieren, der Bund steuert bis zu 100 Millionen Euro bei. Die Förderbank aws startet die Ausschreibung für das Fondsmanagement, die Auswahl ist für Anfang 2027 geplant. Der US-Konzern Church und Dwight, Hersteller von Arm und Hammer, kauft für 225 Millionen Dollar 45 Prozent am Wiener Lockenpflege-Unternehmen Bali Care, das mit rund 500 Millionen Dollar bewertet wird.",
+      "warum_wichtig": "Die Szene bekommt mehr öffentliches Kapital, und ein Wiener Unternehmen findet einen großen internationalen Partner.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/startup-dachfonds-fondsmanagement-gesucht/"
+        },
+        {
+          "name": "brutkasten",
+          "url": "https://brutkasten.com/artikel/austrian-venture-growth-fund-of-funds-regierung-einigt-sich-auf-konkrete-dachfonds-umsetzung"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/bali-curls-hank-ge-church-dwight/"
+        },
+        {
+          "name": "brutkasten",
+          "url": "https://brutkasten.com/artikel/us-konzern-steigt-fuer-225-mio-dollar-bei-hank-ges-bali-care-ein"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-startups-7",
+      "datum": "2026-11-25",
+      "datum_bis": null,
+      "titel": "42 Generalstaatsanwälte wollen den Verkauf der Chats des insolventen Character.AI stoppen",
+      "text": "Character.AI hatte im Oktober Gläubigerschutz nach Chapter 11 beantragt. Nun greift ein Bündnis aus 42 US-Generalstaatsanwälten in das Verfahren ein, um den Verkauf von Nutzerdaten zu verhindern. Betroffen wären Chatverläufe von mehr als 21 Millionen US-Konten, darunter 2,1 Millionen Minderjährige. Die Auktion ist für den 1. Dezember angesetzt, das Basisgebot kommt von einer erst am 13. November gegründeten Firma.",
+      "warum_wichtig": "Es geht um die Frage, was bei einer Pleite mit den privaten Chats von Millionen Nutzern geschieht.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-startups-8",
+      "datum": "2026-11-20",
+      "datum_bis": "2026-11-29",
+      "titel": "Startup-Pleiten: Rocket aus Indien schließt zum Jahresende, Shopstory aus Niederösterreich beantragt Konkurs",
+      "text": "Rocket, ein indischer Konkurrent von Lovable und Replit für KI-gestütztes Programmieren, stellt den Betrieb zum 31. Dezember ein. Investoren hatten eine geplante Finanzierungsrunde von 40 bis 50 Millionen Dollar abgesagt, dem Unternehmen blieb nur noch Geld für wenige Monate. Das niederösterreichische Startup Shopstory mit Sitz in Wolkersdorf hat laut brutkasten einen Konkursantrag eingebracht, es hatte mehrere teils prominente Investoren gewonnen.",
+      "warum_wichtig": "Wo die nächste Finanzierungsrunde ausfällt, bleibt auch bekannten Startups nur die Schließung.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        },
+        {
+          "name": "brutkasten",
+          "url": "https://brutkasten.com/artikel/shopstory-noe-startup-mit-zahlreichen-bekannten-investoren-muss-konkursantrag-einbringen"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": [
+    {
+      "typ": "gescheitert",
+      "thema": "startups",
+      "titel": "Gescheitert und warum",
+      "eintraege": [
+        {
+          "name": "Rocket",
+          "text": "Rocket, ein indisches Startup aus Gujarat, wollte mit einer KI-Plattform für Programmieren per Spracheingabe, dem sogenannten Vibe-Coding, gegen Lovable und Replit antreten. Dann erkrankte Gründer und Chef Vishal Virani schwer, Investoren sagten eine geplante Runde über 40 bis 50 Millionen Dollar ab, und es blieb nur noch Geld für wenige Monate. Rocket sagt, ohne ihn lasse sich die nächste Plattformversion nicht entwickeln. Nach Berichten von Moneycontrol fand die Prüfung der Finanzen außerdem Abweichungen bei Umsatz und Ausgaben, was das Unternehmen bestreitet. Daraus lässt sich lernen: Ein Startup, das an einer einzigen Person hängt, und eine Finanzierung, die erst kurz vor dem Ende des Geldes kommt, sind ein hohes Risiko, und Zahlen für Investoren müssen sich belegen lassen.",
+          "quelle": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+          }
+        }
+      ]
+    }
+  ]
+}

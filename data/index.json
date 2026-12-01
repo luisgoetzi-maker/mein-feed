@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-01T03:12:08+01:00",
+  "aktualisiert": "2026-12-01T04:18:07+01:00",
   "start": "2026-11-08",
   "ausgaben": [
     {
@@ -133,6 +133,17 @@
       "datei": "data/woechentlich/2026-11-08_2026-11-14.json",
       "status": "ok",
       "erschienen": "2026-11-15T03:41:56+01:00"
+    },
+    {
+      "format": "monatlich",
+      "titel": "November 2026 (ab 8. November)",
+      "zeitraum": {
+        "von": "2026-11-01",
+        "bis": "2026-11-30"
+      },
+      "datei": "data/monatlich/2026-11.json",
+      "status": "ok",
+      "erschienen": "2026-12-01T04:08:34+01:00"
     }
   ]
 }
