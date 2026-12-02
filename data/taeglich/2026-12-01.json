@@ -1,0 +1,424 @@
+{
+  "format": "taeglich",
+  "titel": "Dienstag, 1. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-01",
+    "bis": "2026-12-01"
+  },
+  "erschienen": "2026-12-02T03:12:32+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [
+    {
+      "thema": "weltpolitik",
+      "grund": "Zwei Meldungen zur Eskalation zwischen Russland und dem Westen (Estland, Angriff auf Kiew), dazu Kims Staatsbesuch in China und der UNO-Bericht zum Libanon sind alle wichtiger als sonst übliche Tagesmeldungen."
+    }
+  ],
+  "meldungen": [
+    {
+      "id": "2026-12-01-weltpolitik-1",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Estland schließt alle Grenzübergänge zu Russland",
+      "text": "Estland hat am Dienstag alle Grenzübergänge zu Russland geschlossen. Die Regierung reagiert damit auf mutmaßlich russische Anschläge, zuletzt auf eine estnische Drohnenfabrik, und will die Maßnahme in sechs Monaten überprüfen. Nach Angaben des DER STANDARD ist nur noch der Gütertransport per Bahn möglich; Familien an der Grenze, etwa in Narva, werden dadurch getrennt.",
+      "warum_wichtig": "Ein NATO-Staat riegelt die Grenze zu Russland ab, ein deutlicher Schritt in der Eskalation zwischen Russland und dem Westen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351902/estland-schliesst-grenze-zu-russland-die-massnahme-die-familien-entzweit"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-weltpolitik-2",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Russland greift die Ukraine mit Raketen an, in Kiew sterben fünf Menschen",
+      "text": "Russland hat die Ukraine laut Präsident Selenskyj mit vier ballistischen Raketen, 36 Marschflugkörpern und bis zu 100 Drohnen angegriffen. In Kiew starben nach Angaben der Behörden fünf Menschen, 54 wurden verletzt; eine wichtige Dnipro-Brücke bei Tscherkassy wurde getroffen. Elf Krankenhäuser in Kiew stellten auf Notbetrieb um. Selenskyj verweist auf fehlende Luftabwehr und verspätete Lieferungen der Partner.",
+      "warum_wichtig": "Gezielte Schläge gegen Brücken und Verkehrswege schwächen die Versorgung der Ukraine, während Luftabwehrraketen knapp sind.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-weltpolitik-3",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Kim Jong Un reist zum ersten Staatsbesuch nach China",
+      "text": "Nordkoreas Machthaber Kim Jong Un ist von Staatschef Xi Jinping in Peking mit militärischen Ehren empfangen worden. Es ist sein erster offizieller Staatsbesuch in China; frühere Besuche waren Arbeitsbesuche. Xi sicherte laut chinesischen Staatsmedien weiter feste Unterstützung zu, beide wollen enger zusammenarbeiten. Der Besuch fällt zwei Wochen vor ein Treffen von Xi und US-Präsident Trump beim G20-Gipfel in Florida.",
+      "warum_wichtig": "Die Aufwertung Nordkoreas durch Peking verschiebt das Kräfteverhältnis vor dem G20-Treffen von Xi und Trump.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449794/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-weltpolitik-4",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "UNO-Bericht wirft Israel im Libanon Kriegsverbrechen vor",
+      "text": "Das UNO-Menschenrechtsbüro hat nach eigenen Angaben begründeten Verdacht, dass Israel seit März im Libanon Kriegsverbrechen und möglicherweise Verbrechen gegen die Menschlichkeit begangen hat. Genannt werden gezielte Angriffe auf Rettungskräfte und Journalisten sowie die Vertreibung hunderttausender Zivilisten. Auch der Hisbollah werden Kriegsverbrechen durch Angriffe auf Zivilisten im Norden Israels vorgeworfen. Israel weist den Bericht als einseitig zurück.",
+      "warum_wichtig": "Der Bericht ist rechtlich nicht bindend, könnte aber internationalen Staatsanwälten als Grundlage dienen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351961/uno-menschenrechtsb252ro-wirft-israel-im-libanon-kriegsverbrechen-vor"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-politik-1",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Deutsche Koalition einigt sich auf Kompromiss bei der Frührente",
+      "text": "Die schwarz-rote Koalition hat sich laut Regierungskreisen auf einen Kompromiss bei der abschlagsfreien Frührente nach 45 Beitragsjahren geeinigt. Sie bleibt bestehen, doch der Zeitraum vor dem regulären Rentenalter sinkt von 24 Monaten auf 18 Monate im Jahr 2035 und auf zwölf Monate ab 2047. Zeiten von Arbeitslosen- und Krankengeld zählen weiter mit. Eine Einigung auf das Gesamtpaket gibt es noch nicht, ein Gesetzentwurf soll vor Weihnachten ins Kabinett.",
+      "warum_wichtig": "Der Streit um die Rente mit 63 war die größte Hürde für das deutsche Rentenpaket.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/einigung-in-der-rentenreform-worueber-es-noch-streit-gibt-201733720.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-politik-2",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "EU schafft Verpackungsbevollmächtigte für kleine Online-Händler ab",
+      "text": "Unterhändler von Europaparlament und Mitgliedstaaten haben sich geeinigt, dass Händler, die weniger als eine Tonne Verpackung pro Jahr in ein anderes EU-Land liefern, dort keinen Verpackungsbevollmächtigten mehr benennen müssen. Große Händler wie Amazon oder Temu bleiben in der Pflicht. Die formelle Zustimmung steht noch aus.",
+      "warum_wichtig": "Kleine Webshops können wieder ohne Zusatzaufwand ins EU-Ausland liefern, das die alte Regel seit Sommer praktisch verhindert hat.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352084/eu-kippt-umstrittene-pflicht-f252r-kleine-online-h228ndler"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-politik-3",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Österreichs Regierung einigt sich auf die Rettung des Insolvenzentgeltfonds",
+      "text": "ÖVP, SPÖ und NEOS haben sich nach monatelangen Verhandlungen auf mehr Geld für den Insolvenzentgeltfonds geeinigt. Der Arbeitgeberbeitrag steigt von 0,1 auf 0,185 Prozent und wird auf Beschäftigte mit Pensionsanspruch ausgeweitet, was ab 2027 jährlich rund 140 Millionen Euro bringen soll. Zusätzlich zahlt der Staat einmalig 25 Millionen Euro. Ohne Maßnahme hätte im kommenden Jahr ein Loch von mehr als 150 Millionen Euro gedroht.",
+      "warum_wichtig": "Der Fonds sichert Löhne und Abfertigungen von Beschäftigten insolventer Firmen, die bei steigenden Pleiten knapp wurden.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449827/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351966/der-pleitefonds-war-fast-selbst-pleite-nun-schickt-die-regierung-eine-halbe-milliarde-im-kreis-um-ihn-zu-retten"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-ki-1",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Anthropic-Chef Amodei fordert Pausen bei der Selbstverbesserung von KI",
+      "text": "In einem Beitrag auf seiner Website schreibt Anthropic-Chef Dario Amodei, das Training des nächsten Modells beginne erst im Jänner, mindestens sechs Wochen später als geplant. Er fordert gesetzliche Risikoprüfungen mit unabhängigen Tests und eine Schwelle für KI, die sich weitgehend selbst verbessert; darüber hinaus soll eine Pause von 60 oder 90 Tagen gelten. Intern testet Anthropic eine Wartezeit von 14 Tagen, bevor neue Modelle an Nachfolgern mitarbeiten.",
+      "warum_wichtig": "Ein führendes KI-Unternehmen verlangt selbst verbindliche Bremsen und bestätigt damit die Verschiebung des nächsten Claude-Modells.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/KI-Sicherheit-Anthropic-verzoegert-naechstes-Pre-Training-11544939.html"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/anthropic-handbremse-ki-modell-jaenner-rsi/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-ki-2",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Claude findet theoretische Schwächen in moderner Verschlüsselung",
+      "text": "Anthropic berichtet, eines seiner neuesten Modelle habe mögliche Schwächen bei den Verfahren ML-KEM und ML-DSA gefunden, die als Standard gelten und selbst gegen Quantencomputer als sicher angesehen werden. Der Algorithmus sei in der Praxis dramatisch langsamer als bestehende Methoden und gefährde heutige Systeme nicht. Er senke aber das langfristige Vertrauen in strukturierte Gitter, auf denen die Verfahren beruhen.",
+      "warum_wichtig": "Es ist ein Hinweis darauf, dass KI-Modelle Grundlagen der Verschlüsselung prüfen und möglicherweise einmal untergraben können.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-ki-3",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "OpenAI findet für eine 20-Milliarden-Runde nicht genug Investoren",
+      "text": "OpenAI hat laut Financial Times Mühe, eine neue Finanzierungsrunde abzuschließen. Das Ziel sank von 30 auf höchstens 20 Milliarden Dollar, die Bewertung von mindestens 1,4 auf 1,25 Billionen Dollar, und die Frist wurde verlängert. Investoren zögern nach dem Rekord-Börsengang von Anthropic über mehr als 100 Milliarden Dollar. Für 2027 plant OpenAI laut Bericht 105 Milliarden Dollar Umsatz, nach 35 Milliarden im laufenden Jahr.",
+      "warum_wichtig": "Der Kapitalmarkt gewichtet die großen KI-Firmen nach Anthropics Börsengang neu.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/chatgpt-hersteller-bekommt-nicht-genug-geld-zusammen-investoren-werden-vorsichtig/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/openai-investoren-zoegern-20-milliarden-runde/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-wirtschaft-1",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Inflation im Euroraum sinkt auf 3,7 Prozent, EZB dürfte im Dezember erhöhen",
+      "text": "Die Teuerung im Euroraum ist im November auf 3,7 Prozent gefallen, nach 4,0 Prozent im Oktober. Erwartet hatten Ökonomen laut Reuters 3,9 Prozent. Energie bleibt mit einem Plus von 18,1 Prozent der größte Preistreiber. Trotz des Rückgangs rechnen Fachleute mit einer Zinserhöhung der Europäischen Zentralbank im Dezember.",
+      "warum_wichtig": "Eine Zinserhöhung verteuert Kredite und Wohnbaudarlehen im Euroraum.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-wirtschaft-2",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Nvidia-Chef Huang weist vor dem US-Kongress Spionagevorwürfe zurück",
+      "text": "Jensen Huang hat vor zwei Ausschüssen des US-Kongresses ausgesagt, er glaube nicht, seiner früheren Geliebten Alice Huang vertrauliche Informationen gegeben zu haben. Sie ist ehemalige Managerin des Nvidia-Kunden Megaspeed und soll für Chinas Geheimdienst gearbeitet haben. Huang sagt, Nvidia habe keine Chips an Kunden verkauft, von denen er eine Weitergabe nach China erwartete, und alle Exportregeln eingehalten.",
+      "warum_wichtig": "Es geht um illegale Chip-Lieferungen nach China und die Führung des wertvollsten KI-Chipkonzerns.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-wirtschaft-3",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Ford beendet 2028 die Autoproduktion in Köln",
+      "text": "Ford stellt die Fahrzeugproduktion im Kölner Werk Mitte 2028 ein, rund 2.300 Arbeitsplätze fallen weg. Verwaltung, Ersatzteilproduktion und Entwicklung mit etwa 5.000 Stellen bleiben. Als Grund nennt Ford anhaltende Verluste im europäischen Pkw-Geschäft; das Werk war ab 2021 für über zwei Milliarden Dollar auf Elektroautos umgebaut worden und ist laut GlobalData nur zu 22 Prozent ausgelastet.",
+      "warum_wichtig": "Damit endet nach rund hundert Jahren die Ford-Fahrzeugproduktion in Deutschland, ein weiterer Schlag für die deutsche Autoindustrie.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/fahrzeugproduktion-in-koeln-ford-stellt-koelner-autoproduktion-nach-fast-100-jahren-ein/100274067.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-tirol-1",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Deutschland signalisiert Bewegung beim Brenner-Nordzulauf",
+      "text": "Nach Beratungen mit der bayerischen Staatsregierung in München sagte der deutsche Verkehrsminister Steffen Bilger, es sei Zeit für Entscheidungen beim Nordzulauf zum Brennerbasistunnel. Im Jänner soll der Verkehrsausschuss des Bundestags eine Anhörung abhalten. Bayerns Ministerpräsident Markus Söder forderte mehr Tempo, während Österreich und Italien den Tunnel fertigstellen.",
+      "warum_wichtig": "Ohne Nordzulauf bleibt der Brennerbasistunnel ein Engpass und die Verlagerung des Transits von der Straße auf die Schiene fraglich.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3381942/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-tirol-2",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Benko bleibt in Untersuchungshaft mit Fußfessel zu Hause",
+      "text": "Das Oberlandesgericht Innsbruck hat eine Beschwerde der Wirtschafts- und Korruptionsstaatsanwaltschaft abgewiesen. Damit bleibt die Untersuchungshaft des früheren Signa-Chefs René Benko als elektronisch überwachter Hausarrest aufrecht. Gegen ihn laufen rund ein Dutzend weitere Ermittlungen; Ende September wurde er rechtskräftig zu 30 Monaten Haft verurteilt.",
+      "warum_wichtig": "Die Entscheidung zeigt, dass Benko trotz mehrerer Verurteilungen und laufender Ermittlungen nicht in eine Zelle zurückmuss.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3381905/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948182/beschwerde-abgewiesen-benko-bleibt-weiter-mit-fussfessel-daheim-in-u-haft"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-tirol-3",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Neuer Fahrplan in Tirol ab 13. Dezember, Einschränkungen wegen Sanierung am Deutschen Eck",
+      "text": "Ab 13. Dezember gilt der neue Fahrplan des Verkehrsverbundes Tirol, Züge, Busse und Straßenbahn haben teils geänderte Abfahrtszeiten. Schlechte Nachrichten gibt es für Bahnfahrer wegen Sanierungsarbeiten beim Deutschen Eck.",
+      "warum_wichtig": "Pendler und Reisende müssen ab Mitte Dezember mit anderen Abfahrtszeiten und Einschränkungen auf der Bahnstrecke rechnen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948205/neuer-oeffi-fahrplan-in-tirol-welche-verbindungen-neu-sind-und-wo-gestrichen-wird"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-startups-1",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "KI-Datenstartup Eon sammelt 250 Millionen Dollar bei sieben Milliarden Dollar Bewertung ein",
+      "text": "Das US-Startup Eon hat 250 Millionen Dollar eingeworben und wird nun mit sieben Milliarden Dollar bewertet. Vor einem Jahr lag die Bewertung bei vier Milliarden Dollar. Eon bietet Backup-Daten für Unternehmen so an, dass sie für KI nutzbar sind.",
+      "warum_wichtig": "Die Bewertung hat sich binnen eines Jahres fast verdoppelt, ein Zeichen für die starke Nachfrage nach KI-Dateninfrastruktur.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-startups-2",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Energie-Software Reonic holt 40 Millionen Euro in Serie B",
+      "text": "Das Startup Reonic aus Augsburg hat laut Sifted in einer Serie-B-Runde 40 Millionen Euro eingesammelt. Mit dem Geld will es mit KI den Ausbau erneuerbarer Energien beschleunigen; die Software unterstützt Verkauf und Installation von Photovoltaik und Wärmepumpen. Investoren sind laut Sifted unter anderem Lazard, Elaia und Acton Capital.",
+      "warum_wichtig": "Eine der größeren europäischen Runden des Tages, die über der Schwelle von 20 Millionen Euro liegt.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Sifted",
+          "url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
