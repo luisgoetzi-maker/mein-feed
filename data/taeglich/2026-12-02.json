@@ -1,0 +1,404 @@
+{
+  "format": "taeglich",
+  "titel": "Mittwoch, 2. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-02",
+    "bis": "2026-12-02"
+  },
+  "erschienen": "2026-12-03T03:08:46+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-02-weltpolitik-1",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Russland überzieht die Ukraine mit neuer Angriffswelle, Drohne schlägt vor deutscher Botschaft ein",
+      "text": "Nach einer Angriffswelle am 2. Dezember starben laut ORF landesweit mindestens 24 Menschen, mehr als 90 wurden verletzt. In Kiew kamen laut ukrainischem Innenministerium mindestens zehn Menschen ums Leben; in Charkiw traf ein Angriff einen Busbahnhof mit sechs Toten. In Kiew explodierte eine russische Drohne vor der deutschen Botschaft, verletzt wurde dort niemand. Schon am Vortag war die Residenz des britischen Botschafters getroffen worden, Außenminister Wadephul warf Putin Ruchlosigkeit vor.",
+      "warum_wichtig": "Wiederholte Treffer an Botschaften westlicher Staaten verschärfen die Lage für die NATO und für Österreich, dessen Botschaft schon am 19. November beschädigt wurde.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449926/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/jetzt/livebericht/3000000352080/u?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-weltpolitik-2",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "NATO-Außenminister streiten über den Abschuss russischer Raketen über der Ukraine",
+      "text": "Beim Treffen der NATO-Außenminister in Brüssel sind sich alle einig, dass die Sorge vor einer Ausweitung des Krieges wächst. Uneinig sind sie laut tagesschau und FAZ, ob russische Raketen und Drohnen schon im ukrainischen Luftraum mit NATO-Gerät abgeschossen werden sollen. Deutschland mahnt zur Zurückhaltung, andere Staaten wollen weiter gehen. Generalsekretär Rutte sagte zu Beginn, die NATO sei stärker als Russland; US-Außenminister Rubio warnte laut ORF vor einem Übergreifen des Krieges auf andere Länder.",
+      "warum_wichtig": "Entscheidet die NATO über direkte Abschüsse, würde sie erstmals aktiv in den Luftkrieg über der Ukraine eingreifen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/nato-streit-soll-die-allianz-russische-raketen-ueber-der-ukraine-abschiessen-201736902.html"
+        },
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/nato-allies-escalation-fear-russia-response-ukraine-conflict-mark-rutte/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-weltpolitik-3",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Pentagon: China hat eine neue Waffe im Weltraum getestet",
+      "text": "Nach Angaben des US-Verteidigungsministeriums hat China eine neue Waffe im Weltraum erprobt. Um welche Art von Waffe es sich handelt, nannte das Ministerium nicht. Es erklärte, der Weltraum werde weiterhin als Kriegsgebiet betrachtet und behandelt, China entwickle Waffensysteme, die die Sicherheit der USA bedrohten. Die USA hatten selbst im September erstmals Waffen ins All geschickt; Präsident Trump sieht sein Land im All dennoch führend.",
+      "warum_wichtig": "Ein Wettrüsten im Weltraum rückt näher und betrifft auch die Satelliten, auf die Navigation und Kommunikation weltweit angewiesen sind.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352178/china-hat-laut-den-usa-eine-neue-waffe-im-weltraum-getestet?ref=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-politik-1",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Ministerrat beschließt Klimagesetz mit Ziel Klimaneutralität bis 2040",
+      "text": "Die Bundesregierung hat das Klimagesetz im Ministerrat beschlossen und im Parlament eingebracht. Es hält am Ziel der Klimaneutralität bis 2040 fest, enthält eine Standortklausel für wirtschaftliche Krisen und einen Korrekturmechanismus bei verfehlten Zielen. Der konkrete Klimafahrplan soll erst im nächsten Jahr folgen. Zugleich beschloss der Ministerrat, das Verbot der CO2-Speicherung unter strengen Auflagen aufzuheben, und eine Novelle der Umweltverträglichkeitsprüfung, die eine Zweidrittelmehrheit im Nationalrat braucht. Wirtschaft und FPÖ kritisieren das Ziel, den Grünen geht das Gesetz nicht weit genug.",
+      "warum_wichtig": "Österreich legt erstmals seit Jahren wieder einen verbindlichen Rahmen für Klimaziele fest und will damit EU-Strafzahlungen vermeiden.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449882/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352191/ministerrat-beschloss-klimagesetz-uvp-novelle-und-co2-speicherung?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-politik-2",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Sozialausschuss beschließt Sozialhilfe Neu mit kürzerer Wartefrist für Asylberechtigte",
+      "text": "Die Sozialhilfereform hat am 2. Dezember den Sozialausschuss des Nationalrats passiert. Die Wartefrist für Asylberechtigte beträgt nun drei statt vier Monate, die Länder haben ein Jahr statt neun Monate Zeit für die Umsetzung. Die Kindersätze bleiben unverändert, der Beschluss im Nationalrat soll in der kommenden Woche folgen, Inkrafttreten ist der 1. Jänner 2027. Caritas, Diakonie, Rotes Kreuz und Volkshilfe sprechen von einem Tabubruch; Oberösterreich und Niederösterreich lösten den Konsultationsmechanismus aus.",
+      "warum_wichtig": "Die Reform ändert ab Jänner, wer wann wie viel Sozialhilfe erhält, und betrifft vor allem Asylberechtigte und Familien.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449899/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352292/drei-statt-vier-monate-wartefrist-auf-sozialhilfe-fuer-asylberechtigte?ref=rss"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948265/neue-sozialhilfe-kommt-mit-aenderungen-bei-den-fristen"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-politik-3",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Deutsches Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
+      "text": "Das Bundeskabinett hat nach zähem Ringen einen nachgeschärften Spritpreisdeckel beschlossen. Er soll zum Jahreswechsel greifen, wenn der Tankrabatt ausläuft, und bezieht nun auch Autobahntankstellen ein. Das Wirtschaftsforschungsinstitut RWI rechnet laut tagesschau nur mit minimal sinkenden Preisen; laut Handelsblatt erwarten Experten im Schnitt zehn bis 15 Euro Ersparnis pro Autofahrer und Jahr.",
+      "warum_wichtig": "Der Deckel soll Preissprünge an der Tankstelle begrenzen, entlastet Autofahrer aber voraussichtlich nur wenig.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/video/politik/kraftstoffe-bundeskabinett-einigt-sich-auf-spritpreisdeckel/100274542.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-ki-1",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Claude bekommt eine eigene App für die Apple Watch",
+      "text": "Anthropic hat eine eigene Claude-App für die Apple Watch veröffentlicht, die sich per Sprache bedienen lässt. Sie steht allen Tarifen offen, auch dem kostenlosen. Auf der Uhr lassen sich Tempo, Modell, Sprache und Stimme einstellen, Claude kann auf Erinnerungen, Standort und Kalender zugreifen. Voraussetzung sind watchOS 26 und ein gekoppeltes iPhone mit der aktuellen Claude-App.",
+      "warum_wichtig": "Claude lässt sich damit direkt am Handgelenk nutzen, ohne das Handy in die Hand zu nehmen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Gemini-bekommt-Computer-Use-auf-dem-Mac-Claude-eine-Apple-Watch-App-11539875.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-ki-2",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "AWS bietet Claude erstmals in den eigenen Rechenzentren von Kunden an",
+      "text": "Auf der Hausmesse re:Invent hat Amazon Web Services angekündigt, dass Unternehmen Claude künftig in ihren eigenen Rechenzentren betreiben können, über die AI Factories und Amazon Bedrock. Die Kunden stellen Strom und Platz, Amazon liefert und betreibt den Rest. Eine neue Version der Nitro-Hardware soll sicherstellen, dass weder AWS noch der Modellanbieter Zugriff auf Eingaben und Ergebnisse haben. Dazu kommen Claude Managed Agents für Bedrock. Preise und einen Starttermin nennt der Bericht nicht.",
+      "warum_wichtig": "Streng regulierte Unternehmen, die ihre Daten nicht in die Cloud geben dürfen, können Claude damit erstmals nutzen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-ki-3",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "OpenAI öffnet seine KI-Agenten Dots für Kunden in der EU",
+      "text": "OpenAI macht seine Dots genannten Agenten für Privatkunden im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz verfügbar, und zwar für ChatGPT Plus, Pro und Business Standard. Dots laufen dauerhaft auf einem eigenen Cloud-Computer und melden sich selbstständig, etwa bei Terminkonflikten oder Preisänderungen. Die Bezahlfunktion ChatGPT Wallet gibt es für Plus und Pro weiterhin nur in den USA.",
+      "warum_wichtig": "Proaktive Agenten stehen damit erstmals auch Nutzern in Österreich und Deutschland offen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-oeffnet-ki-agenten-dots-fuer-chatgpt-plus-und-pro-in-deutschland-und-eu/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-wirtschaft-1",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Investorenlegende Warren Buffett ist mit 96 Jahren gestorben",
+      "text": "Der US-Investor Warren Buffett, der wegen seines Erfolgs als Orakel von Omaha galt, ist im Alter von 96 Jahren gestorben. Er baute Berkshire Hathaway zu einem der wertvollsten Konzerne der Welt aus und versprach, mehr als 99 Prozent seines Vermögens zu spenden. Ehemalige US-Präsidenten wie Obama und Clinton würdigten ihn. Die Börsenwelt blickt nun auf die Zukunft von Berkshire.",
+      "warum_wichtig": "Buffetts Anlagephilosophie hat Generationen von Privatanlegern geprägt, auch jener, die über ETFs sparen.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352104/legend228rer-us-investor-warren-buffett-gestorben?ref=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-wirtschaft-2",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Nvidia-Chef Huang räumt vor dem US-Kongress Wissen über Chip-Umleitung nach China ein",
+      "text": "Jensen Huang wurde fast zwölf Stunden von Abgeordneten des US-Repräsentantenhauses befragt. Laut DER STANDARD räumte er erstmals ein, von der Umleitung von KI-Chips nach China gewusst zu haben. Zu den Vorwürfen rund um eine mutmaßliche chinesische Spionin sagte er, er glaube nicht, sensible Informationen weitergegeben zu haben. Republikaner nannten seine Antworten ausweichend; der Vorsitzende des China-Ausschusses, John Moolenaar, sieht Huangs Glaubwürdigkeit in Sicherheitsfragen schwer beschädigt. Laut Handelsblatt verloren Tech-Aktien an der Wall Street.",
+      "warum_wichtig": "Der wichtigste Chiplieferant der KI-Branche gerät politisch unter Druck, was Exportregeln und Lieferungen beeinflussen kann.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352105/nvidia-chef-r228umt-wissen-252ber-chip-umleitung-nach-china-ein?ref=rss"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-wirtschaft-3",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "EU-Kommission will feste Gasspeicher-Füllziele nach 2027 nicht verlängern",
+      "text": "Die EU-Kommission schlägt vor, das EU-weite Füllziel von 90 Prozent für Gasspeicher nach dem Auslaufen Ende 2027 nicht zu verlängern. Stattdessen sollen die Staaten eigene Pläne zur Versorgungssicherheit vorlegen. Die EU-Speicher sind derzeit zu rund 64 Prozent gefüllt, in Deutschland zu 51,4 Prozent, so wenig wie noch nie zu dieser Jahreszeit; in Österreich waren es Ende November knapp 60 Prozent. EU-Staaten und Europaparlament müssen dem Vorschlag noch zustimmen.",
+      "warum_wichtig": "Die Regel bestimmt, wie viel Gas Europa für den Winter vorhält, und damit Energiepreise und Versorgungssicherheit.",
+      "themen": [
+        "wirtschaft",
+        "politik"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449906/"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/EU-Kommission-will-feste-Gasspeicherziele-abschaffen-id31603459.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-tirol-1",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Innsbrucks Finanzdirektor Martin Rupprechter verlässt die Stadt",
+      "text": "Die Stadt Innsbruck und Finanzdirektor Martin Rupprechter haben das Dienstverhältnis beendet. Rupprechter leitet die Stadtfinanzen seit Mai 2021 und war erst im Mai erneut im Amt bestätigt worden. Er wechselt laut Tiroler Tageszeitung in den Bundesdienst nach Wien, zu seinen Gründen äußert er sich nicht.",
+      "warum_wichtig": "Die Stadt muss die Leitung der Finanzen neu besetzen, während sie ihr Budget plant.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382033/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948257/erst-im-mai-im-amt-bestaetigt-innsbrucks-finanzdirektor-tritt-ueberraschend-zurueck"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-tirol-2",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Streit im Tourismusverband Brixental: Gespräche im Landhaus bleiben ohne Ergebnis",
+      "text": "Im Tourismusverband Kitzbüheler Alpen Brixental ist offener Streit um die Gemeinde Kirchberg ausgebrochen, die zu Kitzbühel Tourismus wechseln will. Vertreter der Gemeinden und des Verbands trafen sich im Landhaus, das Land Tirol soll vermitteln. Die Gespräche brachten laut Tiroler Tageszeitung kein Ergebnis.",
+      "warum_wichtig": "Von der Trennung hängt ab, wie die Tourismuswerbung in einer der größten Tiroler Urlaubsregionen künftig organisiert und bezahlt wird.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948278/tvb-streit-brixental-gespraeche-mit-land-tirol-blieben-ohne-ergebnis"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-startups-1",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Jeff Deans neues Startup Discovery Loop sammelt 1,2 Milliarden Dollar in einer Seed-Runde ein",
+      "text": "Das Startup Discovery Loop des früheren Google-Chefwissenschaftlers Jeff Dean hat 1,2 Milliarden Dollar in einer Seed-Runde erhalten. Angeführt wurde sie von Radical Ventures und Khosla Ventures, beteiligt sind unter anderem Lightspeed, Kleiner Perkins und Alphabet. Gegründet wurde die Firma von Dean, Sanjay Ghemawat, Quoc Le und Oriol Vinyals. Sie will mit KI Forschungsexperimente durchführen; Produkte nennt sie noch nicht, es gibt 43 Beschäftigte.",
+      "warum_wichtig": "Eine Seed-Runde in dieser Größe ist ungewöhnlich und zeigt, wie viel Kapital derzeit in KI-Forschung fließt.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-startups-2",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Innsbrucker Naturgefahren-Startup GMD beantragt Sanierungsverfahren",
+      "text": "Das Innsbrucker GreenTech GMD, das mit KI und eigener Sensorik vor Naturgefahren warnt, hat ein Sanierungsverfahren mit Eigenverwaltung beantragt. Das Startup war erst im August in die Schweiz expandiert. Laut Tiroler Tageszeitung blieben Förderungen aus, acht Beschäftigte verlieren ihren Job.",
+      "warum_wichtig": "Der Fall zeigt, wie abhängig junge Tiroler Technologiefirmen von öffentlichen Förderungen sind.",
+      "themen": [
+        "startups",
+        "tirol"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "brutkasten",
+          "url": "https://brutkasten.com/artikel/insolvenz-tiroler-naturgefahren-startup-beantragt-sanierungsverfahren"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948262/foerderungen-blieben-aus-tiroler-ki-start-up-nach-zwei-jahren-pleite"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
