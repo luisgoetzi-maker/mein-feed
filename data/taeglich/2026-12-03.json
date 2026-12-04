@@ -1,0 +1,392 @@
+{
+  "format": "taeglich",
+  "titel": "Donnerstag, 3. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-03",
+    "bis": "2026-12-03"
+  },
+  "erschienen": "2026-12-04T03:08:13+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-03-weltpolitik-1",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Russland greift Kiew am Tag an, Einkaufszentrum getroffen, mindestens fünf Tote",
+      "text": "Nach der Drohne vor der deutschen Botschaft am Vortag traf am Donnerstag eine Drohne ein Einkaufszentrum im Kiewer Bezirk Obolon. Laut ukrainischen Angaben starben mindestens fünf Menschen, Bürgermeister Klitschko nannte bis Mittag mindestens 29 Verletzte. Außenminister Wadephul sagte, Russland habe die Schäden an der Botschaft bewusst in Kauf genommen, der Kreml weist das zurück. Experten sehen in den Angriffen am Tag laut tagesschau eine neue Eskalationsstufe.",
+      "warum_wichtig": "Russland richtet die Angriffe zunehmend auf die Tageszeit und auf zivile Orte in der Hauptstadt, was den diplomatischen Streit mit Deutschland verschärft.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449997/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-weltpolitik-2",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Israel: Bennett-Abgeordnete wollen ohne ihren Chef mit Eisenkot weiterverhandeln",
+      "text": "Naftali Bennett hat nach BBC-Angaben erklärt, er werde keiner Regierung beitreten, die auf die Stimmen einer arabischen Partei angewiesen ist, und Bedingungen für die ultraorthodoxen Parteien gestellt. Sechs Mitglieder seines Bündnisses Beyachad distanzierten sich daraufhin von ihm und wollen die Gespräche mit Gadi Eisenkot ohne ihn fortsetzen. Am Dienstag hatte Eisenkot noch eine Einigung mit Bennetts Bündnis gemeldet.",
+      "warum_wichtig": "Ohne eine tragfähige Mehrheit bleibt offen, ob Israel eine neue Regierung ohne Netanjahu bekommt.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352447/neue-bewegung-bei-schwierigen-koalitionsverhandlungen-in-israel"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41517491/eisenkot-macht-bei-der-suche-nach-einer-neuen-israelischen-koalition-eine-wilde-achterbahnfahrt-mit"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-weltpolitik-3",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Norwegen setzt den Vorsitzenden des Friedensnobelpreis-Komitees ab",
+      "text": "Das norwegische Parlament verlängert die Amtszeit von Jørgen Watne Frydnes nicht, obwohl er sechs weitere Jahre wollte. Die regierenden Sozialdemokraten haben den Theologen Sturla Johan Staalsett als Nachfolger vorgeschlagen, ein erster solcher Fall in 125 Jahren. Das Komitee mahnt in einem Brief, seine Unabhängigkeit müsse gewahrt bleiben, Präsident Trump nannte es daraufhin politisch gesteuert.",
+      "warum_wichtig": "Die Unabhängigkeit des Gremiums, das den Friedensnobelpreis vergibt, steht damit erstmals ernsthaft infrage.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449990/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-politik-1",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Österreich: Regierung und Grüne einigen sich bei der Wehrdienstreform",
+      "text": "Der Wehrdienst soll insgesamt um drei Monate länger werden: ein Monat Truppenübung nach den ersten sechs Monaten und zwei Monate Milizübungen über mehrere Jahre verteilt. Die Grünen wollen laut Verhandlerkreisen der Verlängerung des Zivildienstes zur nötigen Zweidrittelmehrheit verhelfen. Die Vergütung im Zivildienst dürfte steigen, der Zivilersatzdienst bleibt. Der Nationalrat soll kommende Woche abstimmen.",
+      "warum_wichtig": "Mit der grünen Zustimmung zeichnet sich die Zweidrittelmehrheit für die längere Dienstpflicht ab.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352543/bei-wehrdienstreform-zeichnet-sich-ein-durchbruch-ab"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41520554/wehrdienstreform-auf-schiene-es-schaut-gut-aus-fuer-zustimmung-der-gruenen-beim-zivildienst"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948370/wehrdienstreform-auf-schiene-gruene-duerften-bei-zivildienst-zustimmen"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-politik-2",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Sachsen-Anhalt: SPD und Grüne schicken Grimm-Benne gegen AfD-Kandidat Siegmund ins Rennen",
+      "text": "Bei der Wahl des Ministerpräsidenten am Dienstag, dem 8. Dezember, tritt die SPD-Sozialministerin Petra Grimm-Benne an, wie SPD und Grüne laut ARD-Hauptstadtstudio vereinbart haben. Die AfD hält 39 von 83 Sitzen und stellt mit Ulrich Siegmund den Favoriten, der erster AfD-Ministerpräsident Deutschlands werden könnte. Die fünf Abgeordneten des BSW könnten die Entscheidung bringen.",
+      "warum_wichtig": "Die Wahl entscheidet, ob in Deutschland erstmals ein AfD-Politiker ein Bundesland regiert.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450026/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-politik-3",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "EU-Innenminister: Österreich bleibt 2027 vom Solidaritätsmechanismus ausgenommen",
+      "text": "Die EU-Innenminister haben beschlossen, dass Österreich wegen der erheblichen Migrationslage auch 2027 weder zusätzliche Asylsuchende aufnehmen noch Geld oder Sachleistungen beisteuern muss. Deutschland dürfte laut FAZ erstmals in den Solidaritätspool einzahlen, den Großteil aber mit früheren Lasten verrechnen.",
+      "warum_wichtig": "Österreich entgeht damit auch im kommenden Jahr den Pflichten der neuen EU-Asylregeln zur Verteilung von Geflüchteten.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352439/-innenminister-billigen-ausnahme-f252r-214sterreich-bei-eu-asylpflichten"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41518762/oesterreich-bekommt-ausnahme-bei-eu-asylpflichten"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/eu-innenminister-einig-deutschland-zahlt-in-den-solidaritaetspool-201741801.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-ki-1",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "NSA, CISA und Weißes Haus warnen vor KI-Risiken für Verschlüsselung und drängen auf neue Standards",
+      "text": "Die US-Behörden NSA, CISA und das Weiße Haus verweisen darauf, dass die neuesten KI-Modelle komplexe Mathematik hinter der Kryptografie lösen können. Eine akute Gefahr sehen sie nicht, die NSA verlangt aber für Sicherheitssysteme der Regierung den sofortigen Umstieg auf quantensichere Verfahren. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle unterstützen die Leitlinien, Cloudflare zieht sein Ziel auf 2027 vor. Zuvor hatte ein Anthropic-Modell laut The Decoder theoretische Schwächen im Signaturverfahren HAWK gefunden, das noch nicht im Einsatz ist.",
+      "warum_wichtig": "Erstmals fordern Behörden und die großen KI-Firmen gemeinsam, die Verschlüsselung wegen KI schneller zu erneuern.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/nsa-cisa-und-oncd-warnen-vor-ki-risiken-fuer-aktuelle-verschluesselungssysteme/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/post-ki-standards-dringend-noetig-warum-nsa-bsi-und-big-tech-ploetzlich-bei-der-verschluesselung-tempo-machen/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-ki-2",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Google veröffentlicht MedGemma 2, die kleinere Variante läuft offline auf dem Smartphone",
+      "text": "Google bringt MedGemma 2 als offenes Modell für Medizin-Anwendungen heraus, aufbauend auf Gemma 4. Es gibt eine Variante mit 26 Milliarden Parametern, die pro Anfrage etwa vier Milliarden aktiviert, und die kleinere E4B, die ohne Internet auf Handy, Tablet und Laptop läuft. Beide sind auf Hugging Face, Ollama und Google Cloud erhältlich, an die Spitzenmodelle reichen sie laut The Decoder nicht heran.",
+      "warum_wichtig": "Entwickler von Gesundheits-Software bekommen ein frei anpassbares Modell, das Patientendaten lokal verarbeiten kann.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/google-veroeffentlicht-medgemma-2-als-offenes-ki-modell-fuer-das-gesundheitswesen/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-wirtschaft-1",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Bitcoin fällt nach der Verschlüsselungswarnung um mehr als zehn Prozent",
+      "text": "Bitcoin rutschte nach der Warnung der US-Behörden zeitweise unter 53.000 Dollar, den tiefsten Stand seit über zwei Jahren, n-tv nennt ein Minus von 11,7 Prozent. Krypto-Aktien wie Strategy und Galaxy Digital verloren vorbörslich laut Trending Topics bis zu 17 Prozent, Cybersecurity-Aktien legten dagegen zweistellig zu, Palo Alto Networks um rund 16 Prozent. Experten halten die Panik laut Trending Topics für übertrieben.",
+      "warum_wichtig": "Die Märkte preisen erstmals ein, dass KI die Sicherheit von Kryptowährungen und Banken langfristig gefährden könnte.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Unter-53-000-Dollar-Sorge-um-Verschluesselung-drueckt-Bitcoin-auf-Zweijahrestief-11547671.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/KI-Sicherheitsbedenken-reissen-Bitcoin-in-den-Keller-id31607337.html"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/nsa-warnung-cyber-aktien-kursfeuerwerk/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-wirtschaft-2",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Nvidia-Chef Huang räumt im US-Senat Chip-Schmuggel ein, Senatoren zweifeln an ihm",
+      "text": "Jensen Huang sagte vor dem Bankenausschuss, er glaube, dass Computer mit Nvidia-Chips nach China geschmuggelt werden, und machte undichte Lieferketten dafür verantwortlich. Er hatte seine Beziehung zu Alice Huang, die als mutmaßliche chinesische Spionin gilt, nicht gemeldet und räumte ein, er hätte vorsichtiger sein sollen. Ausschussvorsitzender Tim Scott will klären, wer wann was wusste, Elizabeth Warren warf ihm Lügen vor.",
+      "warum_wichtig": "Der Fall belastet den wertvollsten Chipkonzern und könnte schärfere Exportregeln für KI-Chips nach sich ziehen.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450017/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-wirtschaft-3",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "UniCredit will allen sieben Commerzbank-Vorständen das Vertrauen entziehen lassen",
+      "text": "UniCredit hat für die außerordentliche Hauptversammlung der Commerzbank am 4. Februar einen Ergänzungsantrag auf Vertrauensentzug gegen den gesamten Vorstand gestellt, über jedes der sieben Mitglieder soll einzeln abgestimmt werden. Die Commerzbank nennt das eine unnötige Eskalation. Ob UniCredit selbst gegen alle stimmt, ist offen, nach Insiderangaben laufen bereits Gespräche über Aufhebungsverträge.",
+      "warum_wichtig": "Die italienische Großbank erhöht kurz vor der Kontrolle über Deutschlands zweitgrößte Privatbank den Druck auf deren Führung.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-unicredit-laesst-ueber-alle-sieben-vorstaende-abstimmen/100274849.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Unicredit-will-allen-Commerzbank-Vorstaenden-das-Vertrauen-entziehen-id31607892.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-tirol-1",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Landecker Tunnel auf der A12 ab 7. Dezember wieder offen",
+      "text": "Nach acht Wochen Vollsperre seit dem 12. Oktober gibt die ASFINAG den Landecker Tunnel am 7. Dezember wieder frei. Es entstanden eine 36 Meter lange Lüfternische und 50 neue Abluftöffnungen, rund 120 Arbeiter waren im Schichtbetrieb im Einsatz. Größere Störungen gab es laut ASFINAG während der Sperre nicht.",
+      "warum_wichtig": "Pendler und Reisende im Oberland und am Arlberg müssen ab Montag nicht mehr über die Umleitung fahren.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382016/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-tirol-2",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Tirol plant 2027 insgesamt 36 Lkw-Dosiertage bei Kufstein-Nord",
+      "text": "Im kommenden Jahr soll der Lkw-Verkehr an der Grenze zu Bayern bei Kufstein-Nord an 36 Tagen dosiert werden, 2026 waren es 30. Eine Dosierung dauert im Schnitt 4,5 Stunden, bei Unfällen oder Extremwetter kann zusätzlich dosiert werden. Die Termine für das erste Quartal wurden bereits im August veröffentlicht. Der Grüne Verkehrssprecher Gebi Mair hält die Zahl für zu niedrig.",
+      "warum_wichtig": "Lkw-Fahrer und Pendler im Inntal müssen im nächsten Jahr an mehr Tagen mit Staus rund um die Grenze rechnen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382171/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-tirol-3",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Luegbrücke auf der Brennerautobahn 2027 an mehr als 190 Tagen zweispurig",
+      "text": "Die ASFINAG hat den Kalender für die Luegbrücke auf der A13 für 2027 vorgestellt. In Richtung Süden sind an 205 Tagen, in Richtung Norden an 193 Tagen zwei Fahrstreifen pro Richtung offen, unter anderem von Juni bis September und rund um Feiertage und Schulferien. Lkw über 3,5 Tonnen dürfen nur den mittleren Fahrstreifen nutzen.",
+      "warum_wichtig": "Reisende auf der Brennerroute können abschätzen, an welchen Tagen die Großbaustelle den Verkehr weniger bremst.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382165/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-startups-1",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Cognition sammelt über drei Milliarden Dollar bei 78 Milliarden Dollar Bewertung ein",
+      "text": "Das Unternehmen hinter dem KI-Programmierer Devin hat laut Trending Topics mehr als drei Milliarden Dollar eingesammelt. Die Bewertung steigt von 48 Milliarden Dollar im September auf 78 Milliarden Dollar. Angeführt wird die Runde unter anderem von Founders Fund, General Catalyst, Lightspeed, Khosla Ventures und Avenir. Cognition liegt damit über Cursor, das SpaceX für 60 Milliarden Dollar gekauft hat.",
+      "warum_wichtig": "Der Markt für KI-Programmierwerkzeuge wird innerhalb weniger Monate deutlich höher bewertet.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/cognition-78-milliarden-dollar-bewertung-cursor/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-startups-2",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Belgisches Sicherheits-Startup Aikido holt 370 Millionen Dollar bei vier Milliarden Dollar Bewertung",
+      "text": "Aikido hat eine Series C über 370 Millionen Dollar abgeschlossen, angeführt vom Bestandsinvestor PSG Equity. Neu dabei sind unter anderem ein Ableger der Abu Dhabi Investment Authority und Macquarie Capital Venture Capital. Die Bewertung hat sich seit Jänner von einer auf vier Milliarden Dollar vervierfacht, der Umsatz liegt laut Financial Times bei fast 100 Millionen Dollar.",
+      "warum_wichtig": "Aikido ist damit Europas wertvollstes Cybersecurity-Startup.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
