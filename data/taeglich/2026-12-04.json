@@ -1,0 +1,366 @@
+{
+  "format": "taeglich",
+  "titel": "Freitag, 4. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-04",
+    "bis": "2026-12-04"
+  },
+  "erschienen": "2026-12-05T03:08:20+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-04-weltpolitik-1",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Fünf Tote nach Explosion im russischen Atomforschungszentrum Sarow",
+      "text": "Im streng abgeschirmten Atomforschungszentrum Sarow starben am Donnerstagabend nach russischen Angaben fünf Menschen bei einer Explosion und einem Brand. Rosatom spricht von der Selbstentzündung eines pulvergefüllten Geschosses in einer Munitionsproduktion, laut Reuters nannte das Institut dagegen eine Treibstoffexplosion. Russische Behörden schließen eine Strahlengefahr aus, in Österreich und Deutschland wurde bisher keine erhöhte Radioaktivität gemessen.",
+      "warum_wichtig": "Sarow ist Russlands wichtigster Standort der Kernwaffenforschung, und die widersprüchlichen Angaben zur Ursache sind bisher nicht unabhängig überprüfbar.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450127/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/jetzt/livebericht/3000000352625/fuenf-tote-nach-schwerem-zwischenfall-in-russischer-atomanlage?ref=rss"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948434/fuenf-tote-bei-explosion-von-sprengstoff-in-russischer-atombomben-fabrik"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-weltpolitik-2",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "US-Höchstgericht lehnt Aufschub ab: Fort-Hood-Attentäter soll erschossen werden",
+      "text": "Der Oberste Gerichtshof der USA hat den Antrag von Nidal Hasan auf Aufschub seiner Hinrichtung abgewiesen. Der frühere Militärpsychiater, der 2009 auf dem Stützpunkt Fort Hood in Texas ein Massaker verübte, soll am Samstag von einem Erschießungskommando hingerichtet werden. Laut DER STANDARD wäre es die erste Militärhinrichtung in den USA seit 65 Jahren.",
+      "warum_wichtig": "Eine Militärhinrichtung hat es in den USA seit Jahrzehnten nicht gegeben, der Fall dürfte die Debatte über die Todesstrafe neu anfachen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450150/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352715/oberstes-us-gericht-ermoeglicht-hinrichtung-von-fort-hood-attentaeter?ref=rss"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-weltpolitik-3",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Putin reist nicht zum G-20-Gipfel nach Miami, Lawrow vertritt ihn",
+      "text": "Der Kreml hat bestätigt, dass Präsident Wladimir Putin nicht persönlich am G-20-Gipfel am 14. und 15. Dezember in Miami teilnimmt. Sprecher Dmitri Peskow sagte laut Interfax, Außenminister Sergej Lawrow reise stattdessen. Putin war zuletzt 2019 persönlich bei einem G-20-Gipfel.",
+      "warum_wichtig": "Ein Treffen zwischen Putin und Trump auf amerikanischem Boden fällt damit aus, bevor neue Gesprächsrunden zur Ukraine beginnen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450137/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-putin-nimmt-nicht-an-g20-gipfel-in-den-usa-teil/27982126.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-politik-1",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Deutsche Koalition entschärft Pflegereform: Verhinderungspflege bleibt, Pflegegrad 1 vorerst auch",
+      "text": "Union und SPD haben ihre Sparpläne für die Pflegeversicherung nach Protesten nachgebessert. Pflegende Angehörige behalten ein Budget von 3.539 Euro im Jahr für die Verhinderungspflege, der Anteil wird aber nach Pflegegrad gestaffelt, etwa 1.100 Euro bei Pflegegrad 2. Für Pflegegrad 1 bleiben die 131 Euro Entlastungsbetrag im Monat bis Juli 2028, danach soll es eine verpflichtende Pflegebegleitung geben. Das Pflegegeld für die Pflegegrade 2 bis 5 steigt am 1. Jänner 2028 um neun Euro.",
+      "warum_wichtig": "Pflegebedürftige und Angehörige müssen im neuen Jahr keine harten Einschnitte fürchten, die schwierige Frage, wo gespart wird, ist aber nur verschoben.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/pflegegrad-eins-die-zumutungen-sind-nur-vertagt-worden-201744993.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-politik-2",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Österreichs Justiz schafft 41 neue Planstellen durch Umschichtungen",
+      "text": "Justizministerin Anna Sporrer von der SPÖ hat angekündigt, dass die Justiz ohne zusätzliches Budget 41 Planstellen für Richter und Staatsanwälte bekommt. 25 Stellen für Richter entstehen durch die Umwandlung von Kanzlei- und Assistenzposten, zehn Stellen wandern aus dem Ministerium an die Oberstaatsanwaltschaften, der Rest geht vom Bundesfinanzgericht zum Bundesverwaltungsgericht. Gewerkschaft und Standesvertreter kritisieren das Vorhaben.",
+      "warum_wichtig": "Für 2027 und 2028 sind im Budget keine zusätzlichen Stellen vorgesehen, die Gerichte gelten aber als überlastet.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352673/justiz-schafft-durch-umschichtungen-richter-planstellen?ref=rss"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41522751/justiz-schafft-durch-umschichtungen-zusaetzliche-richter-planstellen"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-ki-1",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "OpenAI verfehlt laut Bericht sein Umsatzziel um fast 20 Prozent",
+      "text": "OpenAI kam Ende November laut Wall Street Journal auf rund 50 Milliarden Dollar Jahresumsatz hochgerechnet und liegt damit knapp 20 Prozent unter dem internen Ziel für das vierte Quartal. Als Hauptgrund gilt der holprige Start von GPT-6.2, dazu kommt ein Abrechnungsfehler, der die Nutzungslimits in ChatGPT um bis zu 40 Prozent schneller greifen ließ. Der Bericht löste laut Bloomberg einen weltweiten Abverkauf bei KI-Aktien aus, die Nasdaq-100-Futures fielen um rund 2,5 Prozent.",
+      "warum_wichtig": "Es ist ein erstes Warnsignal für OpenAI vor einem möglichen Börsengang und belastet den gesamten KI-Markt.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/openai-umsatzziel-verfehlt-ki-aktien/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352598/openai-schafft-interne-umsatzziele-nicht-bericht?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-ki-2",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Chrome misstraut ab März 2027 Zertifizierungsstellen mit älteren Schlüsseln",
+      "text": "Nach der Warnung von NSA und CISA vor KI-Risiken für Verschlüsselung zieht Google nach: Ab dem 15. März 2027 will Chrome Zertifizierungsstellen mit ECDSA-P-256-Schlüsseln das Vertrauen entziehen. Betroffene Websites brauchen rechtzeitig ein neues Zertifikat, sonst zeigt Chrome eine bildschirmfüllende Warnseite. Cloudflare zieht seine Umstellung auf quantensichere Verfahren um zwei Jahre auf 2027 vor.",
+      "warum_wichtig": "Website-Betreiber haben gut drei Monate Zeit, ihre Zertifikate zu prüfen, sonst werden ihre Seiten im meistgenutzten Browser blockiert.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/google-gibt-websites-neue-frist-wer-verschluesselung-nicht-umstellt-wird-im-browser-blockiert/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-ki-3",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Alibaba veröffentlicht offenes Modell Qwen4-35B-A3B",
+      "text": "Alibaba hat mit Qwen4-35B-A3B das erste offene Modell der Qwen4-Familie veröffentlicht. Es hat 35 Milliarden Parameter, von denen drei Milliarden aktiv sind, verarbeitet bis zu eine Million Token und steht unter der Apache-2.0-Lizenz. Laut Artificial Analysis ist es das leistungsfähigste Modell unter 150 Milliarden Parametern und läuft auch auf einem Mac mit 32 Gigabyte Speicher.",
+      "warum_wichtig": "Ein starkes Modell mit offenen Gewichten lässt sich lokal und ohne Cloud-Kosten betreiben.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/alibaba-veroeffentlicht-offenes-modell-qwen4-35b-a3b-fuer-laengere-agenten-aufgaben/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-wirtschaft-1",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "TSMC investiert weitere 100 Milliarden Dollar in Arizona",
+      "text": "Der taiwanische Chipfertiger TSMC baut seinen Standort in Arizona aus und investiert weitere 100 Milliarden Dollar. Damit steigt die Gesamtinvestition in den USA auf 365 Milliarden Dollar, das Gelände soll zwölf Anlagen zur Chipfertigung und Montage sowie ein Forschungszentrum umfassen. Konzernchef C. C. Wei erwartet 18.000 direkte und 20.000 indirekte Arbeitsplätze, US-Präsident Donald Trump nahm am ersten Spatenstich teil.",
+      "warum_wichtig": "Ein großer Teil der weltweiten Spitzenchips für KI wird damit künftig in den USA gefertigt, ein Gewinn für Trumps Zollpolitik.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/tech-tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa/100275239.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352725/tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-wirtschaft-2",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Anthropic steigt am 21. Dezember in den Nasdaq 100 auf",
+      "text": "Die Nasdaq hat mitgeteilt, dass die Aktie von Anthropic am 21. Dezember in den Nasdaq 100 aufgenommen wird, nur gut einen Monat nach dem Börsengang. Möglich macht das eine Schnellaufnahme-Regel für frisch gelistete Schwergewichte. Laut JPMorgan müssen Fonds, die den Index nachbilden, Anthropic-Aktien für mehr als 12 Milliarden Dollar kaufen, darunter der bekannte ETF QQQ. Die Aktie schloss am Donnerstag bei 121,04 Dollar, rund 46 Prozent über dem Ausgabepreis von 83 Dollar.",
+      "warum_wichtig": "Wer einen Nasdaq-100-ETF besitzt, hält ab Weihnachten automatisch auch Anthropic.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/anthropic-nasdaq-100-aufnahme-sp-500/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-wirtschaft-3",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "US-Wirtschaft verliert im November überraschend 6.000 Jobs, Fed entscheidet nächste Woche",
+      "text": "Die USA haben im November unerwartet 6.000 Stellen verloren, Ökonomen hatten ein Plus von 90.000 erwartet. Die Arbeitslosenquote sank leicht auf 4,0 Prozent, die Zahlen für September und Oktober wurden um 78.000 Stellen nach unten korrigiert. Die US-Notenbank Fed berät nächste Woche über den Leitzins, laut BBC wird weithin eine Zinserhöhung erwartet.",
+      "warum_wichtig": "Die schwachen Daten könnten die Fed bei ihrer letzten Sitzung des Jahres zögern lassen und bewegen die Börsen.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/audio/wall-street/wall-street-arbeitsmarkt-schockierend-schwach-openai-sieht-weniger-wachstum/100275183.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-tirol-1",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Gradnitzer verlässt im Frühjahr 2027 den Vorstand der Brenner-Basistunnel-Gesellschaft",
+      "text": "Martin Gradnitzer, österreichischer Vorstand der BBT SE, legt sein Mandat mit der Jahresbilanz im April 2027 auf eigenen Wunsch zurück. Der Posten wird im Jänner 2027 ausgeschrieben. Zuletzt war das Management wegen verzögerter Fertigstellung, gestiegener Kosten und Sicherheit auf der Baustelle in die Kritik geraten, Ende November war der maschinelle Vortrieb abgeschlossen. Der Tunnel soll laut Berichten erst 2034 eröffnet werden.",
+      "warum_wichtig": "Der Wechsel an der Spitze fällt in die Endphase des Rohbaus des wichtigsten Infrastrukturprojekts der Region.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382324/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352609/brennerbasistunnel-vorstand-gradnitzer-geht-im-fruehjahr-2027?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-tirol-2",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Gutachten: Hochwasserschutz im Ötztal braucht Maßnahmen, Kraftwerk Kaunertal wird gestützt",
+      "text": "Das Land Tirol hat zwei unabhängige Gutachten präsentiert. Die Studie zum Ötztal sieht Handlungsbedarf und prüft unter anderem einen Stollen bei Sölden, Rückhalteräume und 13 Becken in den Seitentälern sowie Wasserableitungen aus der Venter und gegebenenfalls der Gurgler Ache zum Speicher Gepatsch im Kaunertal. Eine zweite Studie stützt den umstrittenen Ausbau des Kraftwerks Kaunertal. Welche Maßnahmen machbar sind, ist offen, das Land will eine Arbeitsgruppe mit den Gemeinden einsetzen.",
+      "warum_wichtig": "Die Gutachten verknüpfen den Hochwasserschutz im Ötztal mit dem umstrittenen Kraftwerksprojekt und bereiten so die politische Entscheidung vor.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382422/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948426/hochwasserschutz-im-oetztal-kaunertal-plaene-feiern-comeback"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-tirol-3",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Cyberangriff auf die Arlberger Bergbahnen, 144 Gigabyte Daten erbeutet",
+      "text": "Die Arlberger Bergbahnen bestätigen einen Cyberangriff zum Saisonstart. Die Täter sollen 144 Gigabyte Daten erbeutet haben, darunter sensible Mitarbeiterdaten. Daten von Skigästen sind laut Vorstand nicht betroffen, der Seilbahnbetrieb lief ungestört weiter.",
+      "warum_wichtig": "Mitarbeiter müssen mit dem Missbrauch ihrer Daten rechnen, während der Betrieb in einer der größten Skiregionen Tirols nicht beeinträchtigt ist.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948438/hacker-attackieren-arlberger-bergbahnen-massiver-datenklau-zum-saisonstart"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-startups-1",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Inferenz-Startup Baseten sammelt 3 Milliarden Dollar bei 30 Milliarden Dollar Bewertung ein",
+      "text": "Das KI-Infrastruktur-Startup Baseten hat laut TechCrunch eine Series-G-Runde über drei Milliarden Dollar abgeschlossen, in zwei Tranchen bei Bewertungen von 26 und 30 Milliarden Dollar. Angeführt wird sie von Sands Capital und Altimeter Capital, unter den Investoren ist auch Nvidia. Im Juni hatte Baseten 1,5 Milliarden Dollar bei bis zu 13 Milliarden Dollar Bewertung erhalten, die Bewertung hat sich damit mehr als verdoppelt.",
+      "warum_wichtig": "Der Betrieb von KI-Modellen, die sogenannte Inferenz, wird zum eigenen Milliardengeschäft neben dem Training.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
