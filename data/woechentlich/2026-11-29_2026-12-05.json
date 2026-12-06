@@ -1,0 +1,806 @@
+{
+  "format": "woechentlich",
+  "titel": "Woche vom 29. November bis 5. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-11-29",
+    "bis": "2026-12-05"
+  },
+  "erschienen": "2026-12-06T03:37:52+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-11-29_2026-12-05-weltpolitik-1",
+      "datum": "2026-12-01",
+      "datum_bis": "2026-12-05",
+      "titel": "Russland greift Kiew tagelang an, die EU spricht von möglichen Kriegsverbrechen",
+      "text": "Seit dem 1. Dezember überzieht Russland die Ukraine mit Raketen, Marschflugkörpern und Drohnen; allein in Kiew starben in mehreren Wellen mehr als 20 Menschen. Am 2. Dezember schlug eine Drohne vor der deutschen Botschaft ein, am 3. Dezember traf eine Drohne ein Einkaufszentrum im Bezirk Obolon, laut ukrainischen Angaben mit mindestens fünf Toten. Die NATO-Außenminister streiten laut tagesschau und FAZ, ob russische Geschosse schon im ukrainischen Luftraum abgeschossen werden sollen. Am Samstag bewertete die EU die Angriffe als mögliche Kriegsverbrechen, der Kreml nannte Gespräche mit den Europäern laut ORF sinnlos.",
+      "warum_wichtig": "Die Angriffe auf zivile Orte und Botschaften verschärfen den Streit in der NATO über ein direktes Eingreifen im Luftkrieg.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449926/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-weltpolitik-2",
+      "datum": "2026-11-29",
+      "datum_bis": "2026-12-03",
+      "titel": "Israel: Zustimmung zur Gaza-Truppe, Regierungsbildung ohne Einigung",
+      "text": "Israel hat unter US-Druck erstmals der Entsendung einer internationalen Stabilisierungstruppe nach Gaza zugestimmt, die unter US-Kommando die Waffenruhe absichern soll; ein Einsatz könnte laut Insidern im Jänner beginnen. Bei der Regierungsbildung brachte ein Treffen von Oppositionschef Gadi Eisenkot und Ministerpräsident Benjamin Netanjahu am 29. November kein Ergebnis. Am 3. Dezember distanzierten sich sechs Abgeordnete von Naftali Bennetts Bündnis laut BBC von ihrem Chef und wollen ohne ihn mit Eisenkot weiterverhandeln. Eine tragfähige Mehrheit steht weiter aus.",
+      "warum_wichtig": "Offen bleibt, ob Israel eine Regierung ohne Netanjahu bekommt und ob aus der Waffenruhe in Gaza eine dauerhafte Ordnung wird.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351678/israel-billigt-entsendung-einer-internationalen-friedenstruppe-nach-gaza"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449603/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-weltpolitik-3",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Estland schließt alle Grenzübergänge zu Russland",
+      "text": "Estland hat am Dienstag alle Grenzübergänge zu Russland geschlossen und will die Maßnahme in sechs Monaten überprüfen. Die Regierung reagiert auf mutmaßlich russische Anschläge, zuletzt auf eine estnische Drohnenfabrik. Laut DER STANDARD bleibt nur der Gütertransport per Bahn möglich, Familien in Grenzorten wie Narva werden getrennt.",
+      "warum_wichtig": "Ein NATO-Staat riegelt seine Grenze zu Russland ab, ein deutlicher Schritt in der Eskalation zwischen Russland und dem Westen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351902/estland-schliesst-grenze-zu-russland-die-massnahme-die-familien-entzweit"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-weltpolitik-4",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Kim Jong Un besucht erstmals offiziell China",
+      "text": "Nordkoreas Machthaber Kim Jong Un wurde von Staatschef Xi Jinping in Peking mit militärischen Ehren empfangen. Es ist sein erster offizieller Staatsbesuch in China, frühere Besuche waren Arbeitsbesuche. Laut chinesischen Staatsmedien sicherte Xi weiter feste Unterstützung zu, beide wollen enger zusammenarbeiten. Der Besuch fällt zwei Wochen vor ein Treffen von Xi und US-Präsident Trump beim G20-Gipfel in Florida.",
+      "warum_wichtig": "Die Aufwertung Nordkoreas durch Peking verschiebt das Kräfteverhältnis vor dem G20-Treffen von Xi und Trump.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449794/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-weltpolitik-5",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "Fünf Tote bei Explosion im russischen Atomforschungszentrum Sarow",
+      "text": "Im abgeschirmten Atomforschungszentrum Sarow starben am Donnerstagabend nach russischen Angaben fünf Menschen bei einer Explosion und einem Brand. Rosatom spricht von der Selbstentzündung eines pulvergefüllten Geschosses in einer Munitionsproduktion, laut Reuters nannte das Institut dagegen eine Treibstoffexplosion. Russische Behörden schließen eine Strahlengefahr aus; in Österreich und Deutschland wurde bisher keine erhöhte Radioaktivität gemessen.",
+      "warum_wichtig": "Sarow ist Russlands wichtigster Standort der Kernwaffenforschung, und die widersprüchlichen Angaben zur Ursache sind bisher nicht unabhängig überprüfbar.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450127/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/jetzt/livebericht/3000000352625/fuenf-tote-nach-schwerem-zwischenfall-in-russischer-atomanlage?ref=rss"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948434/fuenf-tote-bei-explosion-von-sprengstoff-in-russischer-atombomben-fabrik"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-politik-1",
+      "datum": "2026-11-29",
+      "datum_bis": "2026-11-30",
+      "titel": "Spanien wählt rechts, Sánchez tritt als Parteichef zurück",
+      "text": "Bei der Parlamentswahl wurde die konservative Volkspartei von Alberto Núñez Feijóo laut vorläufigem Ergebnis mit 132 Sitzen stärkste Kraft, die Sozialisten kamen auf 116 und die rechte Vox auf 52 Sitze. PP und Vox haben zusammen eine Mehrheit, nötig sind 176 von 350 Sitzen. Pedro Sánchez räumte die Niederlage ein und gab den Parteivorsitz ab, laut tagesschau legte er auch sein Mandat nieder. Feijóo muss sich nun mit Vox auf eine Zusammenarbeit einigen.",
+      "warum_wichtig": "Spanien bekommt nach acht Jahren einen Machtwechsel, und die Rechtspopulisten von Vox könnten erstmals in Madrid mitregieren.",
+      "themen": [
+        "politik",
+        "weltpolitik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449620/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351668/spanien-entschied-sich-fuer-die-rechtswende?ref=rss"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-rechtes-lager-aus-pp-und-vox-siegt-accg-201728153.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-politik-2",
+      "datum": "2026-11-29",
+      "datum_bis": "2026-11-30",
+      "titel": "Schweden: Parlament wählt Kristersson zum Ministerpräsidenten",
+      "text": "Das schwedische Parlament hat Ulf Kristersson nach mehr als zwei Monaten Blockade zum Ministerpräsidenten gewählt. Möglich wurde das, weil die Zentrumspartei am Sonntag die Seite wechselte. Die Mitte-rechts-Minderheitsregierung bleibt laut F.A.Z. auf die Schwedendemokraten angewiesen, die nicht zur Koalition gehören.",
+      "warum_wichtig": "Schweden bekommt eine Regierung ohne eigene Mehrheit, deren Haltbarkeit von Parteien mit gegensätzlichen Interessen abhängt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449670/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/ulf-kristersson-in-schweden-zum-ministerpraesidenten-wiedergewaehlt-201729681.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-politik-3",
+      "datum": "2026-11-30",
+      "datum_bis": null,
+      "titel": "FDP kippt das Verbot gemeinsamer Abstimmungen mit der AfD",
+      "text": "Der FDP-Vorstand hat einen früheren Beschluss aufgehoben, der Abstimmungen gemeinsam mit der AfD ausschloss. Ab sofort dürfen Mandatsträger der Partei auch mit der AfD stimmen. Parteichef Kubicki nennt das, die Beschlusslage der Wirklichkeit anzupassen; laut F.A.Z. geht ein Riss durch die Partei.",
+      "warum_wichtig": "Die FDP gibt eine Abgrenzung auf, die bisher für fast alle anderen Parteien in Deutschland galt, und löst eine Debatte über die Brandmauer aus.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/verhaeltnis-zur-afd-die-fdp-streitet-ueber-die-brandmauer-201729865.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-politik-4",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Österreich: Ministerrat beschließt Klimagesetz mit Ziel Klimaneutralität bis 2040",
+      "text": "Die Bundesregierung hat das Klimagesetz im Ministerrat beschlossen und im Parlament eingebracht. Es hält am Ziel der Klimaneutralität bis 2040 fest und enthält eine Standortklausel für wirtschaftliche Krisen sowie einen Korrekturmechanismus bei verfehlten Zielen. Der konkrete Klimafahrplan soll erst im nächsten Jahr folgen. Wirtschaft und FPÖ kritisieren das Ziel, den Grünen geht das Gesetz nicht weit genug.",
+      "warum_wichtig": "Österreich legt erstmals seit Jahren wieder einen verbindlichen Rahmen für Klimaziele fest und will damit EU-Strafzahlungen vermeiden.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449882/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352191/ministerrat-beschloss-klimagesetz-uvp-novelle-und-co2-speicherung?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-politik-5",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Österreich: Regierung und Grüne einigen sich bei der Wehrdienstreform",
+      "text": "Der Wehrdienst soll insgesamt um drei Monate länger werden: ein Monat Truppenübung nach den ersten sechs Monaten und zwei Monate Milizübungen über mehrere Jahre verteilt. Die Grünen wollen laut Verhandlerkreisen der Verlängerung des Zivildienstes zur nötigen Zweidrittelmehrheit verhelfen. Die Vergütung im Zivildienst dürfte steigen. Der Nationalrat soll in der kommenden Woche abstimmen.",
+      "warum_wichtig": "Mit der grünen Zustimmung zeichnet sich die Zweidrittelmehrheit für die längere Dienstpflicht ab.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352543/bei-wehrdienstreform-zeichnet-sich-ein-durchbruch-ab"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41520554/wehrdienstreform-auf-schiene-es-schaut-gut-aus-fuer-zustimmung-der-gruenen-beim-zivildienst"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948370/wehrdienstreform-auf-schiene-gruene-duerften-bei-zivildienst-zustimmen"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-ki-1",
+      "datum": "2026-11-30",
+      "datum_bis": "2026-12-01",
+      "titel": "Anthropic verschiebt das Training des nächsten Modells, Amodei fordert Regeln",
+      "text": "Anthropic schiebt das Vortraining der nächsten Modellgeneration von November auf Jänner, mindestens sechs Wochen später als geplant, und will mehr als 100 weitere Beschäftigte in Sicherheitsteams versetzen. In einem Beitrag fordert Konzernchef Dario Amodei gesetzliche Risikoprüfungen mit unabhängigen Tests und eine Pause von 60 oder 90 Tagen für KI, die sich weitgehend selbst verbessert. Intern testet Anthropic eine Wartezeit von 14 Tagen, bevor neue Modelle an Nachfolgern mitarbeiten. OpenAI rief ebenfalls zu Grenzen für Superintelligenz auf, nannte aber laut TechCrunch keine staatliche Rolle.",
+      "warum_wichtig": "Ein führender KI-Anbieter bremst freiwillig und verlangt verbindliche Regeln für die ganze Branche, was Veröffentlichungen und Gesetzgebung beeinflussen kann.",
+      "themen": [
+        "ki",
+        "politik"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449720/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-ki-2",
+      "datum": "2026-12-01",
+      "datum_bis": "2026-12-05",
+      "titel": "KI findet Schwächen in Verschlüsselung: Behörden warnen, Chrome zieht nach",
+      "text": "Anthropic berichtete am 1. Dezember, ein Modell habe theoretische Schwächen in den Verfahren ML-KEM und ML-DSA gefunden; sie seien in der Praxis dramatisch langsamer als bestehende Methoden und gefährdeten heutige Systeme nicht. Am 3. Dezember forderten NSA, CISA und das Weiße Haus den raschen Umstieg auf quantensichere Verfahren, große KI- und Technikfirmen unterstützten die Leitlinien. Google kündigte an, dass Chrome ab dem 15. März 2027 Zertifizierungsstellen mit ECDSA-P-256-Schlüsseln das Vertrauen entzieht. Am Samstag stellten OpenAI und Anthropic gemeinsam klar, dass keine unmittelbare Bedrohung besteht; beide wollen ihre Sicherheitsvorkehrungen bis Mitte 2027 umstellen.",
+      "warum_wichtig": "Erstmals fordern Behörden und die großen KI-Firmen gemeinsam, die Verschlüsselung wegen KI schneller zu erneuern, was auch Website-Betreiber betrifft.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/nsa-cisa-und-oncd-warnen-vor-ki-risiken-fuer-aktuelle-verschluesselungssysteme/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-ki-3",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Claude bekommt eine eigene App für die Apple Watch",
+      "text": "Anthropic hat eine eigene Claude-App für die Apple Watch veröffentlicht, die sich per Sprache bedienen lässt. Sie steht allen Tarifen offen, auch dem kostenlosen. Auf der Uhr lassen sich Tempo, Modell, Sprache und Stimme einstellen, Claude kann auf Erinnerungen, Standort und Kalender zugreifen. Voraussetzung sind watchOS 26 und ein gekoppeltes iPhone mit der aktuellen Claude-App.",
+      "warum_wichtig": "Claude lässt sich damit direkt am Handgelenk nutzen, ohne das Handy in die Hand zu nehmen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Gemini-bekommt-Computer-Use-auf-dem-Mac-Claude-eine-Apple-Watch-App-11539875.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-ki-4",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "AWS bietet Claude erstmals in den eigenen Rechenzentren von Kunden an",
+      "text": "Auf der Hausmesse re:Invent hat Amazon Web Services angekündigt, dass Unternehmen Claude künftig in ihren eigenen Rechenzentren betreiben können, über die AI Factories und Amazon Bedrock. Die Kunden stellen Strom und Platz, Amazon liefert und betreibt den Rest. Eine neue Version der Nitro-Hardware soll sicherstellen, dass weder AWS noch der Modellanbieter Zugriff auf Eingaben und Ergebnisse haben. Preise und einen Starttermin nennt der Bericht nicht.",
+      "warum_wichtig": "Streng regulierte Unternehmen, die ihre Daten nicht in die Cloud geben dürfen, können Claude damit erstmals nutzen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-ki-5",
+      "datum": "2026-12-01",
+      "datum_bis": "2026-12-04",
+      "titel": "OpenAI: Finanzierungsrunde schrumpft, Umsatzziel wird laut Bericht verfehlt",
+      "text": "OpenAI hat laut Financial Times Mühe, eine neue Runde abzuschließen: Das Ziel sank von 30 auf höchstens 20 Milliarden Dollar, die Bewertung von mindestens 1,4 auf 1,25 Billionen Dollar. Laut Wall Street Journal lag der auf das Jahr hochgerechnete Umsatz Ende November bei rund 50 Milliarden Dollar, knapp 20 Prozent unter dem internen Ziel für das vierte Quartal. Als Hauptgrund gilt der holprige Start von GPT-6.2. Der Bericht löste laut Bloomberg einen Abverkauf bei KI-Aktien aus.",
+      "warum_wichtig": "Nach Anthropics Börsengang gewichtet der Kapitalmarkt die großen KI-Firmen neu, und OpenAI gerät vor einem möglichen Börsengang unter Druck.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/chatgpt-hersteller-bekommt-nicht-genug-geld-zusammen-investoren-werden-vorsichtig/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/openai-investoren-zoegern-20-milliarden-runde/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-wirtschaft-1",
+      "datum": "2026-11-30",
+      "datum_bis": "2026-12-05",
+      "titel": "Nvidia-Chef Huang unter Druck: Chip-Schmuggel nach China im Kongress",
+      "text": "Nvidia versprach am 30. November strengere Kontrollen gegen Chip-Schmuggel. Jensen Huang sagte danach vor Ausschüssen des Repräsentantenhauses und des Senats aus und räumte laut DER STANDARD erstmals ein, von der Umleitung von KI-Chips nach China gewusst zu haben. Zu seiner nicht gemeldeten Beziehung zu einer mutmaßlichen chinesischen Spionin sagte er, er hätte vorsichtiger sein sollen. Im veröffentlichten Protokoll der nicht öffentlichen Anhörung sagte er laut TechCrunch 138 Mal, er könne sich nicht erinnern; Nvidia verschob seinen Quartalsbericht.",
+      "warum_wichtig": "Der Fall belastet den wertvollsten Chipkonzern und könnte schärfere Exportregeln für KI-Chips nach sich ziehen.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352105/nvidia-chef-r228umt-wissen-252ber-chip-umleitung-nach-china-ein?ref=rss"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-wirtschaft-2",
+      "datum": "2026-12-03",
+      "datum_bis": "2026-12-05",
+      "titel": "Bitcoin stürzt auf rund 41.000 Dollar ab",
+      "text": "Nach der Verschlüsselungswarnung der US-Behörden rutschte Bitcoin am 3. Dezember zeitweise unter 53.000 Dollar, n-tv nennt ein Minus von 11,7 Prozent. In der Nacht auf Samstag brach der Kurs binnen einer halben Stunde von etwa 47.500 auf 42.000 Dollar ein und fiel zeitweise unter 41.000 Dollar, der tiefste Stand seit Anfang 2024. Dazu kamen laut DER STANDARD Zwangsverkäufe am Terminmarkt. Cybersecurity-Aktien legten zweistellig zu, Experten halten die Panik laut Trending Topics für übertrieben.",
+      "warum_wichtig": "Die Märkte preisen erstmals ein, dass KI die Sicherheit von Kryptowährungen und Banken langfristig gefährden könnte.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Unter-53-000-Dollar-Sorge-um-Verschluesselung-drueckt-Bitcoin-auf-Zweijahrestief-11547671.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/KI-Sicherheitsbedenken-reissen-Bitcoin-in-den-Keller-id31607337.html"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/nsa-warnung-cyber-aktien-kursfeuerwerk/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-wirtschaft-3",
+      "datum": "2026-11-30",
+      "datum_bis": "2026-12-04",
+      "titel": "Inflation sinkt, EZB dürfte erhöhen; US-Arbeitsmarkt schrumpft vor Fed-Sitzung",
+      "text": "Im Euroraum fiel die Inflation im November auf 3,7 Prozent nach 4,0 Prozent im Oktober, erwartet worden waren laut Reuters 3,9 Prozent; Fachleute rechnen trotzdem mit einer Zinserhöhung der EZB im Dezember. In Deutschland sank die Rate auf 2,6 Prozent. In den USA gingen im November unerwartet 6.000 Stellen verloren, Ökonomen hatten ein Plus von 90.000 erwartet. Die Fed berät nächste Woche über den Leitzins, laut BBC wird weithin eine Erhöhung erwartet.",
+      "warum_wichtig": "Die Zinsentscheidungen der kommenden Tage bestimmen, wie teuer Kredite und Wohnbaudarlehen werden.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000351828/sinkende-oelpreise-und-tankrabatt-deutsche-inflationsrate-sinkt-auf-26-prozent"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-wirtschaft-4",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Warren Buffett ist mit 96 Jahren gestorben",
+      "text": "Der US-Investor Warren Buffett, wegen seines Erfolgs Orakel von Omaha genannt, ist im Alter von 96 Jahren gestorben. Er baute Berkshire Hathaway zu einem der wertvollsten Konzerne der Welt aus und versprach, mehr als 99 Prozent seines Vermögens zu spenden. Die Börsenwelt blickt nun auf die Zukunft von Berkshire.",
+      "warum_wichtig": "Buffetts Anlagephilosophie hat Generationen von Privatanlegern geprägt, auch jener, die über ETFs sparen.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352104/legend228rer-us-investor-warren-buffett-gestorben?ref=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-wirtschaft-5",
+      "datum": "2026-12-04",
+      "datum_bis": null,
+      "titel": "TSMC investiert weitere 100 Milliarden Dollar in Arizona",
+      "text": "Der taiwanische Chipfertiger TSMC baut seinen Standort in Arizona aus und investiert weitere 100 Milliarden Dollar. Damit steigt die Gesamtinvestition in den USA auf 365 Milliarden Dollar; das Gelände soll zwölf Anlagen zur Chipfertigung und Montage sowie ein Forschungszentrum umfassen. Konzernchef C. C. Wei erwartet 18.000 direkte und 20.000 indirekte Arbeitsplätze.",
+      "warum_wichtig": "Ein großer Teil der weltweiten Spitzenchips für KI wird damit künftig in den USA gefertigt.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/tech-tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa/100275239.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352725/tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-tirol-1",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "Landecker Tunnel auf der A12 ab 7. Dezember wieder offen",
+      "text": "Nach acht Wochen Vollsperre seit dem 12. Oktober gibt die ASFINAG den Landecker Tunnel am 7. Dezember wieder frei. Es entstanden eine 36 Meter lange Lüfternische und 50 neue Abluftöffnungen, rund 120 Arbeiter waren im Schichtbetrieb im Einsatz. Größere Störungen gab es laut ASFINAG während der Sperre nicht.",
+      "warum_wichtig": "Pendler und Reisende im Oberland und am Arlberg müssen ab Montag nicht mehr über die Umleitung fahren.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382016/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-tirol-2",
+      "datum": "2026-12-03",
+      "datum_bis": null,
+      "titel": "2027: 36 Lkw-Dosiertage bei Kufstein-Nord, Luegbrücke oft zweispurig",
+      "text": "Im kommenden Jahr soll der Lkw-Verkehr bei Kufstein-Nord an 36 Tagen dosiert werden, 2026 waren es 30. Eine Dosierung dauert im Schnitt 4,5 Stunden. Auf der Luegbrücke der Brennerautobahn sind 2027 in Richtung Süden an 205 und in Richtung Norden an 193 Tagen zwei Fahrstreifen pro Richtung offen, unter anderem von Juni bis September und rund um Feiertage und Schulferien.",
+      "warum_wichtig": "Reisende und Pendler können abschätzen, an welchen Tagen Grenzdosierung und Großbaustelle den Verkehr bremsen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382171/"
+        },
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382165/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-tirol-3",
+      "datum": "2026-12-01",
+      "datum_bis": "2026-12-04",
+      "titel": "Brennerbasistunnel: Bewegung beim Nordzulauf, Vorstand Gradnitzer geht",
+      "text": "Der deutsche Verkehrsminister Steffen Bilger sagte nach Beratungen mit der bayerischen Staatsregierung, es sei Zeit für Entscheidungen beim Nordzulauf; im Jänner soll der Verkehrsausschuss des Bundestags eine Anhörung abhalten. Martin Gradnitzer, österreichischer Vorstand der Tunnelgesellschaft BBT SE, legt sein Mandat im April 2027 auf eigenen Wunsch zurück, der Posten wird im Jänner ausgeschrieben. Zuletzt stand das Management wegen Verzögerungen und gestiegener Kosten in der Kritik; der Tunnel soll laut Berichten erst 2034 eröffnet werden.",
+      "warum_wichtig": "Ohne Nordzulauf bleibt der Brennerbasistunnel ein Engpass, und der Wechsel an der Spitze fällt in die Endphase des Rohbaus.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3381942/"
+        },
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382324/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352609/brennerbasistunnel-vorstand-gradnitzer-geht-im-fruehjahr-2027?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-tirol-4",
+      "datum": "2026-12-04",
+      "datum_bis": "2026-12-05",
+      "titel": "Ötztal: Gutachten zum Hochwasserschutz, Ötztaler lehnen Wasserableitung ab",
+      "text": "Das Land Tirol hat zwei Gutachten vorgestellt. Die Studie zum Ötztal sieht Handlungsbedarf und prüft unter anderem einen Stollen bei Sölden, Rückhalteräume, 13 Becken in den Seitentälern und Wasserableitungen zum Speicher Gepatsch im Kaunertal. Eine zweite Studie stützt den umstrittenen Ausbau des Kraftwerks Kaunertal. Die Ötztaler lehnen die Ableitung ihres Wassers laut Tiroler Tageszeitung klar ab, die Tiwag fühlt sich bestätigt. Das Land will eine Arbeitsgruppe mit den Gemeinden einsetzen.",
+      "warum_wichtig": "Die Gutachten verknüpfen den Hochwasserschutz im Ötztal mit dem umstrittenen Kraftwerksprojekt und bereiten die politische Entscheidung vor.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382422/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948426/hochwasserschutz-im-oetztal-kaunertal-plaene-feiern-comeback"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-tirol-5",
+      "datum": "2026-12-01",
+      "datum_bis": null,
+      "titel": "Neuer Fahrplan ab 13. Dezember, Einschränkungen am Deutschen Eck",
+      "text": "Ab 13. Dezember gilt der neue Fahrplan des Verkehrsverbundes Tirol, Züge, Busse und Straßenbahn haben teils geänderte Abfahrtszeiten. Wegen Sanierungsarbeiten beim Deutschen Eck gibt es zudem Einschränkungen für Bahnfahrer.",
+      "warum_wichtig": "Pendler und Reisende müssen ab Mitte Dezember mit anderen Abfahrtszeiten und Einschränkungen auf der Bahnstrecke rechnen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948205/neuer-oeffi-fahrplan-in-tirol-welche-verbindungen-neu-sind-und-wo-gestrichen-wird"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-startups-1",
+      "datum": "2026-12-02",
+      "datum_bis": "2026-12-04",
+      "titel": "Mega-Runden: Discovery Loop, Cognition und Baseten sammeln Milliarden ein",
+      "text": "Das Startup Discovery Loop des früheren Google-Chefwissenschaftlers Jeff Dean erhielt 1,2 Milliarden Dollar in einer Seed-Runde, angeführt von Radical Ventures und Khosla Ventures; Produkte nennt die Firma noch nicht. Cognition, das Unternehmen hinter dem KI-Programmierer Devin, sammelte laut Trending Topics mehr als drei Milliarden Dollar bei einer Bewertung von 78 Milliarden Dollar ein, nach 48 Milliarden im September. Das Inferenz-Startup Baseten schloss eine Runde über drei Milliarden Dollar bei bis zu 30 Milliarden Dollar Bewertung ab, auch Nvidia ist beteiligt.",
+      "warum_wichtig": "Trotz Sorgen um OpenAI fließt weiter Kapital in KI-Firmen, mit stark steigenden Bewertungen.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/cognition-78-milliarden-dollar-bewertung-cursor/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-startups-2",
+      "datum": "2026-11-29",
+      "datum_bis": null,
+      "titel": "Indisches KI-Startup Rocket stellt den Betrieb zum 31. Dezember ein",
+      "text": "Rocket, ein indischer Konkurrent von Lovable und Replit für KI-gestütztes Programmieren, schließt Ende Dezember. Investoren hatten eine geplante Runde von 40 bis 50 Millionen Dollar abgesagt, dem Unternehmen blieb nur noch Geld für wenige Monate. Rocket hatte laut TechCrunch zuvor 15 Millionen Dollar in einer Seed-Runde eingesammelt. Nutzer sollen ihren Code und ihre Daten bis dahin herunterladen.",
+      "warum_wichtig": "Auch im KI-Boom scheitern Startups, wenn Folgefinanzierungen ausbleiben.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29_2026-12-05-startups-3",
+      "datum": "2026-12-02",
+      "datum_bis": null,
+      "titel": "Innsbrucker Naturgefahren-Startup GMD beantragt Sanierungsverfahren",
+      "text": "Das Innsbrucker GreenTech GMD, das mit KI und eigener Sensorik vor Naturgefahren warnt, hat ein Sanierungsverfahren mit Eigenverwaltung beantragt. Das Startup war erst im August in die Schweiz expandiert. Laut Tiroler Tageszeitung blieben Förderungen aus, acht Beschäftigte verlieren ihren Job.",
+      "warum_wichtig": "Ein Tiroler Technologie-Startup scheitert nach zwei Jahren, weil Förderungen ausbleiben.",
+      "themen": [
+        "startups",
+        "tirol"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "brutkasten",
+          "url": "https://brutkasten.com/artikel/insolvenz-tiroler-naturgefahren-startup-beantragt-sanierungsverfahren"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948262/foerderungen-blieben-aus-tiroler-ki-start-up-nach-zwei-jahren-pleite"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": [
+    {
+      "typ": "finanzierungsrunden",
+      "thema": "startups",
+      "titel": "Finanzierungsrunden der Woche",
+      "eintraege": [
+        {
+          "name": "Cognition",
+          "betrag": "mehr als 3 Milliarden Dollar",
+          "land": "USA",
+          "bereich": "KI-Software-Entwicklung (Devin)",
+          "investoren": "Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, Avenir",
+          "datum": "2026-12-03",
+          "quelle": {
+            "name": "Trending Topics",
+            "url": "https://www.trendingtopics.eu/cognition-78-milliarden-dollar-bewertung-cursor/"
+          }
+        },
+        {
+          "name": "Baseten",
+          "betrag": "3 Milliarden Dollar",
+          "land": "USA",
+          "bereich": "KI-Infrastruktur, Inferenz",
+          "investoren": "Sands Capital, Altimeter Capital, Nvidia",
+          "datum": "2026-12-03",
+          "quelle": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+          }
+        },
+        {
+          "name": "Discovery Loop",
+          "betrag": "1,2 Milliarden Dollar",
+          "land": "USA",
+          "bereich": "KI-Forschung",
+          "investoren": "Radical Ventures, Khosla Ventures, Lightspeed, Kleiner Perkins, Alphabet",
+          "datum": "2026-12-02",
+          "quelle": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+          }
+        },
+        {
+          "name": "Eon",
+          "betrag": "250 Millionen Dollar",
+          "land": "USA",
+          "bereich": "KI-Daten, Backup",
+          "investoren": null,
+          "datum": "2026-12-01",
+          "quelle": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+          }
+        },
+        {
+          "name": "Nuvacore",
+          "betrag": "200 Millionen Dollar",
+          "land": "USA",
+          "bereich": "Hardware, Prozessoren",
+          "investoren": "Coatue",
+          "datum": "2026-11-30",
+          "quelle": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+          }
+        },
+        {
+          "name": "Riverlane",
+          "betrag": "140 Millionen Dollar",
+          "land": "Großbritannien",
+          "bereich": "Hardware, Quantencomputing",
+          "investoren": "Nvidia, AMD",
+          "datum": "2026-11-30",
+          "quelle": {
+            "name": "Sifted",
+            "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/"
+          }
+        },
+        {
+          "name": "Reonic",
+          "betrag": "40 Millionen Euro",
+          "land": "Deutschland",
+          "bereich": "KI-Software für erneuerbare Energien",
+          "investoren": "Lazard, Elaia, Acton Capital",
+          "datum": "2026-12-01",
+          "quelle": {
+            "name": "Sifted",
+            "url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/"
+          }
+        }
+      ]
+    }
+  ]
+}
