@@ -1,0 +1,347 @@
+{
+  "format": "taeglich",
+  "titel": "Samstag, 5. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-05",
+    "bis": "2026-12-05"
+  },
+  "erschienen": "2026-12-06T03:08:11+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "startups"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-05-weltpolitik-1",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "US-Armee richtet Fort-Hood-Attentäter Nidal Hasan hin",
+      "text": "Nach der Ablehnung eines Aufschubs durch das Oberste Gericht am Freitag wurde Nidal Hasan am Samstag in Texas hingerichtet. Er hatte 2009 auf dem Stützpunkt Fort Hood 13 Menschen getötet und 32 verletzt. Laut ORF ist es die erste Militärhinrichtung seit 65 Jahren; sie wurde laut Der Standard durch ein Erschießungskommando vollstreckt.",
+      "warum_wichtig": "Die Vollstreckung eines Militärurteils nach Jahrzehnten Pause setzt einen Präzedenzfall für die Todesstrafe in den USA.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450207/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352793/us-milit228r-attent228ter-durch-erschie223ungskommando-hingerichtet?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-weltpolitik-2",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "EU wertet russische Angriffe auf Zivilisten als mögliche Kriegsverbrechen",
+      "text": "Nach den Angriffen auf Kiew der vergangenen Tage mit mehr als 20 Toten verurteilte die EU am Samstag die Attacken als möglicherweise Kriegsverbrechen. Außenbeauftragte Kallas sprach laut FAZ von anhaltenden und systematischen Angriffen auf Zivilisten. Der Kreml nannte Gespräche mit den Europäern laut ORF sinnlos.",
+      "warum_wichtig": "Die EU bewertet Russlands Angriffe auf Zivilisten juristisch schärfer, während der Kreml Gespräche mit Europa ablehnt.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450185/"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-eu-haelt-juengste-angriffe-auf-ukraine-fuer-moegliche-kriegsverbrechen-faz-110683325.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-weltpolitik-3",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "Geiselnahme an Kupfermine in Pakistan endet mit acht Toten",
+      "text": "Angreifer überfielen in der pakistanischen Provinz Belutschistan ein Arbeiterlager des Kupfer- und Goldprojekts Reko Diq von Barrick Mining und nahmen Geiseln. Die Armee beendete die Geiselnahme, acht Menschen kamen ums Leben. Laut Der Standard waren darunter ein Australier, zwei Südafrikaner und fünf Pakistaner; laut Handelsblatt macht Pakistan Indien für den Überfall verantwortlich.",
+      "warum_wichtig": "Der Angriff trifft ein großes ausländisches Bergbauprojekt und verschärft die Sicherheitslage in Belutschistan.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450215/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352779/separatisten-252berfallen-bergbauprojekt-in-pakistan-geiseln-genommen?ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/terrorangriff-in-unruheregion-armee-beendet-geiselnahme-in-pakistan-acht-arbeiter-getoetet/100275277.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-politik-1",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "Deutsche Grüne bestätigen Parteispitze und beschließen Vermögensteuer ab 100 Millionen Euro",
+      "text": "Auf dem Bundesparteitag in Berlin wurden Franziska Brantner mit gut 80 Prozent und Felix Banaszak mit rund 82 Prozent der Delegiertenstimmen im Amt bestätigt. Gegen den Willen der Parteispitze setzte sich eine Vermögensteuer ab 100 Millionen Euro durch, die Spitze wollte erst ab 500 Millionen Euro besteuern. Sven Giegold wurde laut FAZ zum ersten gewählten Generalsekretär der Partei gewählt.",
+      "warum_wichtig": "Die Grünen legen ihre Führung und ihre Steuerpolitik für die nächsten zwei Jahre fest, und die Parteibasis setzt sich gegen die Spitze durch.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352778/gr252nen-spitze-unterliegt-auf-parteitag-bei-verm246gensteuer?ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/parteitag-brantner-und-banaszak-als-gruenen-chefs-wiedergewaehlt/100273884.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-gruene-bestaetigen-banaszak-und-brantner-an-der-parteispitze-faz-110093143.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-politik-2",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "Staatsschutz prüft Mitarbeiter von Kanzler Stocker nach China-Reise",
+      "text": "Zwei Mitarbeiter des Bundeskanzleramts nahmen auf der China-Reise von Kanzler Stocker entgegen den Sicherheitsvorgaben ihre regulären Diensthandys mit. Laut einem Sprecher wurden die Geräte nicht verwendet. Der Verfassungsschutz bzw. Staatsschutz prüft den Vorfall.",
+      "warum_wichtig": "Es geht um mögliche Spionagerisiken bei einer Regierungsreise nach China und um die Einhaltung von Sicherheitsregeln im Kanzleramt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352749/staatsschutz-prueft-mitarbeiter-von-kanzler-stocker-nach-china-besuch?ref=rss"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41524300/verfassungsschutz-ermittelt-nach-stockers-reise-nach-china"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-politik-3",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "Energiepaket der deutschen Koalition verzögert sich wegen Widerstand in der Union",
+      "text": "Das Energiepaket von Union und SPD wird voraussichtlich nicht wie geplant in der kommenden Woche im Bundestag verabschiedet. Grund ist weiterer Abstimmungsbedarf in der Union. CDU-Fraktionsvize Müller droht laut Handelsblatt mit einer Nein-Stimme.",
+      "warum_wichtig": "Die Verzögerung zeigt, dass die Koalition ihr Energiepaket vor der Winterpause womöglich nicht mehr durchbringt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/energiepolitik-reform-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/politik-fdp-waehlt-henning-hoene-in-nrw-zum-spitzenkandidaten/100137034.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-ki-1",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "OpenAI und Anthropic: Gefundene Schwachstellen in Verschlüsselung sind keine unmittelbare Bedrohung",
+      "text": "In einer gemeinsamen Erklärung bestätigen OpenAI und Anthropic erstmals offiziell, dass ihre unveröffentlichten Modelle Schwachstellen in Teilen der Internet-Verschlüsselung gefunden haben. Laut TechCrunch bestehe keine unmittelbare Bedrohung. Beide Unternehmen wollen ihre eigenen Sicherheitsvorkehrungen bis Mitte 2027 auf Post-Quanten-Verschlüsselung umstellen. Zuvor hatten am 3. Dezember NSA, CISA und das Weiße Haus gewarnt.",
+      "warum_wichtig": "Die Erklärung beruhigt nach Warnungen von Behörden und dem Kursrutsch bei Bitcoin, nennt aber einen Zeitplan für den Umstieg auf neue Verschlüsselung.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-und-anthropic-bestaetigen-offiziell-ihre-rolle-bei-ki-kryptografie-funden/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-ki-2",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "Minimax stellt offenes Modell M4 vor, das auf Huawei-Chips läuft",
+      "text": "Das chinesische Unternehmen Minimax veröffentlicht mit M4 ein offenes Modell mit 2,74 Billionen Parametern, das auf Huawei-Chips läuft. Im Benchmark zieht es laut The Decoder mit Kimi K3.1 Pro gleich, bei weniger als der Hälfte der Kosten.",
+      "warum_wichtig": "Ein offenes Spitzenmodell ohne amerikanische Chips zeigt, wie weit China bei KI-Hardware und Modellen aufgeholt hat.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-wirtschaft-1",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "Bitcoin fällt auf rund 41.000 Dollar, den tiefsten Stand seit Anfang 2024",
+      "text": "Der Bitcoin-Kurs brach in der Nacht auf Samstag binnen einer halben Stunde von etwa 47.500 auf 42.000 Dollar ein und fiel zeitweise unter 41.000 Dollar. Anleger reagierten laut Der Standard auf Berichte, dass KI Verschlüsselungen im Internet knacken könnte. Dazu kamen Zwangsverkäufe am Terminmarkt und laut Reuters eine Nachschussforderung bei Trump Media über 25 Millionen Dollar.",
+      "warum_wichtig": "Die Sorge um die Sicherheit der Kryptografie drückt erstmals deutlich auf den Kurs der wichtigsten Kryptowährung.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352768/bitcoin-crash-geht-weiter-kurs-naehert-sich-40000-dollar?ref=rss"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Bitcoin-faellt-auf-tiefsten-Stand-seit-Januar-2024-11550678.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-wirtschaft-2",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "Mercedes-Benz erhält alle deutschen Werke, Beschäftigte arbeiten länger",
+      "text": "Nach monatelangem Streit um Arbeitskosten einigen sich Mercedes-Benz und die Arbeitnehmerseite auf einen Kompromiss. Der Konzern sichert den Erhalt aller deutschen Werke zu, die Beschäftigten arbeiten dafür befristet 37,5 statt 35 Stunden pro Woche ohne Lohnausgleich. Laut Der Standard sind Milliardeninvestitionen geplant.",
+      "warum_wichtig": "Werksschließungen in Deutschland sind vom Tisch, die 35-Stunden-Woche ist bei einem der größten Autobauer aber vorübergehend aufgeweicht.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/stuttgarter-autobauer-einigung-zu-arbeitskosten-mercedes-benz-will-werke-erhalten/100275347.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352782/mercedes-benz-angestellte-muessen-25-stunden-pro-woche-mehr-arbeiten-zum-gleichen-lohn?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-wirtschaft-3",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "Nvidia-Chef Huang sagt in nicht öffentlicher Anhörung 138 Mal, er könne sich nicht erinnern",
+      "text": "Der Kongress hat ein 253 Seiten langes Protokoll der nicht öffentlichen Anhörung von Jensen Huang im Repräsentantenhaus veröffentlicht. Darin sagte er laut TechCrunch 138 Mal „Ich kann mich nicht erinnern“ und 122 Mal „Ich weiß nicht“. Nvidia verschob zudem seinen Quartalsbericht und nennt laut TechCrunch ein Problem an der Konzernspitze als Grund.",
+      "warum_wichtig": "Die Untersuchung zu Chip-Schmuggel nach China belastet den wertvollsten Chipkonzern und verzögert dessen Berichterstattung an die Börsenaufsicht.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/nvidia-253-seiten-gedaechtnisluecken-und-ein-paar-neue-erkenntnisse/100275270.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-tirol-1",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "Ötztaler lehnen Ableitung ihres Wassers für den Hochwasserschutz strikt ab",
+      "text": "Nach dem Gutachten zum Hochwasserschutz im Ötztal und zum Kraftwerk Kaunertal lehnen die Ötztaler eine Ableitung ihres Wassers klar ab. Der Landesenergieversorger Tiwag fühlt sich durch die Studien bestätigt, der WWF übt Kritik.",
+      "warum_wichtig": "Der Streit um Hochwasserschutz und Kraftwerk Kaunertal geht in die nächste Runde und betrifft zwei Täler.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948509/hochwasserschutz-oetztaler-lehnen-ableitung-ihres-wassers-strikt-ab"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-tirol-2",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "Bis zu 16.000 Italiener werden am Feiertagswochenende in Innsbruck erwartet",
+      "text": "Zum verlängerten Wochenende rund um den Feiertag am 8. Dezember rechnet die Region Innsbruck mit bis zu 16.000 italienischen Gästen, vor allem am Christkindlmarkt. Italienische Polizisten gehen wieder gemeinsam auf Streife, die Standler bereiten sich auf arbeitsreiche Tage vor.",
+      "warum_wichtig": "Das erwartete Gedränge betrifft Besucher des Christkindlmarkts und die Innenstadt in den kommenden Tagen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948490/verlaengertes-wochenende-so-ruestet-sich-innsbruck-fuer-italiener-ansturm-auf-christkindlmarkt"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-tirol-3",
+      "datum": "2026-12-05",
+      "datum_bis": null,
+      "titel": "St. Johann eröffnet neue Jodlalmbahn nach sechs Monaten Bauzeit",
+      "text": "Die Bergbahnen St. Johann haben die neue 10er-Gondelbahn Jodlalmbahn in Betrieb genommen, die einen 45 Jahre alten Doppelsessellift ersetzt. Die Investition beträgt 22 Millionen Euro. Auch am Glungezer begann am Samstag die Skisaison.",
+      "warum_wichtig": "Zum Saisonstart ist die Jodlalmbahn die größte neue Infrastruktur im Skigebiet St. Johann.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948497/22-millionen-euro-in-st-johann-investiert-das-bringt-die-neue-jodlalmbahn-fuer-das-skigebiet"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
