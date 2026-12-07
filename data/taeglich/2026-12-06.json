@@ -1,0 +1,267 @@
+{
+  "format": "taeglich",
+  "titel": "Sonntag, 6. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-06",
+    "bis": "2026-12-06"
+  },
+  "erschienen": "2026-12-07T03:08:20+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-06-weltpolitik-1",
+      "datum": "2026-12-06",
+      "datum_bis": null,
+      "titel": "Eisenkot meldet Regierungsbildung in Israel, Vertrauensvotum in wenigen Tagen",
+      "text": "Israels Ex-Militärchef Gadi Eisenkot hat Präsident Isaac Herzog laut tagesschau kurz vor Fristablauf mitgeteilt, dass er eine Koalition geschmiedet hat und der Knesset eine Minderheitsregierung zur Billigung vorlegen will. Vor wenigen Tagen hatten sich sechs Abgeordnete von Naftali Bennetts Bündnis von ihrem Parteichef losgesagt und waren zu Eisenkots Partei gewechselt. Für das Vertrauensvotum fehlt die absolute Mehrheit von 61 der 120 Sitze; Eisenkot ist auf Stimmen oder Enthaltung der arabischen Abgeordneten oder der strengreligiösen Partei Vereinigtes Tora-Judentum angewiesen.",
+      "warum_wichtig": "Gewinnt Eisenkot das Vertrauensvotum, wird Ministerpräsident Benjamin Netanjahu abgelöst.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352886/eisenkot-will-israel-mit-minderheitsregierung-fuehren"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450292/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-weltpolitik-2",
+      "datum": "2026-12-06",
+      "datum_bis": null,
+      "titel": "Israel tötet Hamas-Militärchef Nafez Sabih in Gaza-Stadt",
+      "text": "Bei einem Luftangriff in der Nacht auf Sonntag hat Israels Armee gemeinsam mit dem Inlandsgeheimdienst Schin Bet den Chef des militärischen Hamas-Flügels im Gazastreifen, Nafez Sabih, getötet; die Hamas bestätigte seinen Tod. Laut Reuters kam auch der Funktionär Malek Schubair ums Leben. Insgesamt starben nach Angaben von Anwohnern, Sanitätern und dem von der Hamas kontrollierten Gesundheitsministerium sechs Menschen, darunter zwei Kinder. Ministerpräsident Netanjahu und Verteidigungsminister Katz erklärten, Israel werde mit allen Hamas-Anführern abrechnen.",
+      "warum_wichtig": "Sabih war der fünfte Militärchef der Hamas, den Israel seit Kriegsbeginn im Oktober 2023 getötet hat.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352810/israel-t246tet-milit228rchef-der-hamas-im-gazastreifen"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-weltpolitik-3",
+      "datum": "2026-12-06",
+      "datum_bis": null,
+      "titel": "Iran-Krieg: US-Kampfjet stürzt nach Eigenbeschuss ab, Seeblockade geht weiter",
+      "text": "Ein US-Kampfjet ist laut dem Regionalkommando Centcom nach vorläufiger Einschätzung wegen einer fehlerhaften Zielerfassung durch ein anderes US-Flugzeug abgestürzt, der Pilot rettete sich per Schleudersitz. Davor hatten die iranischen Revolutionsgarden laut Centcom mehrfach mit Drohnen und Raketen Handelsschiffe und US-Streitkräfte in und nahe der Straße von Hormus angegriffen. Die USA machten zudem erneut einen Tanker unter angolanischer Flagge im Golf von Oman manövrierunfähig; seit Wiederaufnahme der Seeblockade iranischer Häfen im Juli wurden nach US-Angaben 166 Schiffe umgeleitet und sieben angegriffen.",
+      "warum_wichtig": "Die Kämpfe um die Straße von Hormus, durch die ein großer Teil des weltweiten Ölhandels läuft, dauern an und halten die Energiepreise hoch.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/iran-krieg-us-kampfjet-absturz-durch-eigene-streitkraefte-verursacht/100136895.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352900/usa-kampfjet-absturz-durch-eigene-streitkr228ften-verursacht"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-politik-1",
+      "datum": "2026-12-06",
+      "datum_bis": null,
+      "titel": "Sachsen-Anhalt: CDU stellt Tamara Zieschang gegen AfD-Kandidat Siegmund auf",
+      "text": "Vor der Ministerpräsidentenwahl am Dienstag hat sich die CDU-Fraktion in Magdeburg nach ARD-Informationen auf Innenministerin Tamara Zieschang als eigene Kandidatin verständigt. Zuvor hatte der neue CDU-Landesvorstand der Fraktion freigestellt, einen eigenen Bewerber aufzustellen. AfD-Kandidat Ulrich Siegmund hat damit drei Gegenkandidatinnen, neben Zieschang die SPD-Politikerin Grimm-Benne und Linken-Fraktionschefin Eva von Angern; der AfD fehlen laut tagesschau drei Stimmen zur Mehrheit.",
+      "warum_wichtig": "Bei der Wahl am Dienstag könnte mit der AfD erstmals eine als rechtsextrem eingestufte Partei eine Landesregierung anführen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352901/cdu-schl228gt-zieschang-f252r-wahl-in-sachsen-anhalt-vor"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-politik-2",
+      "datum": "2026-12-06",
+      "datum_bis": null,
+      "titel": "Spaniens Wahlsieger Feijóo strebt feste Koalition mit der Rechtspartei Vox an",
+      "text": "Der konservative Wahlsieger Alberto Núñez Feijóo will von Vox nicht nur toleriert werden, sondern mit ihr eine feste Koalitionsregierung bilden. Seine Volkspartei PP kam bei der Wahl vor einer Woche auf 132 von 350 Sitzen, Vox auf 52; zusammen haben beide mit 184 Mandaten eine absolute Mehrheit. Sollte Vox in die Regierung eintreten, wäre es die erste spanische Regierung mit Beteiligung der extremen Rechten seit dem Tod von Diktator Franco 1975.",
+      "warum_wichtig": "Spanien würde nach Italien das zweite EU-Land, in dem eine Partei der Europäischen Volkspartei mit Rechtspopulisten koaliert, laut FAZ steigt dadurch der Druck in der EVP, rechte Mehrheiten zu suchen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450274/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352870/spanien-wahlsieger-feij243o-will-feste-koalition-mit-rechtspartei-vox"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/sozialdemokratie-in-der-krise-nur-noch-zwei-regierungschefs-in-der-eu-201736979.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-politik-3",
+      "datum": "2026-12-06",
+      "datum_bis": null,
+      "titel": "Österreich: Wahlärzte sollen freiwillig Sonderverträge mit den Kassen bekommen",
+      "text": "Die Verhandler der Reformpartnerschaft haben sich laut APA und ORF darauf geeinigt, bereits versorgungswirksamen Wahlärztinnen und Wahlärzten befristet Sondereinzelverträge der Kassen anzubieten. Eine Zwangsverpflichtung und eine Deckelung der Honorare dürften damit vom Tisch sein; verpflichtend bleibt nur mehr, die Honorare transparenter zu machen. Die Ärztekammer vermisst laut DER STANDARD ihre Einbindung und kündigte für Montag einen Aktions- und Informationstag an.",
+      "warum_wichtig": "Mehr Ärztinnen und Ärzte im Kassensystem sollen laut Sozialministerium die Wartezeiten für Patientinnen und Patienten senken.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450248/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352804/reformpartnerschaft-wahl228rzten-wird-sonder-kassenvertrag-angeboten"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-ki-1",
+      "datum": "2026-12-06",
+      "datum_bis": null,
+      "titel": "Clay-Institut nennt den KI-Riemann-Beweis historisch, vergibt den Millionenpreis aber vorerst nicht",
+      "text": "Das Clay Mathematics Institute stuft den formal verifizierten Beweis der Riemannschen Vermutung von Anthropic-Forscher Levent Alpöge laut The Decoder als Moment enormer historischer Signifikanz ein. Den Millionenpreis gibt es vorerst nicht, weil formale Korrektheit allein nicht genügt: Der Beweis müsse auch von Menschen verstanden und breit akzeptiert werden. Die Lean-Community hatte ihn bereits Ende November als korrekt bestätigt, Alpöge hatte ihn mit Hilfe von Claude gefunden. Zudem hat OpenAI am 4. Dezember Manuskripte zur Widerlegung der verallgemeinerten Poincaré-Vermutung vorgelegt, deren unabhängige Prüfung laut Nature noch aussteht.",
+      "warum_wichtig": "Die Entscheidung zeigt, dass für den Preis nicht nur formale Korrektheit zählt, sondern auch menschliches Verständnis des KI-Beweises.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/der-ki-riemann-beweis-ist-ein-moment-enormer-historischer-signifikanz-aber-menschen-muessen-ihn-verstehen/"
+        },
+        {
+          "name": "The Decoder (OpenAI)",
+          "url": "https://the-decoder.de/openai-loest-offenbar-ein-mehr-als-hundert-jahre-altes-raetsel-der-mathematik/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-wirtschaft-1",
+      "datum": "2026-12-06",
+      "datum_bis": null,
+      "titel": "US-Justizminister Blanche sieht keine Hinweise auf Straftaten von Nvidia",
+      "text": "US-Justizminister Todd Blanche erklärte in mehreren Sonntagssendungen, es gebe keine Beweise dafür, dass Nvidia gegen Strafgesetze verstoße, und das Unternehmen sei ein guter Konzernbürger. Nach den Anhörungen von Konzernchef Jensen Huang in Repräsentantenhaus und Senat hatte Senatorin Elizabeth Warren ihm vorgeworfen, den Kongress belogen zu haben. Das Justizministerium führe mehrere Ermittlungen dazu, wie Server nach China gelangen; ob die Megaspeed-Managerin Alice Huang eine Spionin sei, wisse er nicht, sagte Blanche laut TechCrunch.",
+      "warum_wichtig": "Die Aussage dämpft das Risiko eines Strafverfahrens gegen den führenden KI-Chiphersteller, während der Kongress den Druck aufrechterhält.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-wirtschaft-2",
+      "datum": "2026-12-06",
+      "datum_bis": null,
+      "titel": "Deutsche Gasspeicher fallen unter 50 Prozent, Preise dürften steigen",
+      "text": "Die deutschen Gasspeicher sind laut Daten von Gas Infrastructure Europe nur noch zu 49,22 Prozent gefüllt, vor einem Jahr waren es zur selben Zeit über 65 Prozent. Im EU-Schnitt liegt der Füllstand bei 62,5 Prozent, nur in der Slowakei sind die Speicher weniger gefüllt. Das Bundeswirtschaftsministerium sieht keine Mangellage und verweist auf fünf Flüssiggas-Terminals; laut n-tv dürften die Preise aber deutlich steigen.",
+      "warum_wichtig": "Niedrige Speicher mitten im Winter treiben die Gaspreise und damit die Energiekosten für Haushalte und Industrie.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Fuellstaende-der-Gasspeicher-rutschen-unter-50-Prozent-id31613376.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-tirol-1",
+      "datum": "2026-12-06",
+      "datum_bis": null,
+      "titel": "Land Tirol verlängert die Tankstellenkontrollen bis Jahresende",
+      "text": "Das Land Tirol prüft die Spritpreise an den Tiroler Tankstellen auch im Dezember, ein entsprechender Erlass von Wirtschaftsminister Wolfgang Hattmannsdorfer wird bis Jahresende verlängert. Seit Oktober gab es laut Land 1.013 Kontrollen bei 508 Tankstellen, in vier Fällen wurden Verwaltungsstrafverfahren eingeleitet. Der Abstand des Tiroler Medians zum österreichischen Durchschnittspreis sank bei Benzin um rund zwei Cent, bei Diesel um rund einen Cent je Liter, zusammen etwa 630.000 Euro für Oktober und November.",
+      "warum_wichtig": "Die Kontrollen sollen verhindern, dass Tirolerinnen und Tiroler beim Tanken ungerechtfertigt mehr zahlen als Menschen in anderen Bundesländern.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382594/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-startups-1",
+      "datum": "2026-12-06",
+      "datum_bis": null,
+      "titel": "Vibe-Coding-Startup Anything stellt seinen App-Builder ein",
+      "text": "Das Startup Anything aus San Francisco schaltet seinen KI-App-Builder ab, gut ein Jahr nach einer Finanzierungsrunde von 11 Millionen Dollar bei 100 Millionen Dollar Bewertung. Der App-Editor wird am 11. Dezember deaktiviert, das Hosting endet am 4. Jänner 2027, bis zum 4. März können Nutzer ihre Projekte exportieren. Anything empfiehlt den Wechsel zum Konkurrenten Replit.",
+      "warum_wichtig": "Die Einstellung zeigt, wie hart der Wettbewerb im Vibe-Coding-Markt gegen Anbieter wie Lovable und Replit ist.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
