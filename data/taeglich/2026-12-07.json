@@ -1,0 +1,371 @@
+{
+  "format": "taeglich",
+  "titel": "Montag, 7. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-07",
+    "bis": "2026-12-07"
+  },
+  "erschienen": "2026-12-08T03:08:07+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-07-weltpolitik-1",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Nato schätzt russische Verluste auf 700.000 Tote",
+      "text": "Nato-Generalsekretär Mark Rutte sagte in Brüssel, Russland habe im Krieg gegen die Ukraine rund 700.000 Soldaten verloren. Rechnet man Schwerverwundete dazu, seien es etwa 1,5 Millionen, und derzeit kämen mehr als 50.000 Tote oder Schwerverwundete pro Monat hinzu. Das Verhältnis zu den ukrainischen Verlusten beziffert Rutte auf acht zu eins; die Zahlen stammen von der Nato und lassen sich nicht unabhängig überprüfen.",
+      "warum_wichtig": "Die Nato nennt Russlands Verluste als Zeichen dafür, dass Moskau neue Soldaten außerhalb der Großstädte immer schwerer findet.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450384/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353067/ukraine-700000-tote-nato-nennt-neue-zahlen-zu-russlands-verlusten?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-weltpolitik-2",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Trump droht bei US-Haushaltsstreit mit Truppenabzug aus Europa",
+      "text": "Vor dem Auslaufen der Übergangsfinanzierung in der Nacht auf Samstag drohte Präsident Donald Trump auf Truth Social den Demokraten. Falls sie einen Shutdown erzwingen, müsse man Truppen aus Asien, Europa einschließlich Ukraine und Nato, Afrika und anderen Regionen abziehen und weitere Hilfen für die Ukraine streichen. Konkreter wurde er nicht, und es blieb unklar, warum er die Drohung auf die Militärpräsenz im Ausland richtet.",
+      "warum_wichtig": "Eine Haushaltskrise in Washington wird damit zum Druckmittel gegen die Sicherheit Europas und die Ukraine-Hilfe.",
+      "themen": [
+        "weltpolitik",
+        "politik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450398/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/usa-im-us-haushaltskrach-droht-trump-mit-truppenabzug-aus-europa/29669594.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-weltpolitik-3",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Huthi greifen Wolkenkratzer in Riad an, Saudi-Arabien fliegt Gegenschläge im Jemen",
+      "text": "Die vom Iran unterstützte Huthi-Miliz traf mit einer Drohne den Faisalijah-Turm in Riad, ein Wahrzeichen der saudischen Hauptstadt, und griff ein Kraftwerk auf der Insel Farasan an. Verletzte wurden dabei nicht gemeldet. Saudi-Arabien reagierte mit Luftangriffen; laut Huthi-Angaben starben im Jemen neun Menschen, darunter bei einem Angriff auf einen Markt in Sanaa.",
+      "warum_wichtig": "Der Krieg in der Region greift damit direkt auf das Zentrum Saudi-Arabiens über.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450358/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-politik-1",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Sachsen-Anhalt: SPD und Grüne unterstützen CDU-Kandidatin gegen AfD-Mann Siegmund",
+      "text": "Vor der Ministerpräsidentenwahl am Dienstag zog die SPD-Politikerin Petra Grimm-Benne ihre Kandidatur zurück. SPD und Grüne unterstützen nun die CDU-Politikerin Tamara Zieschang, damit sich die Stimmen gegen den AfD-Kandidaten Ulrich Siegmund bündeln. Neben den beiden treten im ersten Wahlgang Eva von Angern von der Linken an. Der AfD fehlen laut tagesschau drei Stimmen zur Mehrheit, sie hat 39 von 83 Sitzen.",
+      "warum_wichtig": "Es entscheidet sich, ob Deutschland erstmals einen AfD-Ministerpräsidenten bekommt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450386/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-politik-2",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Reformpartnerschaft: Bund, Länder und Gemeinden einigen sich zuerst bei der Bildung",
+      "text": "Bei den Schlussverhandlungen im Bundeskanzleramt über Gesundheit, Bildung, Energie und Verwaltung wurde laut Presse zuerst das Bildungskapitel abgeschlossen. Fix seien ein zweites Pflicht-Kindergartenjahr und Personal aus einer Hand: Das Personal der Pflichtschulen soll künftig in den Bildungsdirektionen angestellt sein. Die übrigen drei Kapitel wurden noch bis in die Nacht verhandelt; für 0.30 Uhr war eine Pressekonferenz angekündigt.",
+      "warum_wichtig": "Die Einigung betrifft Kindergärten und Schulen in ganz Österreich und ist der erste Teil einer großen Staatsreform.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41528318/pflicht-kindergarten-ganztagsschule-erste-einigung-bei-reformpartnerschaft-zwischen-bund-laendern-und-gemeinden"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000352982/gesundheit-bildung-energie-verwaltung-bund-laender-und-gemeinden-suchen-den-strang-an-dem-sie-ziehen-sollen?ref=rss"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450353/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-ki-1",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Metas persönlicher KI-Agent Muse startet in Deutschland",
+      "text": "Meta hat seinen persönlichen KI-Agenten Muse für Deutschland freigegeben, eine Woche nach dem Start von OpenAIs Agent dots. Muse erstellt Pläne und arbeitet Aufgaben selbstständig ab, etwa das Ausfüllen von Formularen, das Beantragen von Rückerstattungen oder das Zusammenfassen unbeantworteter Chatnachrichten samt Antwortentwürfen. In den USA ist der Agent schon seit einigen Monaten verfügbar.",
+      "warum_wichtig": "Persönliche KI-Agenten, die proaktiv Aufgaben übernehmen, sind damit bei einem zweiten großen Anbieter in Europa nutzbar.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-ki-2",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "OpenEuroLLM veröffentlicht mit Prelude 9B sein erstes offenes Sprachmodell",
+      "text": "Das europäische Projekt OpenEuroLLM hat sein erstes Sprachmodell Prelude 9B veröffentlicht. Es hat neun Milliarden Parameter und wurde mit Daten aus 35 Sprachen auf dem Supercomputer Leonardo in Bologna trainiert. Neben den Modellgewichten legt das Projekt auch Trainingscode und Trainingsprotokolle offen, die Trainingsdaten bisher nur teilweise.",
+      "warum_wichtig": "Europa bekommt damit ein offen nachvollziehbares Modell, das unabhängiger von amerikanischen und chinesischen Anbietern sein soll.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Europaeische-KI-OpenEuroLLM-legt-erstes-Sprachmodell-offen-11550209.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-wirtschaft-1",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Tesla und SpaceX beenden Fusionsgespräche, Tesla-Aktie bricht ein",
+      "text": "Die beiden von Elon Musk geführten Unternehmen teilten mit, sie hätten sich nicht auf die Bedingungen einigen können, unter anderem bei der Bewertung. Die Tesla-Aktie fiel laut BBC um 11,8 Prozent. Beide Konzerne sind jeweils mehr als eine Billion Dollar wert, der Zusammenschluss wäre eine der größten Fusionen der Geschichte gewesen.",
+      "warum_wichtig": "Der Plan für einen Megakonzern aus Autobau und Raumfahrt ist vorerst vom Tisch, und Tech-Werte stehen an der Wall Street unter Druck.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-wirtschaft-2",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Nvidia verschiebt wegen der Huang-Affäre den Quartalsbericht, Aktie fällt weiter",
+      "text": "Nvidia teilte der US-Börsenaufsicht SEC mit, der Quartalsbericht könne wegen Schwächen in der internen Kontrolle im Zusammenhang mit der Affäre von Konzernchef Jensen Huang nicht fristgerecht erscheinen. Zudem prüft der Konzern bestimmte Lieferungen kontrollierter Produkte nach Taiwan neu. Die Aktie fiel am Freitag um knapp 8 und am Montag um fast 6 Prozent und liegt laut tagesschau über 43 Prozent unter dem Rekordhoch vom Oktober.",
+      "warum_wichtig": "Der führende KI-Chipkonzern gerät durch Affäre, Exportfragen und verspätete Bilanz zunehmend unter Druck.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-wirtschaft-3",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Audi-Aufsichtsrat billigt US-Werk, bis zu 12.500 Stellen in Deutschland in Gefahr",
+      "text": "Der Aufsichtsrat von Audi hat den Bau eines neuen Werks in den USA gebilligt, die Zustimmung des Volkswagen-Aufsichtsrats steht noch aus und wird diese Woche erwartet. Gleichzeitig soll das Werk Neckarsulm bestehen bleiben. Laut IG Metall will der Vorstand bis zu 12.500 zusätzliche Stellen streichen, der Betriebsrat spricht von einer Operation Kahlschlag.",
+      "warum_wichtig": "Der Autobauer verlagert Produktion in die USA, während in Deutschland tausende Arbeitsplätze auf dem Spiel stehen.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353056/audi-aufsichtsrat-f252r-werk-in-usa?ref=rss"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Audi-Aufsichtsrat-segnet-US-Fabrik-ab-id31619192.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-tirol-1",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Landecker Tunnel öffnet mit Verzögerungen nach zwei Monaten Sperre",
+      "text": "Der Landecker Tunnel auf der Reschenpass-Route sollte am Montag um 6 Uhr öffnen, wegen eines defekten Lüfters wurde es 7 Uhr. Danach schlugen die Sensoren wegen trüber Sicht Alarm, und der Tunnel wurde in Richtung Reschenpass nochmals gesperrt. Kurz nach 10 Uhr war er in beiden Richtungen frei; laut Asfinag ist der Staub nach den Bauarbeiten nicht ganz zu beseitigen.",
+      "warum_wichtig": "Wer die Strecke nutzt, kann nach der achtwöchigen Sperre wieder durchfahren, muss aber mit kurzen Sperren bei trüber Sicht rechnen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382700/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948615/sensoren-schlugen-alarm-warum-sich-die-oeffnung-des-landecker-tunnels-verzoegerte"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-tirol-2",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Transitforum fordert Sanierung des Lermooser Tunnels und Dosierung am Fernpass",
+      "text": "Das Transitforum Austria nennt die Lage am Fernpass für die Bevölkerung unerträglich, mit stundenlangen Staus und Betrieben, die nicht liefern können. Gefordert werden die sofortige Sanierung des Lermooser Tunnels, in dem aus Sicherheitsgründen nur noch 50 Stundenkilometer erlaubt sind, und ein Pilotprojekt zur Dosierung an allen Grenzübergängen nach Deutschland. Das Forum warnt vor einer möglichen Tunnelsperre.",
+      "warum_wichtig": "Eine Sperre des Lermooser Tunnels würde den Außerfern und die lokale Wirtschaft schwer treffen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382744/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948620/fernpass-streit-transitforum-will-touristiker-zur-kasse-bitten"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-tirol-3",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Bezüge der Tiroler Landespolitiker steigen 2027 um 1,01 Prozent",
+      "text": "ÖVP und SPÖ bringen kommende Woche im Landtag einen Antrag ein, die Politikerbezüge um 1,01 Prozent anzuheben. Für 2026 hatte der Landtag noch eine Nulllohnrunde beschlossen. Die ÖVP verweist darauf, dass die Erhöhung zwei Drittel unter dem vom Rechnungshof errechneten Faktor von 3,4 Prozent liegt; die NEOS wollen die Differenz in einen Fonds für Kinderbetreuung von Alleinerziehenden leiten.",
+      "warum_wichtig": "Die Landespolitik erhöht ihre Gehälter deutlich weniger, als rechnerisch möglich wäre.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382804/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948632/doch-zu-viel-des-guten-tiroler-politik-bremst-ihr-gehaltsplus"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-startups-1",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Blue Origin holt bei erster externer Finanzierung mehr als 10 Milliarden Dollar",
+      "text": "Das Raumfahrtunternehmen von Jeff Bezos hat sich erstmals für Außenstehende geöffnet. In einer Serie-A-Runde unter Führung von Coatue und Bezos selbst flossen mehr als 10 Milliarden Dollar bei einer Bewertung von über 140 Milliarden Dollar. Auch Amazon, Nvidia und OpenAI sind laut Trending Topics beteiligt.",
+      "warum_wichtig": "Es ist eine der größten privaten Finanzierungsrunden überhaupt und stärkt Blue Origin gegenüber SpaceX.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/blue-origin-10-billion-series-a/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-startups-2",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Warschauer KI-Startup Viktor sammelt 100 Millionen Dollar bei zwei Milliarden Dollar Bewertung ein",
+      "text": "Das Startup aus Warschau hat in einer Serie-B-Runde unter Führung von DST Global 100 Millionen Dollar eingesammelt. Die Bewertung liegt bei zwei Milliarden Dollar, nur zehn Monate nach dem Start des ersten Produkts. Vor einem Jahr stand das Unternehmen laut Sifted kurz vor dem Ende seiner Finanzmittel.",
+      "warum_wichtig": "Ein junges europäisches KI-Unternehmen erreicht in kurzer Zeit eine Bewertung im Milliardenbereich.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Sifted",
+          "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-startups-3",
+      "datum": "2026-12-07",
+      "datum_bis": null,
+      "titel": "Londoner Rüstungs-Startup Arondite holt 30 Millionen Dollar",
+      "text": "Das Startup aus London hat in einer Serie-A-Runde unter Führung von HV Capital 30 Millionen Dollar eingesammelt. Die Runde kam nur eine Woche, nachdem das britische Verteidigungsministerium dem Unternehmen einen KI-Auftrag erteilt hatte. 2025 hatte Arondite zuletzt 12 Millionen Dollar aufgenommen.",
+      "warum_wichtig": "Europäische Rüstungs-Startups gewinnen mit staatlichen Aufträgen schnell Geld von Investoren.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Sifted",
+          "url": "https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
