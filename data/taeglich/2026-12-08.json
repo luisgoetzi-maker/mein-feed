@@ -1,0 +1,342 @@
+{
+  "format": "taeglich",
+  "titel": "Dienstag, 8. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-08",
+    "bis": "2026-12-08"
+  },
+  "erschienen": "2026-12-09T03:08:04+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-08-weltpolitik-1",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Pentagon bereitet bei US-Shutdown Truppenabzug aus Europa und Stopp der Ukraine-Hilfen vor",
+      "text": "Im Haushaltsstreit zwischen Republikanern und Demokraten droht ab Freitag, dem 11. Dezember, ein Shutdown. Laut DER STANDARD und BBC bereitet Verteidigungsminister Hegseth für diesen Fall einen Truppenabzug aus Europa und einen Stopp der Ukraine-Hilfen vor. Die BBC schreibt, der Druck solle beide Parteien zu einer Einigung bewegen. Präsident Trump hatte den Abzug bereits am Vortag angedeutet.",
+      "warum_wichtig": "Ein innenpolitischer Haushaltsstreit könnte damit die Sicherheit Europas und die Unterstützung der Ukraine unmittelbar treffen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353089/streit-um-us-shutdown-verteidigungsminister-hegseth-bereitet-ukraine-hilfsstopp-und-truppenabzugvor"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-weltpolitik-2",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Netanjahu ruft zu Protesten gegen die geplante Regierung von Eisenkot auf",
+      "text": "Der geschäftsführende israelische Regierungschef Benjamin Netanjahu hat in einer Videobotschaft zu Protesten gegen die Regierungsbildung durch Oppositionsführer Gadi Eisenkot aufgerufen. Er will am Mittwochabend selbst an der Demonstration vor dem Parlament in Jerusalem teilnehmen. Eisenkot hatte am Sonntag gemeldet, eine Regierung gebildet zu haben. Netanjahu sagte: „Wir müssen alles tun, um das zu stoppen.“",
+      "warum_wichtig": "Der Machtwechsel in Israel wird damit auf die Straße getragen, bevor die neue Regierung überhaupt im Amt ist.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353177/netanyahu-ruft-zu-protesten-gegen-eisenkot-regierung-in-israel-auf"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-netanjahu-ruft-zu-protesten-gegen-eisenkots-regierungsplaene-auf-faz-200583539.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-weltpolitik-3",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Frankreichs Premier Lecornu setzt Haushaltsgesetz per Verfassungsartikel durch und riskiert sein Amt",
+      "text": "Premierminister Sébastien Lecornu hat am Dienstag den Verfassungsartikel 49.3 angewandt, um das Gesetz zur Sozialversicherung ohne Abstimmung durch die Nationalversammlung zu bringen. Es gilt als erster Schritt zum Budget 2027. Dadurch kann die Opposition ein Misstrauensvotum einbringen. Lecornu hat in der Nationalversammlung keine eigene Mehrheit, deshalb hängt sein Amt davon ab, wie sich die Partei von Marine Le Pen verhält.",
+      "warum_wichtig": "Scheitert die Regierung, droht Frankreich vor der Präsidentschaftswahl im Frühjahr die nächste Haushaltskrise.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353155/frankreichs-premier-will-mit-verfassungskniff-erstes-etatgesetz-durchbringen"
+        },
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-politik-1",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Ulrich Siegmund wird als erster AfD-Politiker zum Ministerpräsidenten eines Bundeslandes gewählt",
+      "text": "Der AfD-Politiker Ulrich Siegmund ist in Sachsen-Anhalt im zweiten Wahlgang mit 44 von 83 Stimmen gewählt worden, im ersten hatte er mit 41 Stimmen die Mehrheit knapp verfehlt. Die AfD hat 39 Sitze, fünf Stimmen kamen also von anderen Abgeordneten. Die AfD will mit einer Minderheitsregierung regieren. Bundeskanzler Merz sprach von einer tiefen Zäsur, die CDU leitete ein Ausschlussverfahren gegen den Thüringer Politiker Mike Mohring ein, der Staatssekretär werden soll. Mehrere Bundesländer wollen die Aussichten eines AfD-Verbots prüfen lassen.",
+      "warum_wichtig": "Erstmals regiert in Deutschland ein AfD-Politiker ein Bundesland, was auch die Debatte über ein Verbotsverfahren neu anheizt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450436/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353110/ulrich-siegmund-ist-ministerpraesident-von-sachsen-anhalt-rechtsextremer-start-mit-fehlalarm"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-politik-2",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Reformpartnerschaft: Einigung auf zweites Kindergartenjahr und Gesundheitskliniken",
+      "text": "Nach stundenlangen Verhandlungen hat die Regierung die Ergebnisse der Reformpartnerschaft mit Ländern und Gemeinden präsentiert. Vorgesehen sind ein zweites verpflichtendes, kostenloses Kindergartenjahr, mehr Ganztagsschulen und neue ambulante Gesundheitskliniken. Für Änderungen im Strom-Recht soll künftig im Nationalrat eine einfache Mehrheit genügen. Die Finanzierung ist laut ORF weitgehend offen. Bundeskanzler Stocker nannte die Einigung einen großen Wurf, FPÖ und Grüne vermissen echte Reformen.",
+      "warum_wichtig": "Die Einigung legt fest, wie Bildung, Gesundheit und Energie in Österreich künftig zwischen Bund und Ländern organisiert werden sollen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450452/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353114/grosser-wurf-oder-fleckerlteppich-worauf-sich-die-reformpartner-verstaendigt-haben"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-politik-3",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Nationalrat beschließt Wehrdienstreform und liberalisiert Online-Glücksspiel",
+      "text": "Der Nationalrat hat am Dienstag die Reform des Wehrdienstes beschlossen. Der Präsenzdienst wird verlängert, laut DER STANDARD wohl auch der Zivildienst. Außerdem fällt im Online-Glücksspiel das Monopol der Lotterien. Die Grünen kritisieren, der Spielerschutz werde gelockert.",
+      "warum_wichtig": "Die Reform betrifft künftig alle Wehrpflichtigen, und der Glücksspielmarkt wird für private Anbieter geöffnet.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353173/nationalrat-beschlie223t-wehrpflicht-reform"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450474/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-ki-1",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Anthropic verbietet, Claude zur Suche nach Schwachstellen in verbreiteter Verschlüsselung zu nutzen",
+      "text": "Anthropic hat seine Nutzungsregeln verschärft: Claude darf nicht mehr eingesetzt werden, um Verfahren zum Brechen gängiger Verschlüsselung zu entwickeln oder die zugrunde liegenden mathematischen Probleme zu lösen. Die Filter sind laut THE DECODER bereits für Claude Opus 5.5, Fable 5.2 und Mythos 5.2 aktiv und betreffen weniger als 0,006 Prozent der Opus-Sitzungen. Das Einbauen von Verschlüsselung in Apps und das Beheben von Fehlern in bestehendem Code bleiben erlaubt. Fehlalarme lassen sich in Claude Code mit dem Befehl /feedback melden. Zuvor hatte ein Bericht der New York Times über eine gefundene Schwäche in der Elliptische-Kurven-Kryptografie Aufsehen erregt.",
+      "warum_wichtig": "Wer mit Claude kryptografische Forschung oder Zahlentheorie betreibt, kann künftig fälschlich blockiert werden.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-ki-2",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Google bringt Nano Banana 3, ein Bildmodell mit Ebenen und SVG-Export",
+      "text": "Google hat mit Nano Banana 3 ein neues Bildmodell vorgestellt. Es zerlegt fertige Motive in bis zu sechs Ebenen und gibt bearbeitbare SVG-Dateien aus. Das Modell unterstützt Transparenz und Auflösungen bis 8K, trennt Objekte besser als seine Vorgänger und behält Änderungen über viele Arbeitsschritte hinweg. Es startet weltweit in den Google-Produkten.",
+      "warum_wichtig": "Bildbearbeitung per KI wird damit nicht mehr zerstörend, sondern in Ebenen wie in Profi-Programmen möglich.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-wirtschaft-1",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "US-Justiz klagt drei Männer wegen Chip-Schmuggels zu Megaspeed an",
+      "text": "Staatsanwälte in New York haben drei Männer angeklagt, die Server mit Nvidia-Chips der Typen B200 und H200 im Wert von rund 2,5 Milliarden Dollar an die Firma Megaspeed liefern wollten. Die Chips sollen für China bestimmt gewesen sein, was gegen US-Exportkontrollen verstößt. Nvidia kooperiere mit den Behörden, heißt es laut TechCrunch. Die Anklage nennt weder Nvidia noch Megaspeed als Beschuldigte. Die Affäre belastet Nvidia seit Tagen, Konzernchef Huang war zuvor im Kongress befragt worden.",
+      "warum_wichtig": "Die Anklage liefert erstmals konkrete Beschuldigte in der Affäre, die den wertvollsten Chipkonzern der Welt unter Druck setzt.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/it-internet/nvidia-kontroverse-ermittler-megaspeed-ermoeglichte-chip-schmuggel-nach-china/100276157.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-wirtschaft-2",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Volkswagen will kurzfristig 7500 Stellen streichen und senkt die Umsatzprognose",
+      "text": "Volkswagen beschleunigt den Stellenabbau und will kurzfristig rund 7500 Stellen streichen, vor allem bei der Marke VW und bei Audi. Laut Handelsblatt setzt der Konzern dafür auf Abfindungen und Altersteilzeit und zieht einen Teil des bis 2030 geplanten Sparprogramms vor. Die Umsatzprognose für 2026 sinkt. Der erwartete Verkauf der Mehrheit am Motorenbauer Everllence soll noch heuer Milliarden in die Kasse bringen.",
+      "warum_wichtig": "Die Autoindustrie, Deutschlands wichtigster Industriezweig, baut damit weiter in hohem Tempo Beschäftigung ab.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/vw-volkswagen-will-kurzfristig-7500-jobs-abbauen-umsatzprognose-sinkt/100276145.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450464/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-wirtschaft-3",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Firmenpleiten in Deutschland erreichen mit mehr als 26.000 den höchsten Stand seit 2012",
+      "text": "In Deutschland melden 2026 mehr als 26.000 Firmen Zahlungsunfähigkeit an, so viele wie seit 2012 nicht mehr. Laut n-tv drücken hohe Kosten, teure Finanzierung und strukturelle Lasten die Wirtschaft, fast alle Branchen sind betroffen. Auch für das kommende Jahr zeichnet sich zunächst keine Trendwende ab.",
+      "warum_wichtig": "Die Zahl zeigt, wie breit die Schwäche der größten Volkswirtschaft Europas inzwischen ist.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Firmenpleiten-erreichen-hoechsten-Stand-seit-2012-id31622660.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-tirol-1",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Stadt Innsbruck kauft Grund am Höttinger Steinbruch und sichert den Klettergarten",
+      "text": "Die Stadt Innsbruck hat rund 29.800 Quadratmeter Grund im Bereich des Höttinger Steinbruchs gekauft. Damit bleibt der beliebte Klettergarten erhalten. Laut Stadt entstehen außerdem Voraussetzungen für eine bessere Anbindung des Naherholungsraums Hungerburg und für Entwicklungsmöglichkeiten bei Alpenzoo und Hungerburg.",
+      "warum_wichtig": "Der Klettergarten im Norden von Innsbruck ist damit langfristig vor Verbauung geschützt.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382763/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948684/stadt-kauft-grundstuecke-klettergarten-im-norden-von-innsbruck-gesichert"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-startups-1",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Robotik-Datenstartup Mecka sammelt 126 Millionen Dollar bei 1,4 Milliarden Dollar Bewertung ein",
+      "text": "Das US-Startup Mecka hat in einer Serie-C-Runde unter Führung von Lightspeed 126 Millionen Dollar bei einer Bewertung von 1,4 Milliarden Dollar eingesammelt. Die Runde folgt nur zwei Monate nach einer 60-Millionen-Dollar-Runde unter Führung von Sequoia. Mecka verkauft Daten aus Videos von Menschen bei körperlichen Tätigkeiten an KI-Labore, die damit Modelle für Roboter trainieren. Laut TechCrunch liegt der Jahresumsatz inzwischen über 100 Millionen Dollar.",
+      "warum_wichtig": "Der Bedarf an Trainingsdaten für Roboter treibt Bewertungen von Datenfirmen binnen Wochen nach oben.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-startups-2",
+      "datum": "2026-12-08",
+      "datum_bis": null,
+      "titel": "Uber führt 125-Millionen-Dollar-Runde für das brasilianische Startup Mottu an",
+      "text": "Uber hat eine Finanzierungsrunde über 125 Millionen Dollar für das brasilianische Startup Mottu angeführt, daran beteiligt sind Baillie Gifford und Valor Capital. Mottu wird nun mit 1,2 Milliarden Dollar bewertet und ist damit Brasiliens jüngstes Einhorn. Das Unternehmen vermietet Motorräder an Lieferfahrer und Mototaxi-Fahrer und bietet Wartung und Finanzdienste an. Es betreibt mehr als 500 Standorte in Brasilien und Mexiko.",
+      "warum_wichtig": "Der Einstieg von Uber zeigt, dass Fahrzeugvermietung für Lieferfahrer in Lateinamerika zum Wachstumsmarkt wird.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Uber-investiert-114-Millionen-Euro-in-das-brasilianische-Start-up-Mottu-11553937.html"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
