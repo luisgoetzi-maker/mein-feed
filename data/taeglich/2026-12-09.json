@@ -1,0 +1,403 @@
+{
+  "format": "taeglich",
+  "titel": "Mittwoch, 9. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-09",
+    "bis": "2026-12-09"
+  },
+  "erschienen": "2026-12-10T03:07:33+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [
+    {
+      "thema": "politik",
+      "grund": "Mit Organspende, Wehrdienst, Bundeswehr-Neuaufstellung und den Folgen der AfD-Regierung in Sachsen-Anhalt fielen am Mittwoch in Wien und Berlin mehrere gleich gewichtige Entscheidungen zusammen."
+    }
+  ],
+  "meldungen": [
+    {
+      "id": "2026-12-09-weltpolitik-1",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Eisenkot einigt sich mit Ultraorthodoxen, Vertrauensabstimmung in der Knesset am Donnerstag",
+      "text": "Israels Oppositionsführer Gadi Eisenkot hat mit der ultraorthodoxen Partei Vereinigtes Thora-Judentum ein Koalitionsabkommen unterzeichnet. Damit kontrolliert er laut BBC 54 der 120 Sitze in der Knesset, Netanjahus Block kommt auf 46. Für eine Mehrheit braucht Eisenkot bei der Vertrauensabstimmung am Donnerstag, dass sich die beiden arabisch geprägten Parteien mit zusammen 19 Sitzen enthalten, was sie zugesagt haben. Im Streit stand vor allem der Wehrdienst: Laut israelischen Medien bekommen Schüler religiöser Schulen weiter Ausnahmen, obwohl Eisenkot im Wahlkampf ein Ende der pauschalen Befreiung versprochen hatte.",
+      "warum_wichtig": "Gelingt die Abstimmung, endet die Amtszeit von Benjamin Netanjahu als Regierungschef.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-weltpolitik-2",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Hisbollah legt Teile Beiruts mit Straßensperren lahm",
+      "text": "Anhänger der Hisbollah blockierten am Mittwochfrüh mehrere Stunden lang wichtige Verkehrsachsen in Beirut, darunter auch die Straße zum einzigen Flughafen des Landes. Schulen und Geschäfte blieben großteils geschlossen, die Armee räumte die Straßen laut tagesschau nach rund vier Stunden. Auslöser ist der Beschluss von Präsident Joseph Aoun, einen Fall von Sprengstoffschmuggel der Hisbollah vor das Sondergericht des Justizrats zu bringen. Die Hisbollah hat weitere Proteste angekündigt.",
+      "warum_wichtig": "Der Machtkampf darüber, wer im Libanon Waffen besitzen darf, droht in offene Konfrontation mit der Regierung umzuschlagen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/libanon-hisbollah-verkehr-beirut-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450509/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353206/stra223ensperren-in-beirut-machtprobe-im-libanon-eskaliert?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-weltpolitik-3",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "US-Repräsentantenhaus beschließt Übergangshaushalt, Shutdown ab Samstag bleibt offen",
+      "text": "Das Repräsentantenhaus hat mit 344 zu 74 Stimmen eine Übergangsfinanzierung beschlossen. Die Mittel für die Regierungsgeschäfte laufen in der Nacht auf Samstag aus, ob der Senat rechtzeitig zustimmt, ist laut DER STANDARD unklar. Zuvor hatten Präsident Trump und das Pentagon für den Fall eines Shutdowns mit einem Truppenabzug aus Europa und einem Stopp der Ukraine-Hilfen gedroht.",
+      "warum_wichtig": "Ein Shutdown würde die US-Regierung lahmlegen und die angedrohten Folgen für Europa und die Ukraine auslösen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353392/shutdown-droht-us-repr228sentantenhaus-stimmt-f252r-budget?ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/usa-shutdown-droht-us-repraesentantenhaus-stimmt-fuer-haushalt/100276541.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-politik-1",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Bundestag beschließt Widerspruchsregelung bei der Organspende",
+      "text": "Der Bundestag hat nach jahrzehntelanger Debatte die Widerspruchsregelung beschlossen. In der ersten Abstimmung stimmten laut FAZ 354 Abgeordnete dafür und 212 dagegen, in der Schlussabstimmung wurde das Ergebnis bestätigt. Ab 2030 gilt nach einem Hirntod jede volljährige und einwilligungsfähige Person als Organspender, sofern sie nicht ausdrücklich widersprochen hat.",
+      "warum_wichtig": "Deutschland wechselt von der Zustimmungs- zur Widerspruchslösung, um mehr Spenderorgane zu bekommen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/fuer-mehr-organspenden-bundestag-beschliesst-widerspruchsregelung-201761328.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/parlament-bundestag-beschliesst-widerspruchsregelung-fuer-organspenden/100276535.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-politik-2",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Nationalrat beschließt längeren Wehrdienst und Zivildienst-Reform",
+      "text": "Der Nationalrat hat die Wehrdienstreform beschlossen, laut ORF und Presse am Mittwoch; eine frühere Meldung hatte den Dienstag genannt. Künftig sind insgesamt neun statt sechs Monate vorgesehen: Nach sechs Monaten folgen je nach Eignung ein Monat als Zeitsoldat und später 60 Tage Milizübungen oder drei Monate als Zeitsoldat, die Bezüge steigen auf mindestens 1.000 Euro. Der Zivildienst bleibt zunächst bei neun Monaten und soll auf elf steigen, wenn in einem Jahr weniger als 13.875 Wehrpflichtige den Grundwehrdienst antreten, frühestens 2029. FPÖ und Grüne stimmten jeweils einem Teil zu, sodass die nötige Zweidrittelmehrheit erreicht wurde.",
+      "warum_wichtig": "Die Wehrpflicht wird erstmals seit Jahren spürbar länger, und Milizübungen kehren zurück.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450513/"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41537473/nationalrat-beschliesst-laengeren-wehrdienst"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-politik-3",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Pistorius stellt größte Neuaufstellung der Bundeswehr seit ihrer Gründung vor",
+      "text": "Verteidigungsminister Boris Pistorius und Generalinspekteur Carsten Breuer haben die künftige Struktur der Bundeswehr präsentiert. In den nächsten drei Jahren sollen bis zu 150 neue Verbände und Dienststellen entstehen, laut DER STANDARD sind bis 2029 bis zu 230.000 Dienstposten vorgesehen. Fünfzehn Standorte, darunter Rheine, Koblenz und Berlin, sollen zum Teil deutlich ausgebaut werden. Laut tagesschau überzeugt der ambitionierte Plan nicht alle.",
+      "warum_wichtig": "Die Reform bestimmt, wie Deutschland seine Truppe in den nächsten Jahren auf einen möglichen Krieg ausrichtet, und betrifft viele Standorte.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353366/neuaufstellung-der-deutschen-bundeswehr-mehr-verb228nde-und-waffen?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-politik-4",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Verfassungsschutz und Länder schränken Informationsaustausch mit AfD-geführtem Sachsen-Anhalt ein",
+      "text": "Einen Tag nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten hat der Verfassungsschutzverbund von Bund und Ländern laut Bundesamt für Verfassungsschutz geeignete Maßnahmen getroffen, ohne sie zu nennen. Niedersachsens Ministerpräsident Olaf Lies kündigte an, sein Land werde keine sensiblen Informationen mit Sachsen-Anhalt teilen. Laut DER STANDARD schützen auch die Sicherheitsbehörden anderer Länder brisante Daten und ihre V-Leute. Möglich macht das eine erst vor wenigen Wochen beschlossene Gesetzesänderung.",
+      "warum_wichtig": "Erstmals wird die Sicherheitszusammenarbeit zwischen Bund und einem Bundesland wegen der Regierungsbeteiligung einer Partei eingeschränkt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450521/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353144/wegen-afd-regierung-deutsche-innenminister-schneiden-sachsen-anhalt-von-sensiblen-infos-ab?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ki-1",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Claude bekommt eine Explore-Seite für Artefakte von Kolleginnen und Kollegen",
+      "text": "Anthropic hat die Explore-Seite von Claude vorgestellt. Dort finden Teams Artefakte wie Dokumente, Dashboards und kleine Apps, die Kolleginnen und Kollegen mit Claude gebaut haben, und können sie für sich anpassen. Die Funktion ist seit dem 9. Dezember als Beta im Web und am Desktop verfügbar, nur für Team- und Enterprise-Tarife und nicht in der EU und im Vereinigten Königreich. Bei Team ist sie standardmäßig an, bei Enterprise muss sie erst eingeschaltet werden; dazu gibt es eine öffentliche, kuratierte Seite mit Beispielen.",
+      "warum_wichtig": "Teams können gute Claude-Artefakte jetzt untereinander teilen und wiederverwenden, in der EU allerdings noch nicht.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ki-2",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Google öffnet seinen Gemini-Agenten für Unternehmen weltweit und lässt ihn Claude nutzen",
+      "text": "Google schaltet seinen Gemini-Agenten für Firmen seit Mittwoch schrittweise weltweit frei. Er basiert auf Gemini, kann aber automatisch auch Modelle von Anthropic wählen; Administratoren können Claude schon freischalten, OpenAI-Modelle sollen ab dem 14. Dezember testweise folgen. Dazu kommen die sogenannten Minis, spezialisierte KI-Helfer für Aufgaben wie Kundenbriefings oder Spesenerfassung, die laut The Decoder binnen zehn Tagen schrittweise in die Vorschau gehen.",
+      "warum_wichtig": "Ein großer Anbieter bindet Claude in sein Firmenprodukt ein und setzt damit auf Modelle mehrerer Hersteller.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ki-3",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Broadcom übertrifft Erwartungen, KI-Chips treiben den Ausblick",
+      "text": "Der US-Chiphersteller Broadcom erwartet für das erste Quartal einen Umsatz von rund 38,7 Milliarden Dollar, Analysten hatten im Schnitt 37,2 Milliarden erwartet. Allein mit KI-Halbleitern rechnet der Konzern auf 26 Milliarden Dollar. Im abgelaufenen vierten Quartal lag der Umsatz bei 35,4 Milliarden Dollar und damit ebenfalls über den Schätzungen. Ein Analyst nennt die Abhängigkeit von wenigen großen Kunden als Risiko.",
+      "warum_wichtig": "Die Zahlen zeigen, dass die Nachfrage nach maßgeschneiderten KI-Chips der großen Anbieter weiter wächst.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-broadcom-uebertrifft-erwartungen-kiboom-treibt-geschaeft-an/100276550.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-wirtschaft-1",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Fed erhöht den Leitzins einstimmig auf 4,00 bis 4,25 Prozent",
+      "text": "Die US-Notenbank hat den Leitzins um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent angehoben, zum zweiten Mal in diesem Jahr. Die Entscheidung fiel einstimmig, gegen die Forderung von Präsident Trump nach niedrigeren Zinsen. Laut BBC signalisiert die Fed weitere Erhöhungen im Jahr 2027. Laut tagesschau halten Volkswirte bei der EZB-Sitzung am 17. Dezember ebenfalls eine Zinserhöhung für denkbar; die Wall Street schloss laut n-tv wenig verändert.",
+      "warum_wichtig": "Höhere US-Zinsen verteuern Kredite und stärken tendenziell den Dollar gegenüber dem Euro.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-wirtschaft-2",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Samsung will Kühlungsspezialisten Modexus für 14,5 Milliarden Dollar kaufen",
+      "text": "Samsung Electronics plant die größte Übernahme der Firmengeschichte: Für 14,5 Milliarden Dollar soll der US-Konzern Modexus Solutions übernommen werden, bis November noch Modine Manufacturing. Modexus liefert Kühlsysteme, Klimageräte und Lüftungen, vor allem für Rechenzentren; der Umsatz in diesem Bereich stieg laut heise von 167 Millionen Dollar Ende 2024 auf 440 Millionen im dritten Quartal 2026. Die zuvor teuerste Samsung-Übernahme war Harman für rund acht Milliarden Dollar.",
+      "warum_wichtig": "Samsung baut mit dem Zukauf sein Geschäft mit Rechenzentren aus, bei denen die Kühlung ein Engpass ist.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Samsungs-teuerstes-Uebernahmeziel-ist-ein-Kuehlungsspezialist-11555307.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-wirtschaft-3",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Nvidia legt Quartalsbericht kurz vor Fristende vor und fürchtet erhebliche Strafen wegen Taiwan-Lieferungen",
+      "text": "Nvidia hat den ausführlichen Quartalsbericht kurz vor Ablauf der Gnadenfrist eingereicht. Darin heißt es laut Handelsblatt, im Zusammenhang mit Lieferungen nach Taiwan seien erhebliche Strafen durchaus möglich; es geht um einen nicht genannten Kunden. Die ursprüngliche Frist war am Freitag verstrichen, der Konzern hatte auf wesentliche Schwächen in den internen Kontrollen der Finanzberichterstattung verwiesen. Ohne den Bericht hätte Nvidia keine neuen Aktien ausgeben und keine Papiere zurückkaufen dürfen.",
+      "warum_wichtig": "Die Affäre um Chip-Lieferungen und interne Kontrollen belastet weiter den wichtigsten Anbieter von KI-Chips.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/it-internet/chip-konzern-nvidia-fuerchtet-erhebliche-strafen-wegen-taiwan-lieferungen/100276555.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-tirol-1",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Abfahrverbote gegen Ausweichverkehr gelten ab 19. Dezember erstmals durchgängig",
+      "text": "Die Fahrverbote für den Ausweichverkehr auf Tirols Landes- und Gemeindestraßen gelten von Samstag, 19. Dezember 2026, bis Sonntag, 7. November 2027, jeweils an Samstagen, Sonntagen und Feiertagen zwischen 7 und 19 Uhr. Bisher wurden sie je nach Bezirk für Winter- und Sommersaison getrennt verordnet, jetzt kommen rund drei Wochen im April dazu. Laut heise gelten sie auch für Urlauber, und nicht alle Navigationsgeräte berücksichtigen die Änderung.",
+      "warum_wichtig": "Wer an Wochenenden und Feiertagen durch Tirol fährt, darf Staus nicht mehr über Nebenstraßen umgehen, auch im April nicht.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353310/tiroler-abfahrverbote-ab-19-dezember-erstmals-durchg228ngig?ref=rss"
+        },
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382908/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Tirol-Fahrverbote-gegen-Ausweichverkehr-gelten-ab-19-Dezember-laenger-11554935.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-tirol-2",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Große Lawinengefahr im Westen Tirols ab Donnerstag",
+      "text": "Ab Donnerstag, 10. Dezember, herrscht im Westen Tirols oberhalb der Waldgrenze Lawinenwarnstufe vier von fünf. Betroffen sind Silvretta, Verwallgruppe sowie die Lechtaler und Allgäuer Alpen. In weiten Teilen Nord- und Osttirols gilt Stufe drei, also erhebliche Gefahr. Auslöser ist laut Tiroler Tageszeitung Neuschnee.",
+      "warum_wichtig": "Wintersportler abseits gesicherter Pisten sind in den betroffenen Gebieten besonders gefährdet.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353376/gro223e-lawinengefahr-im-westen-tirols-in-hohen-lagen?ref=rss"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948779/neuschnee-bringt-ab-donnerstag-grosse-lawinengefahr-in-teilen-tirols"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-tirol-3",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "Innsbrucker Priester Roland Buemberger ist rehabilitiert",
+      "text": "Die Diözese Innsbruck hat mitgeteilt, dass der frühere Generalvikar und Regens Roland Buemberger rehabilitiert ist. Im Juni waren nie konkretisierte Vorwürfe bekannt geworden, seine Ämter wurden am 20. Juni auf seinen Wunsch ruhend gestellt. Nach einer Prüfung durch das römische Dikasterium wird laut Diözese kein kirchliches Strafverfahren eröffnet, der Anfangsverdacht erwies sich als unbegründet. Die Diözese soll seinen guten Ruf wiederherstellen.",
+      "warum_wichtig": "Der Fall, der die Diözese seit dem Sommer beschäftigt, ist damit abgeschlossen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3382972/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948750/knalleffekt-in-causa-buemberger-verfahren-gegen-innsbrucker-generalvikar-eingestellt"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-startups-1",
+      "datum": "2026-12-09",
+      "datum_bis": null,
+      "titel": "KI-Suchstartup Exa sammelt 500 Millionen Dollar bei sieben Milliarden Dollar Bewertung ein",
+      "text": "Das KI-Suchstartup Exa Labs hat eine Finanzierungsrunde über 500 Millionen Dollar abgeschlossen, angeführt von Menlo Ventures. Die Bewertung liegt bei sieben Milliarden Dollar, etwa dreimal so hoch wie bei der Vorrunde vor sieben Monaten. Exa liefert KI-Agenten Zugriff auf das Web und will ihnen per Schnittstelle auch weitere Datenquellen öffnen, etwa Flugstatus und Firmenverzeichnisse. Laut Menlo liegt der Jahresumsatz bei über 100 Millionen Dollar.",
+      "warum_wichtig": "Die Runde zeigt, wie stark Investoren auf die Infrastruktur für KI-Agenten setzen.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
