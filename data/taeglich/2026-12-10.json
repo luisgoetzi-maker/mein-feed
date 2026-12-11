@@ -1,0 +1,355 @@
+{
+  "format": "taeglich",
+  "titel": "Donnerstag, 10. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-10",
+    "bis": "2026-12-10"
+  },
+  "erschienen": "2026-12-11T03:08:34+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-10-weltpolitik-1",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Eisenkot gewinnt Vertrauensabstimmung und löst Netanjahu als Regierungschef ab",
+      "text": "Die Knesset hat das Kabinett von Gadi Eisenkot mit 58 Ja- gegen 50 Nein-Stimmen bei zwölf Enthaltungen oder Abwesenheiten bestätigt, der 66-Jährige legte direkt danach den Amtseid ab. Seine Koalition aus rechten, zentristischen, linken und ultraorthodoxen Parteien hat nur etwas mehr Stimmen als Netanjahus Block und gilt als fragil. Eisenkot kündigte einen Kurswechsel und in den kommenden Wochen eine staatliche Untersuchungskommission zum Versagen vor dem Hamas-Angriff vom 7. Oktober 2023 an. Netanjahu wechselt in die Opposition.",
+      "warum_wichtig": "Nach Jahren unter Netanjahu bekommt Israel eine neue Regierung, die über Gaza, den Krieg und die Aufarbeitung des 7. Oktober neu entscheiden kann.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450662/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353582/machtwechsel-in-israel-gadi-eisenkot-israels-anti-netanjahu-ist-am-ziel?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-weltpolitik-2",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Putin bekräftigt bei Jahrespressekonferenz, den Donbass erobern zu wollen",
+      "text": "Beim jährlichen Fernseh-Fragenmarathon sagte Putin, die Einnahme der Region Donezk sei „unausweichlich“, das Tempo der Offensive nehme zu. Er behauptete, die Ukraine kontrolliere dort nur noch acht Prozent, unabhängige Schätzungen sehen weiterhin etwa 20 Prozent in ukrainischer Hand. Laut BBC und tagesschau fragten Bürger mehrfach, wann der Krieg endet, und der russische Vormarsch hat sich in den vergangenen Monaten deutlich verlangsamt.",
+      "warum_wichtig": "Putin schließt damit ein baldiges Ende des Krieges aus und widerspricht dem Frontverlauf, den unabhängige Beobachter beschreiben.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-weltpolitik-3",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Kolumbiens Präsident spricht von vereiteltem Drohnenattentat, eine Frau stirbt",
+      "text": "Beim Besuch von Präsident Abelardo de la Espriella in Pasto explodierte nahe dem Hubschrauberlandeplatz eine Drohne über einem Haus, dabei soll eine Frau getötet worden sein. Der Präsident sagt, die Drohne habe seinen Hubschrauber treffen sollen, und macht ehemalige FARC-Rebellen verantwortlich, erste Hinweise der Regierung deuten laut tagesschau in diese Richtung. Zunächst war ein Unfall vermutet worden, US-Außenminister Rubio sprach von einem versuchten Terroranschlag.",
+      "warum_wichtig": "Der Vorfall zeigt, wie weit bewaffnete Gruppen in Kolumbien mit Drohnen gegen den Staat vorgehen, und setzt den harten Kurs des neuen Präsidenten unter Druck.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-politik-1",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Von der Leyen tritt 2029 nicht für eine dritte Amtszeit an",
+      "text": "Die EU-Kommissionspräsidentin bestätigte bei einer Veranstaltung von POLITICO in Brüssel, dass sie nicht noch einmal kandidiert. Nach zehn Jahren im Amt sei „es Zeit weiterzuziehen“, sie wolle mehr Zeit für ihre Familie, sagte sie. Parlamentspräsidentin Roberta Metsola ließ offen, ob sie selbst als Nachfolgerin infrage kommt.",
+      "warum_wichtig": "Damit beginnt die Debatte über die Nachfolge an der Spitze der EU-Kommission drei Jahre vor dem Ende der Amtszeit.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/von-der-leyen-rules-out-third-term-says-its-time-to-move-on-politico-28/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450687/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-politik-2",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Nationalrat beschließt Sozialhilfe neu und Integrationspflichten",
+      "text": "Die Regierungsparteien haben im Nationalrat die Reform der Sozialhilfe beschlossen, die Opposition stimmte aus unterschiedlichen Gründen dagegen. Die „Grundleistung Integration“ für arbeitsfähige Antragsteller beträgt 861 Euro, eine Zwischenstufe von 1.016 Euro gibt es erst nach Nachweis von Deutsch- und Wertekursen und einer Wartefrist von drei statt ursprünglich vier Monaten. Gleichzeitig wurden das Integrationspflichtengesetz und eine Teilhabekarte für Kinder aus benachteiligten Haushalten beschlossen, die Länder bekommen mehr Zeit für die Umsetzung. Hilfsorganisationen kritisieren die Reform stark.",
+      "warum_wichtig": "Die Sozialhilfe wird österreichweit angeglichen und stärker an Arbeitswillen und Integrationsnachweise gebunden, besonders betroffen sind Asylberechtigte.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450623/"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41540861/sozialhilfereform-im-nationalrat-beschlossen"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-politik-3",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Erste Ministerpräsidentenkonferenz mit AfD-Regierungschef verläuft laut Merz professionell",
+      "text": "Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund nahm erstmals als AfD-Politiker an der Konferenz der Länderchefs mit Kanzler Friedrich Merz teil. Laut Merz war das Treffen „nicht normal“, aber „professionell“, 15 von 16 Ländern seien sich bei allen Themen einig gewesen. Strittig war die Ukraine-Hilfe, Siegmund sprach sich entlang der AfD-Linie gegen die humanitäre Hilfe aus und wurde klar zurückgewiesen. Vor dem Kanzleramt protestierten nach tagesschau-Angaben 200 bis 300 Menschen.",
+      "warum_wichtig": "Der Umgang mit einem AfD-Regierungschef in den Gremien von Bund und Ländern wird damit erstmals in der Praxis ausprobiert.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450663/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-ki-1",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Claude Duet startet offiziell, noch nicht im EWR, in Großbritannien und der Schweiz",
+      "text": "Anthropic hat die Forschungsvorschau seines Arbeitsagenten Claude Duet beendet und die Warteliste gestrichen. Die App läuft auf Claude Opus 5.5, arbeitet mit einem eigenen Cloud-Browser und wertet verbundene Dienste wie E-Mails, Kalender und Chats laufend aus. Sie ist in mehr als 150 Ländern für iOS, Android, Mac und Web verfügbar, zunächst für Abonnenten der Tarife Pro, Max, Ultra und Team. Im Europäischen Wirtschaftsraum, in Großbritannien und in der Schweiz gibt es sie noch nicht, einen Zeitplan nennt Anthropic nicht.",
+      "warum_wichtig": "Wer Claude nutzt, bekommt einen proaktiven Agenten, in Österreich aber vorerst noch nicht.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-ki-2",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Nscale stoppt Bau des Rechenzentrums für Anthropic in West Virginia",
+      "text": "Der britische Anbieter Nscale hat die Bauarbeiten an einem Rechenzentrum in West Virginia vorerst gestoppt, das Anthropic mit Rechenleistung versorgen soll. Laut Handelsblatt kämpft Nscale mit der Finanzierung, hat den Börsengang verschoben und die geplante Übernahme der Softwarefirma Anyscale für 1,65 Milliarden Dollar aufgegeben. Berichtet hatten zuerst Bloomberg und das Wall Street Journal.",
+      "warum_wichtig": "Der Baustopp zeigt, dass die Finanzierung der KI-Infrastruktur bei Partnern von Anthropic ins Stocken gerät.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/it-internet/finanzierung-nscale-stoppt-bauarbeiten-von-ki-rechenzentrum-fuer-anthropic/100276886.html"
+        },
+        {
+          "name": "Sifted",
+          "url": "https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-wirtschaft-1",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Wall Street bricht um rund drei Prozent ein, Auslöser sind Zinssorgen und KI-Skepsis",
+      "text": "Der Dow Jones schloss 3,1 Prozent tiefer bei 49.148 Punkten, der S&P 500 verlor 2,9 Prozent und die Nasdaq 3,0 Prozent. Es war der größte Tagesverlust des Dow seit Anfang November. Auslöser waren der Baustopp von Nscale an einem Rechenzentrum, Inflationsängste nach der Zinserhöhung der Fed und Zweifel an der Finanzierung von KI-Projekten. Nvidia fiel um 5,5 Prozent, nachdem das Unternehmen erstmals gewarnt hatte, dass Partner beim Bau von Rechenzentren Probleme mit Krediten, Grundstücken und Strom hätten, der Baumaschinenhersteller Caterpillar verlor 7,8 Prozent.",
+      "warum_wichtig": "Der Einbruch zeigt, wie stark die Börse inzwischen an der Finanzierbarkeit des KI-Ausbaus und an den Zinsen hängt.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Tech-Ausverkauf-treibt-Wall-Street-tief-ins-Minus-id31633858.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-dow-schliesst-nach-inflationsdaten-und-ki-sorgen-tief-im-minus/100276733.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-wirtschaft-2",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Trump will die Zollpause mit China verlängern",
+      "text": "Auf die Frage eines Reporters, ob er den bis 10. Jänner geltenden Handelsfrieden verlängere, sagte Trump: „Wir werden ihn verlängern.“ Er erhofft sich von einer Vereinbarung weitere Vorteile. Beim G-20-Gipfel in Miami soll er Chinas Präsident Xi Jinping treffen, ein Treffen bestätigte Trump. Ohne Verlängerung drohten wieder Zölle von weit über 100 Prozent und mögliche chinesische Exportkontrollen auf Seltene Erden.",
+      "warum_wichtig": "Eine Verlängerung würde den Zollstreit zwischen den beiden größten Volkswirtschaften über den Jahreswechsel hinaus entschärfen.",
+      "themen": [
+        "wirtschaft",
+        "weltpolitik"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450665/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-wirtschaft-3",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "EU einigt sich auf den digitalen Euro, Start ab 2029",
+      "text": "Vertreter der Mitgliedstaaten und des Europaparlaments haben sich auf die Einführung eines digitalen Euro verständigt. Er soll in einer Handy-App gespeichert werden, Bargeld ergänzen statt ersetzen und in Geschäften, online und zwischen Personen kostenlos nutzbar sein. Die ersten regulären digitalen Euros sind für 2029 geplant, eine testweise Einführung schon im kommenden Jahr. Aus der Wirtschaft kommt Zustimmung, aber auch Kritik am geplanten Gebührenmodell.",
+      "warum_wichtig": "Der digitale Euro soll die Abhängigkeit von US-Zahlungsdiensten wie Visa, Mastercard und Paypal verringern.",
+      "themen": [
+        "wirtschaft",
+        "politik"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/EU-einig-bei-Digital-Euro-Abhaengigkeit-von-US-Systemen-verringern-id31632873.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-tirol-1",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Lawinengefahr in Nordtirol und im Norden Osttirols oberhalb der Waldgrenze groß",
+      "text": "Der Tiroler Lawinenwarndienst meldet für Freitag in vielen Teilen Nordtirols und im Norden Osttirols oberhalb der Waldgrenze Stufe vier von fünf, im übrigen Land Stufe drei. Von Mittwoch bis Donnerstag fielen bis zu 50 Zentimeter Schnee, bis Freitagabend kommen 20 bis 40 Zentimeter dazu. Lawinen lassen sich laut Warndienst leicht auslösen, auch Fernauslösungen sind wahrscheinlich.",
+      "warum_wichtig": "Wer am Wochenende abseits gesicherter Pisten unterwegs ist, muss mit ungewöhnlich hoher Gefahr rechnen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3383202/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-tirol-2",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Warnstreiks im Handel erreichen Tirol, Kundgebung in Wörgl",
+      "text": "Wegen der stockenden Kollektivvertragsverhandlungen gab es am Donnerstag auch in Tirol befristete Warnstreiks, unter anderem im Einkaufszentrum M4 in Wörgl. Die Arbeitgeber bieten 2,5 Prozent mehr und eine Einmalzahlung von 250 Euro, die Gewerkschaft fordert 3,5 Prozent. Die fünfte Verhandlungsrunde findet kommende Woche statt, in Tirol sind rund 50.000 Menschen im Handel beschäftigt.",
+      "warum_wichtig": "Im Weihnachtsgeschäft drohen weitere Streiks, falls es nächste Woche keine Einigung gibt.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3383062/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-startups-1",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "KI-Startup Rogo holt 400 Millionen Dollar bei 3,75 Milliarden Dollar Bewertung",
+      "text": "Das Startup, das KI-Werkzeuge für Finanzanalysen für Investmentbanken und Vermögensverwalter anbietet, hat eine Series-E-Runde über 400 Millionen Dollar abgeschlossen. Angeführt wird sie von Bessemer Venture Partners und General Catalyst. Die Bewertung liegt bei 3,75 Milliarden Dollar, nur acht Monate nach der letzten Großrunde.",
+      "warum_wichtig": "Die Runde zeigt, dass Investoren auch trotz der Unruhe an den Börsen viel Geld in KI-Anwendungen für die Finanzbranche stecken.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-startups-2",
+      "datum": "2026-12-10",
+      "datum_bis": null,
+      "titel": "Niederländisches Biotech ChainCraft schließt Finanzierung über 158 Millionen Euro ab",
+      "text": "ChainCraft will aus Agrar- und Lebensmittelabfällen wie Kartoffelresten mit Mikroorganismen Fettsäuren für Parfum, Putzmittel und Tierfutter herstellen. Mit dem Geld entsteht die erste große kommerzielle Fabrik in Ter Apelkanaal im Nordosten der Niederlande. Der Pensionsvermögensverwalter PGGM und die staatliche Bank Invest-NL steuern zusammen 50 Millionen Euro Eigenkapital bei, der Rest besteht aus Förderungen und Projektfinanzierung.",
+      "warum_wichtig": "Eine der größten europäischen Runden des Tages geht an ein Industrie-Biotech, das nicht aus dem KI-Boom kommt.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/chaincraft-158-mio-euro-kartoffelreste-fettsaeuren/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
