@@ -1,0 +1,440 @@
+{
+  "format": "taeglich",
+  "titel": "Freitag, 11. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-11",
+    "bis": "2026-12-11"
+  },
+  "erschienen": "2026-12-12T03:08:43+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-11-weltpolitik-1",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Trump: Putin und Selenskyj stimmen Feuerpausen über die Feiertage zu",
+      "text": "Nach einem Telefonat mit Wladimir Putin erklärte US-Präsident Donald Trump, beide Seiten hätten sich auf Waffenruhen vom 31. Dezember bis 2. Jänner und vom 6. bis 8. Jänner geeinigt. Eine Pause vom 24. bis 26. Dezember wird laut Trump noch erwogen. Der Kreml bestätigte das 45-minütige Gespräch, der ukrainische Präsident Selenskyj erklärte seine Unterstützung für alle drei Zeiträume. Zudem wurden die Details für den Austausch von 3.404 Gefangenen vereinbart, je zur Hälfte aus Russland und der Ukraine.",
+      "warum_wichtig": "Es wäre die erste flächendeckende Waffenruhe seit dem Mai, die damals von beiden Seiten mit Vorwürfen von Verstößen überschattet war.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-und-selenskyj-stimmen-begrenzten-waffenruhen-zu/100277194.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450783/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-weltpolitik-2",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Russische Angriffe auf Busse in Saporischschja töten mindestens 25 Menschen",
+      "text": "Nach Angaben des Militärgouverneurs Mychajlo Semikin wurde in Saporischschja ein großer Bus getroffen, mindestens 20 Menschen starben. Bei einem Angriff auf einen Minibus kamen fünf weitere Menschen ums Leben. In Kiew starben bei einer Autoexplosion laut Bürgermeister Klitschko vier Menschen, die Justiz ermittelt wegen Terrors. Medienberichten zufolge waren unter den Toten hochrangige Militärs, der Generalstab dementierte jedoch die Tötung eines Brigadekommandeurs.",
+      "warum_wichtig": "Die Angriffe auf Zivilisten und der Anschlag in der Hauptstadt fallen in die Stunden, in denen über Feuerpausen verhandelt wurde.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450769/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/jetzt/livebericht/3000000353601/direkter-draht-mit-wladimir-putin-kreml-inszeniert-wieder-den-jahresrueckblick"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-weltpolitik-3",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "EU-Staaten einigen sich auf 22. Russland-Sanktionspaket, russische Teams werden ausgeschlossen",
+      "text": "Vertreter der EU-Staaten haben sich auf das 22. Sanktionspaket gegen Russland verständigt. Russische Mannschaften dürfen künftig nicht mehr an Sportwettbewerben in der EU teilnehmen, Einzelsportler nur als neutrale Athleten ohne russische Flagge. Verboten werden auch offizielle russische Symbole bei Wettbewerben, zudem werden Geldflüsse russischer Sponsoren an europäische Sport- und Kulturvereinigungen beschränkt.",
+      "warum_wichtig": "Die EU greift damit in die Regeln internationaler Sportverbände ein, obwohl das IOC die Suspendierung des russischen Komitees im Juli vorläufig aufgehoben hat.",
+      "themen": [
+        "weltpolitik",
+        "politik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/neues-sanktionspaket-der-eu-russische-teams-werden-von-sportwettbewerben-in-eu-verbannt/100277172.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450778/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-politik-1",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Klingbeil kandidiert im Jänner nicht erneut für den SPD-Vorsitz",
+      "text": "Der deutsche Vizekanzler und Finanzminister Lars Klingbeil hat in einem Instagram-Video angekündigt, beim Parteitag im Jänner nicht wieder als SPD-Vorsitzender anzutreten. Er habe sich die Entscheidung gründlich überlegt und wolle sich auf seine Ämter in der Regierung konzentrieren. Er stützt die Kandidatur von Manuela Schwesig, bisher gibt es zwei offizielle Bewerbungen.",
+      "warum_wichtig": "Die SPD muss ihre Führung mitten in der Koalition und nach der Wahl des ersten AfD-Ministerpräsidenten neu aufstellen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353819/klingbeil-kandidiert-nicht-wieder-fuer-den-spd-vorsitz"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/spd-lars-klingbeil-zieht-sich-von-parteivorsitz-zurueck/100277168.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-politik-2",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Bundestag beschließt erste Stufe der Pflegereform",
+      "text": "Der Bundestag hat das Pflegeneuordnungsgesetz von Gesundheitsminister Carsten Linnemann beschlossen, das eine Milliardenlücke in der Pflegeversicherung schließen soll. Kinderlose zahlen höhere Beiträge, bisher beitragsfrei mitversicherte Ehepartner und Minijobs werden einbezogen, die Beitragsbemessungsgrenze steigt um rund 300 Euro im Monat. Die Verhinderungspflege bleibt erhalten, eine Kommission soll bis Ende Jänner ein Konzept für die nächste Stufe vorlegen.",
+      "warum_wichtig": "Gutverdienende, Kinderlose und Paare mit einem Alleinverdiener zahlen künftig mehr für die Pflegeversicherung.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/bei-der-pflege-geht-es-nicht-nur-um-zahlen-201767163.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-politik-3",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Österreich senkt Quote für den Familiennachzug auf 278",
+      "text": "Die Regierung aus ÖVP, SPÖ und Neos hat die Quotenplätze für den Familiennachzug festgelegt: 278 Bewilligungen für heuer und 279 für 2027. Ursprünglich waren 314 vorgesehen, die Zahl sank nach einem Veto des Burgenlands. Innenminister Gerhard Karner betonte, Österreich gehe damit den rechtlich richtigen Weg, obwohl zahlreiche Juristinnen und Juristen das anders sehen.",
+      "warum_wichtig": "Die Quote begrenzt, wie viele Angehörige von Schutzberechtigten nach Österreich nachziehen dürfen, und dürfte rechtlich angefochten werden.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353694/asyl-familiennachzug-schrumpft-noch-einmal"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41541208/familiennachzug-schrumpft-weiter-regierung-beschliesst-quoten-fuer-2026-und-2027"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-ki-1",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "OpenAI startet GPT-6.3 Astra mit direkter Verarbeitung von Ton und Video",
+      "text": "OpenAI hat weniger als einen Monat nach GPT-6.2 Astra das nächste Modell veröffentlicht. Es verarbeitet Ton und Video direkt, ohne Umweg über Transkripte, und kann in einem neuen persistenten Modus in Codex und der Responses API stundenlang bis über einen Tag selbstständig arbeiten. Im Intelligence Index von Artificial Analysis liegt es mit 64 Punkten auf Platz zwei hinter Claude Fable 5.2 mit 65, kostet pro Aufgabe aber laut The Decoder rund viermal weniger.",
+      "warum_wichtig": "Das Modell rückt bei der Leistung bis auf einen Punkt an Claude heran und ist deutlich günstiger.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-startet-gpt-6-3-astra-mit-staerkeren-multimedia-faehigkeiten/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/gpt-6-3-astra-openai/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-ki-2",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Anthropic stuft Risiko durch automatisierte KI-Forschung auf „unsicher“ hoch",
+      "text": "Anthropic hat zwei Aktualisierungen seines Risikoberichts vom August veröffentlicht. Das Risiko durch automatisierte KI-Forschung wird nun als „unsicher“ eingestuft, bisher galt es als niedrig, das Risiko durch fehlausgerichtete Modelle als „niedrig“ statt „sehr niedrig“. Grund ist das interne „Model 7“, das deutlich leistungsfähiger ist als die im August bewerteten Systeme. Laut The Decoder verschiebt Anthropic das Vortraining seines nächsten Spitzenmodells bis Jänner.",
+      "warum_wichtig": "Einer der führenden KI-Entwickler räumt ein, dass er das Risiko nicht mehr sicher als niedrig bezeichnen kann.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-ki-3",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Midjourney stellt alle Nutzer auf das Bildmodell V9 um",
+      "text": "Midjourney hat V9 eingeführt, das längere Prompts verarbeitet und Typografie, ganze Textabsätze und einfache Diagramme erzeugen kann. Neu sind ein Thinking-Modus für komplexe Aufgaben, ein Bearbeitungsmodell für stabile Figuren über mehrere Szenen und ein 4K-Upscaler. Dazu kommt eine neue Weboberfläche mit Live-Vorschau.",
+      "warum_wichtig": "Das beliebte Bildwerkzeug kann nun erstmals Text und Diagramme zuverlässig darstellen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-wirtschaft-1",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Ölpreis fällt auf den tiefsten Stand seit August",
+      "text": "Der Preis für Brent-Rohöl sank am Freitag zeitweise um sechs Prozent auf unter 85 Dollar je Fass. Auslöser waren die Hoffnung auf ein Ende des Iran-Kriegs nach dem Regierungswechsel in Israel und einer Resolution des US-Repräsentantenhauses gegen den Krieg. Vor Kriegsbeginn lag der Preis bei rund 72 Dollar, im Frühjahr stieg er auf fast 120 Dollar.",
+      "warum_wichtig": "Sinkende Ölpreise entlasten Tankstellen und Heizkosten, belasten aber die Aktien von Energiekonzernen wie BP und Shell.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Fallende-Oelpreise-verschaffen-der-Wall-Street-Verschnaufpause-id31638021.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-wirtschaft-2",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Nvidia-Chef Huang enttäuscht US-Abgeordnete, Aktie fällt unter das Novembertief",
+      "text": "Nach seiner nicht öffentlichen Anhörung im Geheimdienstausschuss des Repräsentantenhauses kritisierten Republikaner und Demokraten Huang scharf. Er hatte zugesagt, dass Nvidia KI-Systeme im Ausland künftig im eigenen Besitz behält und den Verbleib der Chips überwacht. Abgeordnete zeigten sich dennoch unzufrieden, weitere Anhörungen mit Nvidia-Vertretern sind angekündigt. Die Nvidia-Aktie fiel am Freitag unter ihr Tief vom November.",
+      "warum_wichtig": "Der Streit um die nach China geschmuggelten Chips belastet den wichtigsten Konzern des KI-Booms und könnte zu Strafen führen.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-wirtschaft-3",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Bundestag beschließt Spritpreisdeckel für 2027 und schafft die 12-Uhr-Regel ab",
+      "text": "Der Bundestag hat einen Spritpreisdeckel beschlossen, der ab Jänner zunächst für vier Monate gelten soll. Die Höchstpreise werden anhand der Großhandelspreise berechnet. Die im April eingeführte 12-Uhr-Regel an Tankstellen, die dem österreichischen Modell nachempfunden war, fällt zum Jahreswechsel wieder weg.",
+      "warum_wichtig": "Autofahrer in Deutschland erleben ab Jänner andere Preisregeln an der Tankstelle, die Wirkung der 12-Uhr-Regel auf das Preisniveau war nicht belegt.",
+      "themen": [
+        "wirtschaft",
+        "politik"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353757/bundestag-beschlie223t-spritpreisdeckel-f252r-2027-12-uhr-regel-wird-abgeschafft"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-tirol-1",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Lawinenwarnstufe vier in großen Teilen Tirols, mehrere Lawinenabgänge",
+      "text": "Neuschnee, starker Wind und ein schwaches Altschneefundament sorgen für eine kritische Lawinenlage, am Samstag gilt für große Teile Tirols und das nördliche Osttirol erneut Stufe vier von fünf. Am Freitag gab es mehrere Lawinen: In der Axamer Lizum wurde ein Tourengeher aus 1,6 Metern Tiefe gerettet, im Außerfern verschüttete eine Lawine die Berwang-Namloser Straße. Der Lawinenwarndienst erwartet bei gutem Wetter viele Menschen im Gelände.",
+      "warum_wichtig": "Für den Samstag mit viel Andrang gilt ein erhöhtes Risiko für Skitourengeher und Variantenfahrer.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3383376/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948938/lawine-in-der-axamer-lizum-begleiter-befreit-1-6-meter-tief-verschuetteten-tourengeher"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-tirol-2",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Innsbrucker Gemeinderat beschließt Budget 2027",
+      "text": "Der Gemeinderat hat das Budget für 2027 mit den Stimmen der Koalition aus Liste JA, Grünen und SPÖ beschlossen, die Opposition stimmte geschlossen dagegen. Vorgesehen sind Einzahlungen von 587,3 Millionen und Auszahlungen von 579,6 Millionen Euro, der operative Überschuss beträgt rund 7,7 Millionen Euro. Der Schuldenstand steigt bis Ende 2027 auf 220,9 Millionen Euro, die Stadt will mit Beteiligungen rund 270 Millionen Euro investieren.",
+      "warum_wichtig": "Das Budget legt fest, was die Stadt 2027 investiert, die Opposition kritisiert steigende Belastungen für die Bevölkerung.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3383377/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30948965/was-innsbrucks-budget-2027-mit-der-geldtasche-einer-pradler-familie-zu-tun-hat"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-tirol-3",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Landeshauptmann Mattle kritisiert Sozialhilfereform des Bundes als „faulen Kompromiss“",
+      "text": "Nach dem Beschluss der Sozialhilfereform im Nationalrat übt Tirols Landeshauptmann Anton Mattle scharfe Kritik. Kurzfristig sei ohne Abstimmung mit den Ländern eine Regel aufgenommen worden, nach der subsidiär Schutzberechtigte wieder Teile der Sozialhilfe erhalten. Mattle will alle rechtlichen Möglichkeiten ausschöpfen und fordert, dass der Bund Mehrkosten trägt. Das Bundeskanzleramt weist das zurück, die Gruppe bleibe in der niedrigeren Grundversorgung.",
+      "warum_wichtig": "Tirol will seine eigene Mindestsicherungsreform verteidigen und droht mit rechtlichen Schritten gegen das Bundesgesetz.",
+      "themen": [
+        "tirol",
+        "politik"
+      ],
+      "hauptthema": "tirol",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3383355/"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41543231/oevp-interner-widerstand-gegen-sozialhilfe-reform-anton-mattle-findet-signal-grundfalsch"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-startups-1",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Heat-Pump-Startup Karman holt 320 Millionen Dollar für die Kühlung von Rechenzentren",
+      "text": "Karman Industries hat 320 Millionen Dollar bei einer Bewertung von 1,6 Milliarden Dollar eingesammelt. Das Unternehmen wechselte von Industriewärme zu Kühlung für Rechenzentren. Seine Anlage soll zehn Megawatt Wärme abführen, fünf herkömmliche Kältemaschinen ersetzen und zehn Prozent weniger Strom verbrauchen.",
+      "warum_wichtig": "Die Kühlung wird mit immer dichteren KI-Servern zum Engpass beim Ausbau von Rechenzentren.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-startups-2",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Drohnen-Software Auterion wird mit 150 Millionen Dollar zum Einhorn",
+      "text": "Das deutsch-schweizerische Unternehmen Auterion hat in einer Series C unter Führung von Valor Equity Partners 150 Millionen Dollar eingesammelt. Laut Bloomberg wird es mit 1,75 Milliarden Dollar bewertet, nach rund 600 Millionen Dollar bei der Runde im Vorjahr. Die Software lief heuer auf rund 100.000 Kampfdrohnen, das Geld soll Produktion in den USA und Deutschland ausbauen.",
+      "warum_wichtig": "Europas Rüstungs- und Drohnentechnik zieht Kapital im großen Stil an.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/auterion-unicorn-150-million-drone-software/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-startups-3",
+      "datum": "2026-12-11",
+      "datum_bis": null,
+      "titel": "Grazer Startup Seasy meldet Konkurs an",
+      "text": "Die Grazer Liegeplatz-Plattform Seasy, die als „Airbnb für Segler“ bekannt wurde, hat Insolvenz angemeldet und soll im Konkursverfahren abgewickelt werden. Gründer Niklas Baumgartner nennt die schleppende Anbindung von Marinen als Grund.",
+      "warum_wichtig": "Das Startup, das mehrfach mit prominenten Investoren in den Medien war, scheitert laut Gründer an der zu langsamen Anbindung von Marinen.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/seasy-insolvenz-liegeplatz-plattform/"
+        },
+        {
+          "name": "brutkasten",
+          "url": "https://brutkasten.com/artikel/grazer-spacetech-yacht-startup-mit-prominenten-investoren-meldet-konkurs-an"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
