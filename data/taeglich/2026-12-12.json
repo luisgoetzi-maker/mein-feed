@@ -1,0 +1,269 @@
+{
+  "format": "taeglich",
+  "titel": "Samstag, 12. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-12",
+    "bis": "2026-12-12"
+  },
+  "erschienen": "2026-12-13T03:08:36+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "startups"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-12-weltpolitik-1",
+      "datum": "2026-12-12",
+      "datum_bis": null,
+      "titel": "Explosion in serbischer Rüstungsfabrik: elf Tote und mehr als 1.700 Verletzte",
+      "text": "In der Nacht auf Samstag detonierte eine Fabrik für Sprengstoff und Munition in Barič nahe Belgrad. Laut der geschäftsführenden Regierung kamen elf Menschen ums Leben, mehr als 1.700 wurden verletzt, rund 180 davon liegen im Spital. Die Ursache ist offen, menschliches Versagen und Sabotage werden laut Standard nicht ausgeschlossen. Rund um Barič darf wegen der Gefahr einer Verseuchung kein Wasser getrunken werden, ab Sonntag gilt drei Tage Staatstrauer.",
+      "warum_wichtig": "Die Katastrophe mit fast 1.800 Verletzten trifft ein Land, das derzeit nur eine geschäftsführende Regierung hat.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353883/explosion-in-serbischer-ruestungsfabrik-ursache-weiter-unklar-elf-tote-und-ueber-1600-verletzte?ref=rss"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450871/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-weltpolitik-2",
+      "datum": "2026-12-12",
+      "datum_bis": null,
+      "titel": "US-Shutdown abgewendet: Trump unterschreibt Übergangshaushalt bis 19. März",
+      "text": "Der US-Senat hat am Freitagabend, wenige Stunden vor Fristende, den Übergangshaushalt beschlossen, nachdem ihn das Repräsentantenhaus bereits verabschiedet hatte. Präsident Trump unterschrieb das Gesetz und erklärte, es werde keinen Shutdown geben. Die Finanzierung der meisten Regierungsstellen ist damit bis zum 19. März gesichert. Zusätzliche Milliarden für den Irankrieg lehnten die Demokraten ab, sie sind nicht enthalten.",
+      "warum_wichtig": "Damit entfällt die Gefahr, dass das Pentagon wie zuletzt geplant einen Truppenabzug aus Europa und einen Stopp der Ukraine-Hilfen vorbereiten muss.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353842/shutdown-v-us-kongress-verabschiedet-haushaltsgesetz?ref=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450879/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-weltpolitik-3",
+      "datum": "2026-12-12",
+      "datum_bis": null,
+      "titel": "Tödliche Schüsse an islamischem Zentrum in Milwaukee, Polizei spricht von gezieltem Angriff",
+      "text": "In Milwaukee im US-Bundesstaat Wisconsin erschoss ein Bewaffneter vor einem islamischen Zentrum einen Menschen, eine weitere Person wurde verletzt. Der Täter, ein 19-Jähriger, trug laut BBC eine Schutzweste mit Hakenkreuz und wurde von einer bewaffneten Person erschossen. Die Polizei spricht laut tagesschau von einem gezielten Angriff auf Muslime.",
+      "warum_wichtig": "Die Behörden stufen die Tat als gezielten Angriff auf die muslimische Gemeinde ein, der Täter trug ein Hakenkreuz.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450841/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-politik-1",
+      "datum": "2026-12-12",
+      "datum_bis": null,
+      "titel": "SPD-Spitze nominiert Manuela Schwesig für den Parteivorsitz",
+      "text": "Präsidium und Parteivorstand der SPD haben die Ministerpräsidentin von Mecklenburg-Vorpommern, Manuela Schwesig, einstimmig als Teil einer Doppelspitze nominiert. Sie darf ihren Co-Vorsitzenden selbst vorschlagen; ein Partner ist noch nicht gefunden. Genannt werden laut tagesschau unter anderem Heil, Jung oder Lauterbach. Zuvor hatte Lars Klingbeil erklärt, im Jänner nicht erneut zu kandidieren.",
+      "warum_wichtig": "Die Entscheidung legt fest, wer die SPD in der Koalition mit Kanzler Merz künftig führt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353876/spd-pr228sidium-nominiert-schwesig-f252r-parteivorsitz-einstimmig?ref=rss"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-politik-2",
+      "datum": "2026-12-12",
+      "datum_bis": null,
+      "titel": "Belgiens Regierung unter De Wever tritt nach gescheiterten Budgetgesprächen zurück",
+      "text": "Nach monatelangem Streit über Steuern und Einsparungen im Haushalt hat Premier Bart De Wever den Rücktritt seiner Fünf-Parteien-Koalition angeboten. König Philippe nahm ihn an; die Regierung führt die laufenden Geschäfte weiter. Ob es Neuwahlen gibt, ist offen.",
+      "warum_wichtig": "Belgien steht damit ohne handlungsfähige Regierung da, obwohl der Haushalt für das kommende Jahr nicht beschlossen ist.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353871/belgiens-ministerpr228sident-de-wever-will-erneut-r252cktritt-einreichen?ref=rss"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-politik-3",
+      "datum": "2026-12-12",
+      "datum_bis": null,
+      "titel": "EU-Umweltminister einigen sich nicht auf Reform des Emissionshandels",
+      "text": "Der Rat der Umweltminister ist ohne Einigung über die Reform des EU-Emissionshandels auseinandergegangen. Laut Handelsblatt und n-tv führt Italien die Sperrminorität an und argumentiert mit dem Schutz der europäischen Wirtschaft. Die EU-Kommission wollte das System auf das Ziel ausrichten, die Nettoemissionen bis 2040 um 90 Prozent zu senken. Österreichs Umweltminister Totschnig bedauerte das Scheitern und forderte unter anderem einen Ausgleich für exportierende Unternehmen.",
+      "warum_wichtig": "Ohne Reform fehlt Unternehmen und Kraftwerken die Planungssicherheit für das 90-Prozent-Klimaziel 2040.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353844/eu-staaten-erzielten-keine-einigung-252ber-reform-des-emissionshandels?ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/europa-italien-blockiert-reform-des-eu-emissionshandels/100277295.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Sehr-enttaeuschend-Italien-blockiert-Reform-des-EU-Emissionshandels-id31639323.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-ki-1",
+      "datum": "2026-12-12",
+      "datum_bis": null,
+      "titel": "OpenAI verfehlt im November fast alle Umsatzziele, Unternehmensgeschäft 42 Prozent unter Plan",
+      "text": "Laut Wall Street Journal hat OpenAI im November fast alle Umsatzziele verfehlt, das Wachstum hat sich seit dem Sommer deutlich verlangsamt. Das Geschäft mit Unternehmenskunden lag 42 Prozent unter dem Ziel; die Ausgaben der Großkunden GitHub, Jane Street und OpenRouter sanken stark. Als Grund gilt die schwache Aufnahme von GPT-6.2, nun soll GPT-6.3 Astra das Wachstum wieder anschieben. Laut Business Insider peilt OpenAI weiterhin einen Börsengang in der ersten Jahreshälfte 2027 an.",
+      "warum_wichtig": "Die Zahlen zeigen, dass der Wettbewerb unter den KI-Anbietern auch bei Marktführer OpenAI das Geschäft und die Börsenpläne belastet.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-verfehlt-im-november-fast-alle-quartalsziele-will-aber-dennoch-zeitnah-an-die-boerse/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-ki-2",
+      "datum": "2026-12-12",
+      "datum_bis": null,
+      "titel": "OpenAI erklärt den Persistenten Modus für Codex: GPT-6.3 Astra arbeitet ohne ständige Prompts weiter",
+      "text": "Der neue Modus in Codex lässt GPT-6.3 Astra über längere Zeit auf ein Ziel hinarbeiten und mehrstufige Aufgaben wie App-Migrationen selbständig fortsetzen. Er ist standardmäßig aus und wird in der ChatGPT-Desktop-App unter Einstellungen aktiviert, alternativ mit den Befehlen persistent oder goal. Zwischen den Prüfschritten ruht Codex und verbraucht keine Modell-Token. Laut OpenAI kann der Modus bei manchen Aufgaben deutlich mehr Token verbrauchen, Nutzungslimits sind also schneller erreicht.",
+      "warum_wichtig": "Damit zieht OpenAI bei langlaufenden Coding-Agenten nach, die Aufgaben ohne ständige Eingaben abarbeiten.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-wirtschaft-1",
+      "datum": "2026-12-12",
+      "datum_bis": null,
+      "titel": "Anthropic rückt mit vier weiteren Werten in den Nasdaq 100 auf",
+      "text": "Nasdaq hat angekündigt, dass vor Handelsbeginn am 21. Dezember Anthropic, General Motors, Hilton Worldwide, Kimberly-Clark und Medline in den Nasdaq 100 aufgenommen werden. Dafür verlassen CoreWeave, Alnylam Pharmaceuticals, DexCom, Microchip Technology und Old Dominion Freight Line den Index.",
+      "warum_wichtig": "Fonds, die den Nasdaq 100 nachbilden, müssen die neuen Werte kaufen und die ausscheidenden verkaufen.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353847/anthropic-und-vier-weitere-werte-r252cken-in-den-nasdaq-100-auf?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-tirol-1",
+      "datum": "2026-12-12",
+      "datum_bis": null,
+      "titel": "Lawinen verschütten in Tirol vier Skifahrer, alle werden gerettet",
+      "text": "Am Samstag gingen in Tirol mehrere Lawinen ab: Zwei Personen wurden im freien Gelände am Gaislachkogel in Sölden verschüttet, eine im Hochzillertal und eine bei Ischgl. Alle vier konnten befreit werden, ein Snowboarder überlebte laut Tiroler Tageszeitung eine halbe Stunde unter dem Schnee. Die Lawinengefahr bleibt laut ORF Tirol erheblich, nachdem am Freitag in großen Teilen Tirols Warnstufe vier galt.",
+      "warum_wichtig": "Wer abseits der Pisten unterwegs ist, muss weiter mit instabiler Schneedecke rechnen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3383407/"
+        },
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3383480/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
