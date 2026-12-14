@@ -1,0 +1,123 @@
+{
+  "format": "taeglich",
+  "titel": "Sonntag, 13. Dezember 2026",
+  "zeitraum": { "von": "2026-12-13", "bis": "2026-12-13" },
+  "erschienen": "2026-12-14T03:08:37+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": ["startups"],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-13-weltpolitik-1",
+      "datum": "2026-12-13",
+      "datum_bis": null,
+      "titel": "Israels neue Regierung will staatliche Untersuchung zum 7. Oktober einsetzen",
+      "text": "Die neue Regierung unter Ministerpräsident Gadi Eisenkot will eine staatliche Untersuchungskommission zum Hamas-Massaker vom 7. Oktober 2023 einsetzen. Laut Medienberichten soll sie politische und militärische Verantwortung prüfen, auch die des früheren Ministerpräsidenten Benjamin Netanjahu, der eine solche Kommission stets abgelehnt hatte. Netanjahu zweifelt ihre Unabhängigkeit an. Bei Protesten gegen die neue Regierung in Tel Aviv gab es laut ORF 30 Festnahmen und fünf verletzte Polizisten. Außenminister Jair Lapid schloss einen Palästinenserstaat auf Jahre aus, will aber die Beziehungen zu den Palästinensern verbessern.",
+      "warum_wichtig": "Die Untersuchung klärt erstmals unabhängig, wer für das Versagen vor dem Angriff verantwortlich war, und verschärft den Machtkampf mit Netanjahus Lager.",
+      "themen": ["weltpolitik"],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        { "name": "ORF", "url": "https://orf.at/stories/3450910/" },
+        { "name": "DER STANDARD", "url": "https://www.derstandard.at/story/3000000353944/israel-will-untersuchungskommission-zu-7-oktober-2023-einsetzen?ref=rss" },
+        { "name": "tagesschau", "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html" }
+      ]
+    },
+    {
+      "id": "2026-12-13-weltpolitik-2",
+      "datum": "2026-12-13",
+      "datum_bis": null,
+      "titel": "Putin wird beim G20-Gipfel in Miami nur per Video zugeschaltet",
+      "text": "Russlands Präsident Wladimir Putin reist nicht zum G20-Gipfel in Miami, der am Montag beginnt, und nimmt laut US-Präsident Donald Trump virtuell teil. Laut Kreml will er nur bei den Wirtschaftsberatungen dabei sein. Trump hat nach Angaben des STANDARD nur 19 Länder eingeladen, darunter Russland. Der ukrainische Präsident Wolodymyr Selenskyj ist laut FAZ nicht eingeladen und zeigte sich enttäuscht. Im Mittelpunkt steht ein Treffen von Trump mit Chinas Präsident Xi Jinping.",
+      "warum_wichtig": "Russland ist zumindest virtuell beim Gipfel dabei, während die Ukraine nicht eingeladen ist.",
+      "themen": ["weltpolitik"],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        { "name": "tagesschau", "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html" },
+        { "name": "DER STANDARD", "url": "https://www.derstandard.at/story/3000000353726/trump-laedt-nur-19-laender-zum-g20-gipfel-ein-sehr-wohl-aber-russland?ref=rss" },
+        { "name": "FAZ", "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-laedt-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-i-faz-110683325.html" }
+      ]
+    },
+    {
+      "id": "2026-12-13-weltpolitik-3",
+      "datum": "2026-12-13",
+      "datum_bis": null,
+      "titel": "Serbien: Zahl der Toten nach Explosion in Rüstungsfabrik steigt auf 14",
+      "text": "Nach der Explosion in der Sprengstofffabrik Barič bei Belgrad, über die wir am Vortag berichtet haben, stieg die Zahl der Toten laut BBC auf 14, mehr als 1.700 Menschen wurden verletzt. Serbien hat eine dreitägige Staatstrauer ausgerufen und laut dem amtierenden Präsidenten Aleksandar Cupic die Sicherheitsvorkehrungen an Militär- und Rüstungsanlagen verstärkt. Die Ursache ist weiter unklar; die Sonderstaatsanwaltschaft für organisiertes Verbrechen ermittelt. Tausende Anrainer dürfen laut BBC wegen der Gefahr weiterer Explosionen nicht nach Hause.",
+      "warum_wichtig": "Das Werk liefert Sprengstoff für Munition, die auch in die Ukraine gelangt, deshalb wird ein Sabotageakt nicht ausgeschlossen.",
+      "themen": ["weltpolitik"],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        { "name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss" },
+        { "name": "tagesschau", "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html" },
+        { "name": "ORF", "url": "https://orf.at/stories/3450917/" }
+      ]
+    },
+    {
+      "id": "2026-12-13-politik-1",
+      "datum": "2026-12-13",
+      "datum_bis": null,
+      "titel": "Bundesstaatsanwaltschaft: ÖVP erklärt Verhandlungen mit den Grünen für gescheitert",
+      "text": "Die ÖVP will das Projekt einer weisungsfreien Bundesstaatsanwaltschaft nicht weiterverfolgen. Justizsprecher Klaus Fürlinger sagte, die Grünen hätten ihre Zustimmung zum Entwurf ausgeschlossen. Die Grünen verlangen eine unabhängigere Bestellung der Behörde und lehnten ein Angebot der NEOS ab. Justizministerin Anna Sporrer von der SPÖ bleibt für das Vorhaben.",
+      "warum_wichtig": "Ohne die Zweidrittelmehrheit im Nationalrat bleibt die Justizministerin vorerst oberste Weisungsinstanz in Strafverfahren.",
+      "themen": ["politik"],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        { "name": "ORF", "url": "https://orf.at/stories/3450948/" },
+        { "name": "DER STANDARD", "url": "https://www.derstandard.at/story/3000000353985/-bundesstaatsanwaltschaft-verhandlungen-f252r-214vp-gescheitert?ref=rss" }
+      ]
+    },
+    {
+      "id": "2026-12-13-ki-1",
+      "datum": "2026-12-13",
+      "datum_bis": null,
+      "titel": "Anthropic wertet Umfrage unter 490.000 Claude-Nutzern aus",
+      "text": "Anthropic hat 490.074 freiwillige Nutzer von Claude und Claude Code aus 180 Ländern zu den Folgen von KI befragt. Am häufigsten wünschen sich die Befragten eine sicherere KI-Entwicklung mit 32 Prozent, danach besseren Zugang zu KI mit 27 Prozent. Rund 215.000 sprachen von sich aus die Abhängigkeit von KI an, 62 Prozent davon haben sie bei sich oder anderen schon beobachtet. Die Ergebnisse sind laut Anthropic nicht repräsentativ.",
+      "warum_wichtig": "Die Antworten zeigen, was Nutzer von Anthropic erwarten, und könnten die Sicherheitsprioritäten des Unternehmens beeinflussen.",
+      "themen": ["ki"],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" },
+        { "name": "THE DECODER", "url": "https://the-decoder.de/anthropic-umfrage-zeigt-ki-sorge-menschen-fuerchten-das-denken-zu-verlernen/" }
+      ]
+    },
+    {
+      "id": "2026-12-13-wirtschaft-1",
+      "datum": "2026-12-13",
+      "datum_bis": null,
+      "titel": "Kanada und Indien schließen Freihandelsabkommen ab",
+      "text": "Kanada und Indien haben ihre Verhandlungen über ein Freihandelsabkommen abgeschlossen. Mehr als 95 Prozent der Zölle im gegenseitigen Handel sollen sinken oder ganz wegfallen. Kanadas Premierminister Mark Carney nannte es eines der umfassendsten Abkommen zwischen beiden Ländern. Der Abschluss kommt kurz vor dem G20-Gipfel in den USA und vor dem Hintergrund von Trumps Zollpolitik.",
+      "warum_wichtig": "Beide Länder suchen Alternativen zum US-Markt, was Handelsströme weg von den USA verlagern kann.",
+      "themen": ["wirtschaft"],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        { "name": "DER STANDARD", "url": "https://www.derstandard.at/story/3000000353909/kanada-und-indien-schlie223en-freihandelsabkommen?ref=rss" },
+        { "name": "n-tv", "url": "https://www.n-tv.de/wirtschaft/Kanada-und-Indien-stemmen-sich-mit-Freihandelsabkommen-gegen-US-Zollpolitik-id31639925.html" },
+        { "name": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/international/g20-kanada-und-indien-schliessen-freihandelsabkommen/100277373.html" }
+      ]
+    },
+    {
+      "id": "2026-12-13-tirol-1",
+      "datum": "2026-12-13",
+      "datum_bis": null,
+      "titel": "Tirol scheitert vorerst mit der Verkleinerung der Sanitätssprengel",
+      "text": "Die 2025 angekündigte Reduktion der Sanitätssprengel in Tirol ist vorerst gescheitert, abgeschlossen wurde nur eine einzige Fusion. Derzeit sind die 277 Gemeinden auf 69 Sprengel aufgeteilt, nur in acht davon ist der ständige Sitz eines Sprengelarztes ausgewiesen. Land und Gemeindeverband setzen nun auf die Gesundheitsnummer 1450 und haben die Regelung zur Zwangsverpflichtung angepasst.",
+      "warum_wichtig": "Die ärztliche Grundversorgung in Tiroler Gemeinden bleibt ohne neues Modell auf dünner Personalbasis.",
+      "themen": ["tirol"],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        { "name": "Tiroler Tageszeitung", "url": "https://www.tt.com/artikel/30949093/reduktion-der-sanitaetssprengel-wieso-das-land-tirol-und-die-gemeinden-vorerst-gescheitert-sind" }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
