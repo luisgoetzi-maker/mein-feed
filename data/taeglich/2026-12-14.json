@@ -1,0 +1,363 @@
+{
+  "format": "taeglich",
+  "titel": "Montag, 14. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-14",
+    "bis": "2026-12-14"
+  },
+  "erschienen": "2026-12-15T03:08:43+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-14-weltpolitik-1",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Russland bestätigt Waffenruhen zu Weihnachten, Neujahr und orthodoxem Weihnachten",
+      "text": "Nach den Feuerpausen, die Trump vergangene Woche ankündigte, bestätigt das russische Verteidigungsministerium drei Waffenruhen von je 48 Stunden: am 24. und 25. Dezember, am 31. Dezember und 1. Jänner sowie am 6. und 7. Jänner. Kiew hat dem Vorschlag bereits zugestimmt. Präsident Selenskyj beklagt zugleich, dass die USA Abfangraketen für Patriot und Nasams nur verzögert liefern, Nasams-Raketen kämen wegen Softwareproblemen nicht vor Jänner.",
+      "warum_wichtig": "Sechs Tage ohne Angriffe wären eine Atempause, doch die Lücke in der Luftabwehr bleibt, während Russland Energieanlagen beschießt.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451019/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-weltpolitik-2",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Israels Regierung beschließt staatliche Untersuchungskommission zum 7. Oktober",
+      "text": "Das Kabinett unter Premier Gadi Eisenkot hat die Kommission zum Hamas-Überfall von 2023 offiziell eingesetzt, die Vorgängerregierung unter Netanjahu hatte sie stets abgelehnt. Untersucht wird der Zeitraum vom Ende des Gaza-Kriegs im August 2014 bis Jänner 2026, einen Zwischenbericht soll es binnen eines Jahres geben. Die Untersuchung betrifft auch Eisenkot selbst als früheren Generalstabschef und Verteidigungsminister Avigdor Liberman.",
+      "warum_wichtig": "Angehörige der Opfer fordern die Kommission seit Langem, und sie wird auch Mitglieder der neuen Regierung unter die Lupe nehmen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354067/israel-setzt-untersuchungskommission-zum-7-oktober-ein?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-weltpolitik-3",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Erdbeben im Nordwesten Chinas fordert mehr als 60 Tote",
+      "text": "Ein Beben der Stärke 5,8 laut chinesischen Staatsmedien (die US-Erdbebenwarte USGS nennt 5,4) hat die Provinz Gansu und die Region Ningxia getroffen. Laut Xinhua starben mindestens 62 Menschen, mehr als 120 wurden verletzt, bis zu 44 gelten als verschüttet, über 6.300 Häuser wurden beschädigt oder zerstört. Schnee und vereiste Straßen erschweren die Rettung, Staatschef Xi ordnete von Miami aus den Einsatz aller Kräfte an.",
+      "warum_wichtig": "Bei Temperaturen bis minus 14 Grad hängt das Überleben von Verschütteten und obdachlosen Dorfbewohnern von schneller Hilfe ab.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-politik-1",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "EU-Parlamentsausschüsse wollen strengere „Made in Europe“-Quoten bei Aufträgen und Förderungen",
+      "text": "Die zuständigen Ausschüsse des Europaparlaments haben für schärfere Vorgaben als von der Kommission vorgeschlagen gestimmt. Staatliche Fördergelder wie eine E-Auto-Prämie sollen nur für Waren fließen, die zu großen Teilen aus der EU oder engen Partnern wie Großbritannien, der Schweiz, Südkorea oder Japan stammen. Bei öffentlichen Bauprojekten sollen ab 2029 mindestens ein Viertel, bis 2036 vierzig Prozent von Stahl, Aluminium und Beton aus Europa kommen. Deutsche Wirtschaftsvertreter fürchten laut Handelsblatt mehr Schaden als Nutzen; Parlament und Rat verhandeln noch.",
+      "warum_wichtig": "Die Regeln entscheiden, wie stark Steuergeld europäische Hersteller gegenüber chinesischen Anbietern bevorzugt.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451052/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354180/eu-abgeordnete-stimmen-f252r-strengere-made-in-europe-vorgaben?ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/energie/industriepolitik-firmen-mehr-schaden-als-nutzen-durch-das-eu-industriepaket/100275756.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-politik-2",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Innenministerium und Gewerkschaft einigen sich auf neues Dienstzeitmodell für die Polizei",
+      "text": "Innenminister Gerhard Karner und der Zentralausschuss-Vorsitzende Martin Heinzl von der Fraktion Christlicher Gewerkschafter haben sich nach monatelangen Verhandlungen auf Eckpunkte geeinigt. Vorgesehen sind flexiblere Dienstpläne, überregionale Springerdienste und ein freiwilliger Überstundenpool. Die Umsetzung soll ab April 2027 beginnen, in Tirol laut Tiroler Tageszeitung ab Mai; das Ministerium hatte nach scharfer Kritik am ersten Entwurf nachgebessert.",
+      "warum_wichtig": "Nach einem Jahr Streit steht fest, nach welchen Regeln Polizistinnen und Polizisten künftig arbeiten.",
+      "themen": [
+        "politik",
+        "tirol"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3383629/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354080/dienstzeitmanagement-einigung-zwischen-innenministerium-und-fcg?ref=rss"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41550488/einigung-mit-karner-polizei-erhaelt-2027-ein-neues-dienstzeitmodell"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949165/nach-viel-kritik-ministerium-besserte-bei-dienstzeitmodell-fuer-polizei-nach"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-ki-1",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "OpenAI startet Skydive: ChatGPT steuert den Mac per Sprache und Live-Videobild",
+      "text": "Skydive ist eine neue Oberfläche in der ChatGPT-App für macOS, über die ChatGPT per Sprache oder Text den Computer bedient: Es erkennt den Bildschirm, bewegt den Mauszeiger, klickt, tippt und wechselt zwischen Programmen. Statt wie bisher Screenshots nacheinander auszuwerten, verarbeitet es laut OpenAI ein laufendes Videosignal und arbeitet dadurch mehr als zehnmal schneller. Zunächst erhalten es Pro-Abonnenten außerhalb des Europäischen Wirtschaftsraums, der Schweiz und des Vereinigten Königreichs sowie Business-Premium-Nutzer weltweit.",
+      "warum_wichtig": "Die Computersteuerung durch KI wird deutlich schneller und damit alltagstauglicher, in Europa aber vorerst nicht für Pro-Kunden.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-ki-2",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Google startet neuen Gemini-Agenten und bringt Gemini Live weltweit auf Gemini 4",
+      "text": "Der neue Gemini-Agent bündelt Fragen, Pläne und Hintergrundaufgaben in einer fortlaufenden Unterhaltung, erstellt jeden Morgen eine persönliche Übersicht und meldet sich auch von selbst. Er startet schrittweise in den USA, Kanada, Australien und Südkorea auf Android, iOS, im Web, auf macOS und Windows, weitere Länder sollen Anfang 2027 folgen. Die neuen Live-Funktionen mit Gemini 4 Live rollt Google ab sofort weltweit in mehr als 70 Sprachen und Dialekten aus.",
+      "warum_wichtig": "Google zieht beim Alltags-Agenten gegen Konkurrenten wie Metas Muse nach, in Österreich ist er aber noch nicht verfügbar.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/google-startet-neuen-gemini-agenten-und-ruestet-gemini-live-weltweit-mit-gemini-4-live-auf/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-ki-3",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Perplexity wird mit 35 Milliarden Dollar bewertet, Nvidia ist substanziell beteiligt",
+      "text": "Der Suchdienst hat eine Finanzierungsrunde zu einer Bewertung von 35 Milliarden Dollar abgeschlossen, im Sommer 2025 waren es 20 Milliarden. Wie viel Geld floss und wie groß Nvidias Anteil ist, nannte Firmenchef Aravind Srinivas nicht. Laut ihm wuchs der Umsatz auf das 4,5-Fache, die Mittelverbrennung sank um 47 Prozent, 48 Prozent der Einnahmen kommen von Unternehmenskunden; die Zahlen sind ungeprüft. Perplexitys Forschung soll auch in Nvidias offene Nemotron-Modelle einfließen.",
+      "warum_wichtig": "Das Geld fließt zunehmend in KI-Agenten für Firmenkunden, und Nvidia bindet sich enger an Anwendungsfirmen.",
+      "themen": [
+        "ki",
+        "startups",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/perplexity-35-billion-valuation-nvidia-nemotron/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-wirtschaft-1",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "USA schließen am Rand des G20-Gipfels Handelsabkommen mit Indien und Vietnam",
+      "text": "Präsident Trump hat in Miami Abkommen mit beiden Ländern unterzeichnet. Indien will in den kommenden Jahren Waren im Wert von 500 Milliarden Dollar in den USA kaufen, darunter Boeing-Flugzeuge. Vietnam soll seine Einfuhrzölle auf US-Produkte deutlich senken und mehr Agrarprodukte abnehmen. Die EU will diese Woche einen eigenen Vertrag mit Indien abschließen.",
+      "warum_wichtig": "Die USA holen im Wettlauf um Handelsabkommen gegenüber der EU auf, die heuer schon etliche ausgehandelt hat.",
+      "themen": [
+        "wirtschaft",
+        "weltpolitik"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451058/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/usa-usa-schliessen-milliardenschwere-handelsabkommen-mit-indien-und-vietnam/29669594.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-wirtschaft-2",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Oracle übertrifft Erwartungen, Aktie legt nachbörslich um vier Prozent zu",
+      "text": "Der Umsatz stieg im Quartal bis Ende November um 38 Prozent auf 22,1 Milliarden Dollar, erwartet waren 21,3 Milliarden. Der bereinigte Gewinn je Aktie lag bei 2,04 Dollar nach erwarteten 1,89 Dollar. Für das laufende Quartal stellt Oracle 36 bis 40 Prozent Wachstum in Aussicht; getrieben wird es von der Vermietung von Rechenleistung an KI-Entwickler, auch durch das neue Rechenzentrum in Abilene.",
+      "warum_wichtig": "Die Zahlen dämpfen die Sorgen um die Finanzierbarkeit des KI-Booms, die zuletzt die Kurse belastet hatten.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/it-internet/software-oracle-uebertrifft-trotz-ki-sorgen-markterwartungen/100277752.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-wirtschaft-3",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "BP verkauft seine letzten Nordsee-Felder für 3,6 Milliarden Dollar",
+      "text": "Der britische Konzern verkauft vier Förderprojekte an den Konkurrenten Serica Energy und beendet nach mehr als 60 Jahren seine Förderung in britischen Gewässern. Der Abschluss ist bis Ende 2027 geplant, rund 1.100 Beschäftigte sind betroffen. BP-Chefin Meg O'Neill sagt, das Geschäft konkurriere im weltweiten Portfolio nicht um Kapital.",
+      "warum_wichtig": "Nach EnQuest zieht sich der nächste große Förderer aus der Nordsee zurück, was die britische Energiedebatte anheizt.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-tirol-1",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Datenleck bei Feratel: Urlauber erhalten gefälschte WhatsApp-Zahlungsaufforderungen",
+      "text": "Nach einem Sicherheitsvorfall im Systemumfeld des Tourismus-Dienstleisters Feratel erhalten Urlauber gefälschte WhatsApp-Nachrichten, die sie zu Überweisungen auffordern. Offenbar stammen die Buchungsdaten aus dem Leck. Feratel versichert, das Leck sei geschlossen, das Ausmaß ist noch unklar. Es ist laut Tiroler Tageszeitung nicht die erste solche Attacke auf Buchungen.",
+      "warum_wichtig": "Gäste in Tirol sollten Zahlungsaufforderungen per WhatsApp zu ihrer Buchung nicht nachkommen, sondern bei der Unterkunft nachfragen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949159/datenleck-bei-feratel-wieder-cyber-attacke-auf-urlauber-buchungen"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-tirol-2",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Hypo Tirol gibt ihr Italiengeschäft an die Raiffeisen Landesbank Südtirol ab",
+      "text": "Die Raiffeisen Landesbank Südtirol übernimmt die Darlehen der italienischen Zweigniederlassung der Hypo Tirol Bank, überwiegend an Kunden in Südtirol. Zinsen, Laufzeiten und Tilgungspläne bleiben unverändert, Sicherheiten behalten ihren Rang. Die Vereinbarung wurde am 30. Oktober unterzeichnet, die Kunden wurden persönlich informiert.",
+      "warum_wichtig": "Die landeseigene Bank konzentriert sich damit ganz auf ihren Heimmarkt Tirol.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3383651/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-startups-1",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Britische Neobank Monzo holt 500 Millionen Dollar bei 9,4 Milliarden Dollar Bewertung",
+      "text": "Die Runde besteht aus frischem Kapital und dem Kauf bestehender Anteile und wird vom neuen Investor DE Shaw Ventures angeführt, auch Amex Ventures ist neu dabei. Die Bewertung liegt etwa 65 Prozent über jener von 2024. Das Geld soll in das britische Heimgeschäft und in die Expansion in Europa über Irland und Spanien hinaus fließen.",
+      "warum_wichtig": "Der Druck auf die Konkurrenten N26, Revolut und Trade Republic im europäischen Privatkundengeschäft steigt.",
+      "themen": [
+        "startups",
+        "wirtschaft"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/monzo-holt-500-mio-dollar-und-greift-n26-und-revolut-in-europa-an/"
+        },
+        {
+          "name": "Sifted",
+          "url": "https://sifted.eu/articles/monzo-funding-round-500/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-startups-2",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Datenbank-Startup ClickHouse sammelt 500 Millionen Dollar bei 25 Milliarden Dollar Bewertung ein",
+      "text": "Das Unternehmen, das Datenbanken für KI-Agenten anbietet, wird mit Goldman Sachs als Geldgeber nun mit 25 Milliarden Dollar bewertet. Vor rund einem Jahr waren es 15 Milliarden Dollar.",
+      "warum_wichtig": "Die Bewertung ist in einem Jahr um zwei Drittel gestiegen, Anleger setzen stark auf die Infrastruktur hinter KI-Agenten.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
