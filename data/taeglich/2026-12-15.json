@@ -1,0 +1,388 @@
+{
+  "format": "taeglich",
+  "titel": "Dienstag, 15. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-15",
+    "bis": "2026-12-15"
+  },
+  "erschienen": "2026-12-16T03:08:38+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [
+    {
+      "thema": "weltpolitik",
+      "grund": "Gefangenenaustausch, G20-Ergebnis und Selenskyjs Angebot sind drei Kernmeldungen zum Ukraine-Krieg; die Anklage im Fall Pretti ist die erste strafrechtliche Folge eines tödlichen Bundeseinsatzes gegen Migrantenproteste."
+    }
+  ],
+  "meldungen": [
+    {
+      "id": "2026-12-15-weltpolitik-1",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Russland und Ukraine starten den größten Gefangenenaustausch des Krieges",
+      "text": "Seit dem 15. Dezember tauschen beide Seiten Kriegsgefangene aus; laut belarussischen Staatsmedien sollen jeweils 1.702 Gefangene übergeben werden, insgesamt also rund 3.400. Die Übergaben laufen im Grenzgebiet bei Belarus, die USA vermitteln, und US-Gesandte reisen dafür nach Belarus. Vereinbart wurde der Austausch im November bei Gesprächen in Abu Dhabi. Bisher größter Austausch war im Mai 2025 mit rund 1.000 Gefangenen pro Seite.",
+      "warum_wichtig": "Es ist bisher das einzige greifbare Ergebnis der wieder aufgenommenen Gespräche und bringt Tausende Familien vor Weihnachten zusammen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-ukraine-krieg-groesster-gefangenenaustausch-gestartet/100278000.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/jetzt/livebericht/3000000354176/putin-soll-bei-g20-gipfel-per-video-zugeschaltet-werden"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-weltpolitik-2",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "G20-Gipfel in Miami endet ohne Klimawandel und ohne Ukraine in der Erklärung",
+      "text": "Die Abschlusserklärung, die „Doral Declaration“, erwähnt erstmals in der G20-Geschichte den Klimawandel nicht. Laut Russlands Außenminister Lawrow lehnten die USA einen europäischen Vorschlag ab, den Ukraine-Krieg zu nennen. Brasilien trug den Text laut dpa nicht mit, deshalb ist es keine offizielle G20-Erklärung. Im Mittelpunkt standen laut tagesschau KI und Energie.",
+      "warum_wichtig": "Der Gipfel zeigt, dass die USA unter Trump die Agenda der G20 bei Klima und Ukraine verschieben und die Europäer dabei isoliert sind.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451156/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/gipfel-von-trump-g20-gipfel-erstmals-erklaerung-ohne-ein-wort-zum-klimawandel/100277758.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-weltpolitik-3",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Selenskyj bietet Rückzug aus dem Amt an, wenn Russland den Krieg beendet",
+      "text": "In einem Interview mit Reuters erklärte der ukrainische Präsident, er sei bereit, sein Amt abzugeben und bei künftigen Wahlen nicht anzutreten, falls Russland den Krieg beendet. Putins Behauptung, die Führung in Kiew sei illegitim, nannte er einen Vorwand Moskaus. Eine Reise nach Moskau, um die Trump ihn gebeten habe, schließt er aus; Gespräche an einem neutralen Ort sind möglich.",
+      "warum_wichtig": "Das Angebot nimmt Russland ein zentrales Argument gegen Verhandlungen, bleibt aber an ein Kriegsende gebunden.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451160/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-weltpolitik-4",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Minnesota: Grenzschutzbeamter wegen tödlicher Schüsse auf Alex Pretti angeklagt",
+      "text": "Staatsanwälte im Hennepin County werfen einem beteiligten Beamten Mord zweiten Grades in zwei Punkten vor; jedem droht bis zu 40 Jahre Haft. Pretti, ein Krankenpfleger, wurde Ende Jänner bei einem Einsatz gegen Migrantenproteste erschossen und erlitt laut Obduktion zehn Schussverletzungen. Das Heimatschutzministerium hatte von Notwehr gesprochen, Videos zeigen laut ORF ein anderes Bild.",
+      "warum_wichtig": "Knapp ein Jahr nach der Tat gibt es damit erstmals eine Anklage im Fall, und ein zweiter beteiligter Beamter ist bisher nicht angeklagt.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451161/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354446/t246dliche-sch252sse-in-minnesota-beamter-angeklagt?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-politik-1",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "EU-Parlament stimmt für Lockerung des Verbrenner-Aus ab 2035",
+      "text": "Das Parlament in Straßburg will, dass die CO2-Flottengrenzen 2035 um höchstens 95 Prozent gegenüber 2021 sinken statt auf null. Hersteller mit klimafreundlichem Stahl bekommen niedrigere Vorgaben, kleine in der EU gebaute Elektroautos werden stärker angerechnet, und ab 2033 sollen nur noch E-Fuels sowie bestimmte Biokraftstoffe als emissionsfrei gelten. Nun verhandeln Parlament und die Mitgliedstaaten, ein Abschluss wird erst im nächsten Jahr erwartet.",
+      "warum_wichtig": "Die Position würde das für 2035 geplante Aus für neue Verbrenner aufweichen und betrifft Autokäufer wie Hersteller.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451113/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354370/eu-parlament-stimmt-fuer-lockerung-des-verbrenner-aus?ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/autoindustrie-eu-parlament-beschliesst-lockerung-von-verbrenner-aus/100277712.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-politik-2",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Freisprüche für Siegfried Wolf und Ex-Finanzminister Schelling im Korruptionsprozess",
+      "text": "Das Landesgericht Wiener Neustadt sprach den Industriellen Siegfried Wolf, den früheren ÖVP-Finanzminister Hans Jörg Schelling und einen pensionierten Finanzamtsleiter vom Vorwurf des Amtsmissbrauchs frei. Eine Korruptionsabsprache sei möglich, aber nicht mit der nötigen Sicherheit bewiesen. Die Staatsanwaltschaft hat drei Tage Zeit für ein Rechtsmittel, sonst sind die Urteile rechtskräftig.",
+      "warum_wichtig": "Das Urteil beendet den Prozess der Wirtschafts- und Korruptionsstaatsanwaltschaft um einen Steuernachlass von 687.000 Euro vorerst, sofern keine Berufung kommt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451130/"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41553599/siegfried-wolf-und-hans-joerg-schelling-in-korruptionsprozess-freigesprochen"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-politik-3",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "EU-Parlament will Artikel-7-Verfahren gegen Ungarn beenden",
+      "text": "Eine Mehrheit der Abgeordneten sprach sich in Straßburg dafür aus, das Rechtsstaatsverfahren gegen Ungarn aufzuheben. Als Grund nennen sie die bisherigen Reformen der neuen Regierung unter Péter Magyar, der im April die Wahl gewann. Weitere Schritte zur Stärkung des Rechtsstaats werden dennoch angemahnt.",
+      "warum_wichtig": "Das Verfahren, das Ungarn das Stimmrecht kosten konnte, war seit 2018 ein Dauerkonflikt der EU.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354394/europaeisches-parlament-empfiehlt-ende-des-artikel-7-verfahrens-gegen-ungarn?ref=rss"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/eu-parlament-stimmt-fuer-aufhebung-von-pruefverfahren-gegen-ungarn-201778105.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-ki-1",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Claude erstellt per Prompt eigene Widgets für iPhone, iPad und Android",
+      "text": "Nutzer beschreiben Claude ein Widget, das danach unter den Widget-Optionen des Startbildschirms erscheint oder direkt aus dem Chat hinzugefügt werden kann. Die Widgets laufen als kleine Apps auf dem Gerät ohne App Store und können mit verbundenen Apps oder Websites arbeiten. Verfügbar ist die Funktion für Pro, Max und Ultra, ab Android 12 sowie iOS und iPadOS 26.4.",
+      "warum_wichtig": "Man kann sich damit ohne Programmieren eigene kleine Werkzeuge auf den Startbildschirm bauen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/claudes-widgets-geben-einen-vorgeschmack-auf-das-selbst-gepromptete-smartphone-os/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-ki-2",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Claude Enterprise: „Auto“ wählt Modell und Denkaufwand selbst",
+      "text": "In einer Beta für Enterprise-Kunden wählt ein Router anhand der ersten Nachricht eines Chats zwischen Haiku 5.5, Sonnet 5.5 und Opus 5.5 und stellt den Denkaufwand ein. Administratoren müssen die Funktion freischalten, danach ist sie Standard, Nutzer können das Modell weiter von Hand wechseln. Laut Anthropics Tests blieben die Kosten insgesamt ähnlich, stiegen aber bei Firmen, die bisher Sonnet oder Haiku nutzten. Auto läuft nur in der neuen gemeinsamen Chat- und Cowork-Oberfläche.",
+      "warum_wichtig": "Firmen müssen nicht mehr selbst abwägen, welches Modell für welche Aufgabe nötig ist, müssen aber auf die Kosten achten.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/claude-waehlt-fuer-unternehmenskunden-das-passende-ki-modell-selbst-aus/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-ki-3",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Anthropic verweigert dem britischen Parlament den ungeschwärzten METR-Sicherheitsbericht",
+      "text": "Ein Ausschuss unter Liam Byrne verlangt die vollständige Fassung des Berichts, den die Organisation METR nach elf Wochen Einblick bei Anthropic erstellt hat. Anthropic lehnte das in einem Schreiben vom 11. Dezember ab, auch auf vertraulicher Basis, weil die geschwärzten Stellen andere KI-Entwickler beschleunigen könnten. Stattdessen bietet das Unternehmen ein vertrauliches Gespräch an.",
+      "warum_wichtig": "Der Streit zeigt, wie weit sich KI-Firmen gegenüber Parlamenten zur Offenlegung ihrer Sicherheitsprüfungen bewegen wollen.",
+      "themen": [
+        "ki",
+        "politik"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/britisches-parlament-blitzt-zum-zweiten-mal-ab-anthropic-gibt-ungeschwaerzten-sicherheitsbericht-nicht-heraus/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-wirtschaft-1",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Nvidia stoppt laut Reuters Lieferungen mehrerer KI-Chips nach China",
+      "text": "Laut Reuters unter Berufung auf anonyme Quellen setzt Nvidia die Lieferung von vier Chips aus, obwohl sie den US-Exportregeln entsprechen, darunter L20 und RTX Pro 6000D. Geplante kleine Lieferungen des RTX Pro 5500 im Dezember wurden demnach gestrichen. Chinesische Konzerne hatten für diese Karten mehr als 35 Milliarden Dollar eingeplant. Nvidia äußerte sich zunächst nicht.",
+      "warum_wichtig": "Fällt der China-Absatz weg, trifft das Nvidias Umsatz und die KI-Pläne chinesischer Konzerne, die Meldung ist aber noch unbestätigt.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/nvidia-setzt-china-lieferungen-fuer-zugelassene-ki-chips-aus/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-wirtschaft-2",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "EU-Parlament billigt Hernández de Cos als nächsten EZB-Präsidenten",
+      "text": "Das Parlament stimmte mit 477 zu 89 Stimmen bei 37 Enthaltungen für den Spanier. Die Staats- und Regierungschefs sollen ihn diese Woche endgültig ernennen. Christine Lagarde verlässt die EZB vorzeitig am 7. Februar. Das Parlament billigte auch Markus Brunnermeier als Chefökonomen und Laurence Boone für das Direktorium.",
+      "warum_wichtig": "Die EZB bekommt Anfang 2027 eine neue Spitze, die den Zinskurs im Euroraum verantwortet.",
+      "themen": [
+        "wirtschaft",
+        "politik"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451119/"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Hernandez-de-Cos-bekommt-gruenes-Licht-als-EZB-Praesident-id31648809.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-wirtschaft-3",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "VW-Tarifrunde ohne Ergebnis, IG Metall droht mit Warnstreiks ab Jänner",
+      "text": "Die zweite Verhandlungsrunde in Zwickau endete nach rund drei Stunden ohne Einigung. Laut IG Metall will Volkswagen von der 35-Stunden-Woche abrücken, im Gespräch seien 40 Stunden ohne Lohnausgleich oder 28 Stunden mit gekürztem Gehalt. Zu 18 Forderungen habe sich VW nur bei dreien näher geäußert; die Tarifkommission soll kommende Woche über Warnstreiks beraten.",
+      "warum_wichtig": "Es geht um die Arbeitszeit und den Weiterbetrieb bedrohter Werke, und ab Jänner drohen Warnstreiks.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/vw-volkswagen-tarifrunde-nach-drei-stunden-gespraech-ergebnislos-beendet/100278110.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354227/vw-und-ig-metall-setzen-tarifverhandlungen-in-deutschland-fort?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-tirol-1",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Tirol schafft im Doppelbudget 2026/27 laut Mattle keine neuen Schulden",
+      "text": "Landeshauptmann Anton Mattle sagt, Tirol sei das einzige Bundesland ohne neue Schulden. Trotz weniger Einnahmen, etwa rund 20 Millionen Euro weniger Ertragsanteile im Dezember, liegen die Investitionen bei über 600 Millionen Euro. Gespart wurde unter anderem bei der Lebensraum Tirol Holding und bei der Mindestsicherung. Die NEOS kritisieren fehlende Strukturreformen und die Info per Aussendung statt im Landtag.",
+      "warum_wichtig": "Es zeigt, ob das Land trotz schwacher Konjunktur Spielraum für Investitionen und Wohnbauförderung behält.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3383817/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-startups-1",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Linzer Gründer holen für iSEE elf Millionen Euro Seed-Finanzierung für Radar im All",
+      "text": "Das Raumfahrt-Startup entwickelt Weltraumradar und „Bodyguard-Satelliten“ zur Überwachung im Orbit. Angeführt wird die Runde von Matterwave Ventures, beteiligt sind unter anderem B&C, TTTech und Bayern Kapital. Der erste Flug des Radars an Bord von ADLER-3 ist für April 2027 geplant. Der Hauptsitz liegt in Arlington in den USA, die Wurzeln und ein zentraler Standort in Linz.",
+      "warum_wichtig": "Die Finanzierung liegt klar über der Schwelle von 5 Millionen Euro für österreichische Startups und treibt die europäische Weltraumtechnik voran.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "brutkasten",
+          "url": "https://brutkasten.com/artikel/isee-spacetech-von-oberoesterreichischen-gruendern-holt-11-mio-euro-seed-investment"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/isee-seed-11-mio-euro/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-startups-2",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Mailänder Fintech Sibill sammelt 25,6 Millionen Euro für KI-Buchhaltung ein",
+      "text": "In der Series B führen CDP Venture Capital und Kfund die Runde an, auch Creandum und Keen Venture Partners sind wieder dabei. Sibill automatisiert Buchhaltung für Steuerberatungen und Zahlungsabläufe für kleine und mittlere Unternehmen. Das Geld soll in KI-Agenten und Teams fließen.",
+      "warum_wichtig": "Europäische KI-Software für Finanzabläufe bekommt weiteres Kapital über der Schwelle von 20 Millionen Euro.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/sibill-series-b-25-mio-euro/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
