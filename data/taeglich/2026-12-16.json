@@ -1,0 +1,409 @@
+{
+ "format": "taeglich",
+ "titel": "Mittwoch, 16. Dezember 2026",
+ "zeitraum": {
+  "von": "2026-12-16",
+  "bis": "2026-12-16"
+ },
+ "erschienen": "2026-12-17T03:08:36+01:00",
+ "status": "ok",
+ "fehler": null,
+ "ruhig": [],
+ "luecken": [],
+ "ausnahmen": [],
+ "meldungen": [
+  {
+   "id": "2026-12-16-weltpolitik-1",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Selenskyj wirft Trump Parteinahme für Russland vor und nimmt Rücktrittsangebot zurück",
+   "text": "Nach Selenskyjs Angebot vom Vortag, bei Kriegsende zurückzutreten, hatte Trump knapp geantwortet: „Dann soll er es tun.“ Zudem sagte Trump zum Abschluss des G20-Gipfels, Putin wolle ein Abkommen, Selenskyj nicht; laut FAZ fordert er auch Neuwahlen in der Ukraine. In einem Interview mit dem französischen Sender BFMTV sprach Selenskyj von „gefährlichen Signalen“ und sagte, das sei keine Vermittlung mehr. Er könne im Krieg nicht zurücktreten und verlangt weiter Sicherheitsgarantien wie eine NATO-Mitgliedschaft.",
+   "warum_wichtig": "Der Streit zwischen Washington und Kiew erschwert die von den USA geführten Friedensgespräche, die zuletzt Waffenruhen und Gefangenenaustausch gebracht haben.",
+   "themen": [
+    "weltpolitik"
+   ],
+   "hauptthema": "weltpolitik",
+   "update": true,
+   "quellen": [
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3451265/"
+    },
+    {
+     "name": "Tiroler Tageszeitung",
+     "url": "https://www.tt.com/artikel/30949306/der-ukrainische-praesident-selenskyj-bietet-bei-kriegsende-seinen-ruecktritt-an"
+    },
+    {
+     "name": "FAZ",
+     "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukraine-und-russland-tauschen-am-mittwoch-mehr-als-1000-kriegsgefangene-aus-faz-110683325.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-weltpolitik-2",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Gefangenenaustausch zwischen Russland und der Ukraine geht weiter, über 2.000 Menschen frei",
+   "text": "Am zweiten Tag des Austauschs am belarussischen Grenzübergang Nowaja Guta gaben beide Seiten jeweils 502 Gefangene frei, am Vortag waren es je 500. Insgesamt wurden damit mehr als 2.000 Menschen ausgetauscht; geplant sind 3.404. Die US-Gesandten Jared Kushner und Steve Witkoff sahen zu, Kushner sprach laut ORF von einem großen Durchbruch der US-Friedensbemühungen. Laut US-Regierungskreisen sollen vor den Feiertagen weitere 1.400 folgen.",
+   "warum_wichtig": "Es ist der größte Gefangenenaustausch des Krieges und bisher das greifbarste Ergebnis der US-Vermittlung.",
+   "themen": [
+    "weltpolitik"
+   ],
+   "hauptthema": "weltpolitik",
+   "update": true,
+   "quellen": [
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3451222/"
+    },
+    {
+     "name": "POLITICO Europe",
+     "url": "https://www.politico.eu/article/ukraine-russia-swap-thousands-of-prisoners-as-steve-kushner-jared-witkoff-look-on/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-weltpolitik-3",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Israelischer Beschuss tötet UNO-Soldaten auf dem Golan, Israel räumt Fehltreffer ein",
+   "text": "Laut UNO-Generalsekretär Guterres wurden zwei nepalesische Blauhelmsoldaten getötet und zwölf verletzt, als eine UNO-Stellung im Grenzgebiet zwischen Israel und Syrien beschossen wurde. Die israelische Armee spricht von vier Toten und erklärt, ein Artilleriegeschoß habe sein Ziel verfehlt; sie prüft den Vorfall. Syrien nennt den Beschuss einen Bruch des Völkerrechts, Österreichs Außenministerin Meinl-Reisinger verurteilte ihn scharf.",
+   "warum_wichtig": "Es ist ein schwerer Zwischenfall für die UNO-Mission an der israelisch-syrischen Grenze und belastet die ohnehin angespannte Lage in der Region.",
+   "themen": [
+    "weltpolitik"
+   ],
+   "hauptthema": "weltpolitik",
+   "update": false,
+   "quellen": [
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3451239/"
+    },
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/un-mission-auf-golanhoehen-tote-bei-versehentlichem-beschuss-von-un-mission-in-syrien/100278378.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-politik-1",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "SPD-Spitze nominiert Hubertus Heil als Co-Vorsitzenden neben Manuela Schwesig",
+   "text": "Das SPD-Präsidium und der Vorstand nominierten Hubertus Heil laut Parteikreisen einstimmig für die künftige Doppelspitze mit Manuela Schwesig. Die Wahl entscheidet ein Bundesparteitag am 16. und 17. Jänner in Bremen. Lars Klingbeil hatte am Freitag angekündigt, nicht mehr für den Vorsitz zu kandidieren.",
+   "warum_wichtig": "Die SPD stellt sich nach Klingbeils Rückzug an der Parteispitze neu auf, schon nach dem Rücktritt von Bärbel Bas im Oktober musste die Partei die Spitze neu besetzen.",
+   "themen": [
+    "politik"
+   ],
+   "hauptthema": "politik",
+   "update": true,
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/personalaufstellung-der-spd-schwesig-tritt-mit-heil-fuer-spd-spitze-an/100278168.html"
+    },
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-politik-2",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Landtag in Sachsen-Anhalt beschließt Weg zur Kündigung der Rundfunkstaatsverträge",
+   "text": "Der Landtag stimmte mit 43 zu 39 Stimmen für den Antrag der AfD-Regierung unter Ministerpräsident Siegmund, die Medienstaatsverträge zu kündigen; laut ORF stimmten AfD und BSW dafür. Die Kündigung soll bis Ende 2029 erfolgen, vorher soll eine Kommission offene rechtliche Fragen klären. Betroffen wäre vor allem der MDR. Der frühere Ministerpräsident Schulze von der CDU hält eine Kündigung aller Verträge 2029 für rechtlich nicht möglich.",
+   "warum_wichtig": "Es ist ein erster medienpolitischer Schritt der AfD-geführten Landesregierung und könnte die Finanzierung des öffentlich-rechtlichen Rundfunks in Mitteldeutschland berühren.",
+   "themen": [
+    "politik"
+   ],
+   "hauptthema": "politik",
+   "update": false,
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
+    },
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3451235/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-politik-3",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Regierung schickt Gesetz für neue KI-Behörde in Begutachtung",
+   "text": "Das KI-Durchführungsgesetz setzt die EU-KI-Verordnung in Österreich um. Als Marktüberwachungsbehörde dient eine Stelle bei der Rundfunk und Telekom Regulierungs-GmbH, die auf der bestehenden KI-Servicestelle aufbaut. Laut Trending Topics kostet das 2027 rund 4,3 Millionen Euro und ab 2031 etwa 9,8 Millionen Euro pro Jahr. Das Gesetz soll im April 2027 in Kraft treten, die EU-Frist für die Benennung der Behörden lief im August 2025 ab.",
+   "warum_wichtig": "Unternehmen, die KI einsetzen, bekommen damit in Österreich eine klare Anlaufstelle, und Verstöße können mit hohen Strafen geahndet werden.",
+   "themen": [
+    "politik",
+    "ki"
+   ],
+   "hauptthema": "politik",
+   "update": false,
+   "quellen": [
+    {
+     "name": "Die Presse",
+     "url": "https://www.diepresse.com/41555542/mit-eineinhalbjaehriger-verspaetung-oesterreich-schafft-ki-behoerde"
+    },
+    {
+     "name": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/ki-aufsicht-rtr-kosten/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-ki-1",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Vier US-Bundesstaaten verklagen OpenAI, Anthropic, Google und weitere KI-Firmen",
+   "text": "New Mexico, Rhode Island, Kentucky und New Hampshire reichten vor einem Bundesgericht in Rhode Island Klage ein. Sie stufen die Entwicklung hochriskanter KI ohne ausreichende Sicherheit als „abnormal gefährliche Tätigkeit“ ein und fordern laut heise einen landesweiten Stopp von Training und Veröffentlichung solcher Modelle, bis Sicherheit nachgewiesen ist. Dazu verlangen sie unabhängige Prüfer mit Zugang zu internen Systemen. Beklagt sind unter anderem OpenAI, Anthropic, Google, Meta, Alibaba und DeepSeek.",
+   "warum_wichtig": "Die Staaten wollen per Gericht erzwingen, was Washington bisher nicht gesetzlich regelt, und könnten damit die Arbeit von Anthropic und anderen Labors einschränken.",
+   "themen": [
+    "ki"
+   ],
+   "hauptthema": "ki",
+   "update": false,
+   "quellen": [
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-ki-2",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Google startet Cybersicherheits-Modell Gemini Titanium nur für ausgewählte Partner",
+   "text": "Google Deepmind stellte Titanium vor, sein erstes eigenes Spitzenmodell für Cybersicherheit, das Schwachstellen findet, Angriffe nachbaut und Fehler behebt. Zugang haben nur geprüfte Partner aus Sicherheitsbranche, kritischer Infrastruktur und Behörden. Laut Google fanden fünf externe Sicherheitsforscher damit binnen 48 Stunden mehr als 100 bisher unbekannte Schwachstellen. Die Zahlen stammen von Google selbst, unabhängige Tests gibt es bisher nicht.",
+   "warum_wichtig": "Wie bei Anthropics Mythos Preview bleibt ein besonders leistungsfähiges Sicherheitsmodell auf geprüfte Partner beschränkt, weil es auch zum Angriff taugen kann.",
+   "themen": [
+    "ki"
+   ],
+   "hauptthema": "ki",
+   "update": false,
+   "quellen": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    },
+    {
+     "name": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/gemini-titanium-google-cyber-model/"
+    },
+    {
+     "name": "THE DECODER",
+     "url": "https://the-decoder.de/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-ueber-100-zero-days-in-48-stunden/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-ki-3",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Google zahlt eine Milliarde Dollar wegen KI-Funktionen in Schulen und bietet Suche ohne KI an",
+   "text": "Die US-Handelsbehörde FTC wirft Google vor, in der Schulversion der Suche persönliche Daten von Kindern unter 13 ohne Zustimmung der Eltern genutzt zu haben, auch für KI-Zusammenfassungen und den Chatbot Gemini. Google zahlt eine Milliarde Dollar, die bisher höchste US-Strafe nach dem Kinderdatenschutz. Schulen und Eltern sollen in den kommenden Monaten eine Suchversion ohne KI-Funktionen wählen können.",
+   "warum_wichtig": "Der Fall setzt einen Maßstab dafür, wie KI-Funktionen bei Kindern eingeführt werden dürfen.",
+   "themen": [
+    "ki"
+   ],
+   "hauptthema": "ki",
+   "update": false,
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen/100278437.html"
+    },
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3451264/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-wirtschaft-1",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "EU und Indien unterzeichnen Freihandelsabkommen",
+   "text": "Handelskommissar Maros Sefcovic und Indiens Handelsminister Piyush Goyal unterzeichneten das Abkommen in Brüssel, nach Verhandlungen seit 2007. Es soll eine Freihandelszone für rund zwei Milliarden Menschen schaffen; Zölle auf 96,6 Prozent des Werts der EU-Warenexporte sollen fallen oder sinken, Maschinenzölle von bis zu 44 Prozent auf null. Sensible Agrarprodukte wie Rindfleisch, Reis und Zucker sind ausgenommen. Das Europäische Parlament und der Rat müssen noch zustimmen.",
+   "warum_wichtig": "Die EU erwartet jährlich rund vier Milliarden Euro an gesparten Zöllen und gewinnt einen Markt, der weniger vom Handelsstreit mit den USA und China abhängt.",
+   "themen": [
+    "wirtschaft",
+    "politik"
+   ],
+   "hauptthema": "wirtschaft",
+   "update": false,
+   "quellen": [
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3451238/"
+    },
+    {
+     "name": "DER STANDARD",
+     "url": "https://www.derstandard.at/story/3000000354625/handelsabkommen-zwischen-eu-und-indien-unterzeichnet?ref=rss"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-wirtschaft-2",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Hernández de Cos wird offiziell EZB-Präsident und folgt am 8. Februar auf Lagarde",
+   "text": "Die Staats- und Regierungschefs ernannten den 55-jährigen Spanier beim EU-Gipfel in Brüssel formell zum Präsidenten der Europäischen Zentralbank. Das Europäische Parlament hatte ihn zuvor mit breiter Mehrheit unterstützt. Christine Lagarde geht am 7. Februar vorzeitig und wechselt an die Spitze des Weltwirtschaftsforums in Davos. Die Amtszeit beträgt acht Jahre ohne Wiederwahl.",
+   "warum_wichtig": "Hernández de Cos gilt als Vertreter einer eher lockeren Geldpolitik, was den Kurs der EZB bei den Zinsen ab 2027 beeinflussen kann.",
+   "themen": [
+    "wirtschaft"
+   ],
+   "hauptthema": "wirtschaft",
+   "update": true,
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-spanier-hernandez-de-cos-wird-neuer-ezb-praesident/100278445.html"
+    },
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3451262/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-wirtschaft-3",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Trump und Xi wollen laut chinesischer Agentur bei Halbleitern zusammenarbeiten",
+   "text": "Beim Abendessen nach dem G20-Gipfel in Florida vereinbarten Trump und Xi laut der chinesischen Agentur Xinhua eine Kooperation im Halbleiterbereich „zum gegenseitigen Nutzen“. Konkrete Details zu KI-Chips nannte der Bericht nicht, die Angaben stammen aus chinesischer Staatsquelle. Der Handelsfrieden zwischen beiden Ländern läuft am 10. Jänner aus. Am Vortag hatte Reuters gemeldet, dass Nvidia Lieferungen mehrerer KI-Chips nach China stoppt.",
+   "warum_wichtig": "Eine Einigung bei Chips würde die Lieferbeschränkungen für Nvidia und andere Hersteller lockern oder neu ordnen, ist aber noch nicht bestätigt.",
+   "themen": [
+    "wirtschaft",
+    "ki"
+   ],
+   "hauptthema": "wirtschaft",
+   "update": true,
+   "quellen": [
+    {
+     "name": "DER STANDARD",
+     "url": "https://www.derstandard.at/story/3000000354455/usa-und-china-einigen-sich-auf-zusammenarbeit-bei-ki-chips?ref=rss"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/wirtschaft/Xi-und-Trump-wollen-offenbar-im-Chip-Sektor-kooperieren-id31650520.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-tirol-1",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Tirol friert Preise für Öffi-Tickets bis März 2028 ein",
+   "text": "Die Landesregierung setzt die vertraglich vorgesehene Erhöhung von 3,08 Prozent im Verkehrsverbund Tirol zum 1. April 2027 aus. Das Klimaticket Tirol kostet weiter 625,60 Euro statt rund 644,90 Euro, Einzel-, Tages-, Wochen- und Monatskarten bleiben unverändert. Die Grünen verweisen auf einen Anstieg der Jahreskartenpreise um 30 Prozent in drei Jahren, die Liste Fritz nennt die Entscheidung ein Wahlzuckerl vor der Landtagswahl.",
+   "warum_wichtig": "Wer in Tirol Öffis nutzt, zahlt ein weiteres Jahr dieselben Preise.",
+   "themen": [
+    "tirol"
+   ],
+   "hauptthema": "tirol",
+   "update": false,
+   "quellen": [
+    {
+     "name": "tirol.ORF.at",
+     "url": "https://tirol.orf.at/stories/3383917/"
+    },
+    {
+     "name": "DER STANDARD",
+     "url": "https://www.derstandard.at/story/3000000354583/tiroler-regierung-setzt-preiserh246hung-bei-214ffi-tickets-aus?ref=rss"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-tirol-2",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Landtag beschließt Registrierungspflicht für Online-Kurzzeitvermietung",
+   "text": "Wer in Tirol über Plattformen wie Airbnb oder Booking.com eine Unterkunft für weniger als ein Jahr vermietet, muss sich künftig digital registrieren und bekommt eine Registrierungsnummer. Die Plattformen können verpflichtet werden, nicht registrierte Angebote zu sperren. Den Beschluss fassten ÖVP, SPÖ, FPÖ, Liste Fritz und NEOS, nur die Grünen stimmten dagegen. Die Regeln setzen eine EU-Verordnung um und sollen im März 2027 in Kraft treten.",
+   "warum_wichtig": "Vermieter müssen ab März 2027 registriert sein, und das Land kann nicht gemeldete Angebote leichter erkennen.",
+   "themen": [
+    "tirol"
+   ],
+   "hauptthema": "tirol",
+   "update": false,
+   "quellen": [
+    {
+     "name": "tirol.ORF.at",
+     "url": "https://tirol.orf.at/stories/3384019/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-startups-1",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Ramp sammelt drei Milliarden Dollar bei 78 Milliarden Dollar Bewertung ein",
+   "text": "Der Finanzsoftware-Anbieter Ramp holt laut TechCrunch in einer noch laufenden Runde drei Milliarden Dollar, angeführt von Coatue, mit Thrive Capital, Founders Fund und TPG. Die Bewertung steigt auf 78 Milliarden Dollar, vor zwei Monaten waren es 60 Milliarden. Es ist die dritte Runde des Jahres.",
+   "warum_wichtig": "Die Bewertung zeigt, wie viel Kapital derzeit in Firmen fließt, die KI in Unternehmensfinanzen einsetzen.",
+   "themen": [
+    "startups"
+   ],
+   "hauptthema": "startups",
+   "update": false,
+   "quellen": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-startups-2",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "KI-Sicherheitsfirma Cyera holt eine Milliarde Dollar bei 20 Milliarden Dollar Bewertung",
+   "text": "Das US-Unternehmen Cyera, das Software zur Überwachung und Freigabe von Handlungen von KI-Agenten verkauft, schloss eine Runde über eine Milliarde Dollar ab. Angeführt wurde sie von Cyberstarts, mit Goldman Sachs, Accel, Sequoia und Blackstone. Die Bewertung stieg von zwölf Milliarden Dollar im Juni auf 20 Milliarden Dollar.",
+   "warum_wichtig": "Die Runde zeigt, dass Investoren die Absicherung von KI-Agenten in Firmen als eigenen Milliardenmarkt sehen.",
+   "themen": [
+    "startups",
+    "ki"
+   ],
+   "hauptthema": "startups",
+   "update": false,
+   "quellen": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-startups-3",
+   "datum": "2026-12-16",
+   "datum_bis": null,
+   "titel": "Berliner Logistik-Einhorn Forto meldet Insolvenz an",
+   "text": "Forto, früher FreightHub, hat beim Amtsgericht Charlottenburg Insolvenz angemeldet; der Betrieb läuft weiter. Das Unternehmen sagt, es habe nicht rechtzeitig die Mittel für den Weg in die Gewinnzone bekommen. Forto war 2022 mit 2,1 Milliarden Dollar bewertet und hatte mehr als 600 Millionen Dollar Kapital eingesammelt. Ein Investor oder neuer Eigentümer soll bis zum ersten Quartal 2027 gefunden werden.",
+   "warum_wichtig": "Forto ist eines der prominentesten gescheiterten Startups der Pandemie-Boomjahre und zeigt das Ende des Wachstums um jeden Preis.",
+   "themen": [
+    "startups"
+   ],
+   "hauptthema": "startups",
+   "update": false,
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/unternehmen/dienstleister/logistik-unicorn-berliner-start-up-forto-meldet-insolvenz-an/100278336.html"
+    },
+    {
+     "name": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/forto-insolvenz-logistik-unicorn/"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "abschnitte": []
+}
