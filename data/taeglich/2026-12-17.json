@@ -1,0 +1,347 @@
+{
+  "format": "taeglich",
+  "titel": "Donnerstag, 17. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-17",
+    "bis": "2026-12-17"
+  },
+  "erschienen": "2026-12-18T03:08:39+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-17-weltpolitik-1",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Kongress überstimmt Trumps Veto gegen das Epstein-Gesetz",
+      "text": "Das Repräsentantenhaus hat Trumps Veto mit 415 zu 5 Stimmen überstimmt, der Senat folgte mit 98 von 99 anwesenden Senatoren. Das Gesetz erlaubt den Generalstaatsanwälten der Bundesstaaten und Opfern, gegen das Justizministerium auf Herausgabe zurückgehaltener Epstein-Akten zu klagen. Trump hatte das Veto damit begründet, das Gesetz schade Opfern und Zeugen. Justizminister Todd Blanche kündigte an, rechtliche Schritte zu prüfen.",
+      "warum_wichtig": "Das Gesetz tritt trotz Veto in Kraft, und ORF spricht von einer wohl beispiellosen Niederlage für den Präsidenten.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451361/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354878/us-repraesentantenhaus-ueberstimmt-trumps-veto-zu-veroeffnetlichung-epstein-akten"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-weltpolitik-2",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Philippinen: Senat enthebt Vizepräsidentin Sara Duterte des Amtes",
+      "text": "Das Amtsenthebungsgericht des Senats hat Sara Duterte mit 15 Stimmen, der nötigen Zweidrittelmehrheit, wegen nicht vollständig angegebenen Vermögens schuldig gesprochen. Vier Senatoren stimmten mit Nein, einer enthielt sich. Duterte darf kein öffentliches Amt mehr bekleiden, eine Berufung sieht das Gesetz nicht vor.",
+      "warum_wichtig": "Die bisherige Favoritin für die Präsidentschaftswahl 2028 ist damit ausgeschaltet, und es ist die erste Amtsenthebung einer Vizepräsidentin nach Verurteilung.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/vizepraesidentin-der-philippinen-sara-duterte-des-amts-enthoben-accg-201784004.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-politik-1",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "EU verhängt Rekordstrafe von 1,91 Milliarden Euro gegen TikTok",
+      "text": "Die EU-Kommission bestraft TikTok wegen süchtig machender Funktionen. Die App soll die Endloswiedergabe abschalten, wirksamere Bildschirmpausen einführen und die nächtliche Nutzung durch Minderjährige verhindern. Bis Ende Mai 2027 muss TikTok Vorschläge vorlegen, bei Verstößen drohen tägliche Strafen von bis zu fünf Prozent des weltweiten Tagesumsatzes. TikTok lehnt die Entscheidung ab und kündigt Rechtsmittel an.",
+      "warum_wichtig": "Es ist die höchste Strafe nach dem Gesetz über digitale Dienste und zwingt eine der meistgenutzten Apps zu Änderungen am Kern ihres Designs.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451316/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354809/eu-verlangt-umbau-von-tiktok-und-verhaengt-19-milliarden-euro-strafe"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-politik-2",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "EU-Gipfel will Beitrittsverhandlungen mit der Ukraine bis Jahresende voranbringen",
+      "text": "Die 27 Staats- und Regierungschefs erwarten laut Schlussfolgerungen die Eröffnung der verbleibenden Verhandlungsbereiche für die Ukraine und Moldau bis Jahresende. Die letzten zwei Bereiche, darunter Agrar- und Umweltpolitik, sollen in den kommenden zwei Wochen beginnen. Die Kommission hatte zuletzt schleppende Reformen in der Ukraine kritisiert. Die Ukraine will die Verhandlungen Ende 2028 abschließen.",
+      "warum_wichtig": "Die Ukraine kann damit in allen Bereichen verhandeln, ein Beitritt vor Kriegsende gilt aber weiter als politisch kaum vorstellbar.",
+      "themen": [
+        "politik",
+        "weltpolitik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354700/eu-will-beitrittsgespraeche-mit-ukraine-anschieben-kritik-an-reformmangel"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-politik-3",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Bundesheer erläutert neuen Wehrdienst: neun Monate, erste Einrückung im Herbst 2027",
+      "text": "Verteidigungsministerin Klaudia Tanner und Generalstabschef Harald Vodosek stellten die Umsetzung der Wehrdienstreform vor. Wer ab 1. Jänner für tauglich befunden wird, dient neun Monate, entweder gestückelt als sechs Monate Grundwehrdienst, ein Monat Truppenausbildung und zwei Monate Milizübungen binnen zehn Jahren oder durchgehend. Die ersten Soldaten im neuen System rücken im Herbst 2027 ein. Nach Angaben des Generalstabschefs soll die Miliz 2032 mehr als 55.000 Personen umfassen.",
+      "warum_wichtig": "Alle jungen Männer mit Stellungstermin ab Jänner 2027 sind von der längeren Dienstzeit betroffen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451321/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354789/rekruten-mit-laengerem-und-kuerzerem-wehrdienst-werden-in-verbaenden-gesammelt"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-ki-1",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Claude bekommt Diktierfunktion Quick Write und Sprachaufträge",
+      "text": "Anthropic hat die Desktop-App von Claude für Mac, Windows und Linux um die Beta-Funktion Quick Write erweitert: Per Tastenkürzel lässt sich in fast jede App diktieren, die KI bereinigt die Sätze und entwirft auf Wunsch Antworten. Im Sprachmodus kann Claude jetzt Aufgaben wie Präsentationen, Dokumente oder Tabellen erledigen, während man weiterspricht. Diktieren funktioniert in 60 statt 23 Sprachen, der Sprachmodus in 50. Auf iPhone und Android übersetzt eine Beta Gespräche live.",
+      "warum_wichtig": "Wer Claude nutzt, kann Texte und Aufgaben jetzt freihändig und in deutlich mehr Sprachen erledigen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-ki-2",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Anthropic veröffentlicht Hunderte von KI-Agenten erstellte Biologie-Hypothesen",
+      "text": "Im Programm Claude Conjectures legt Anthropic Hunderte vorläufige Hypothesen vor, die KI-Agenten aus Fachartikeln und öffentlichen Rohdaten abgeleitet haben. Sie reichen von Besonderheiten bei Korallen über eine mögliche neue Aminosäure bis zu neuen Wegen für Eingriffe ins Erbgut. Für die Überprüfung durch Forschende lobt Anthropic 120.000 Dollar Preisgeld aus.",
+      "warum_wichtig": "Anthropic will damit zeigen, dass KI-Agenten eigene Forschungsideen liefern können, die erst durch Experimente bestätigt werden müssen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/von-korallen-bis-erbgut-eingriffen-anthropics-ki-agenten-liefern-hunderte-vorlaeufige-biologie-hypothesen/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-ki-3",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Mistral bringt die offenen Modelle Flash 5 und Nano",
+      "text": "Das französische Startup Mistral hat zwei Modelle mit offenen Gewichten veröffentlicht, die es gemeinsam mit Nvidia von Grund auf trainiert hat. Flash 5 liegt laut Mistral gleichauf mit DeepSeek V4.1 Flash, hat aber 422 Milliarden Parameter und damit rund ein Siebtel der Größe von Kimi K3.1. Nano soll laut Mistral mit Claude Haiku 5.5 mithalten.",
+      "warum_wichtig": "Europa bekommt damit offene Modelle, die laut Mistral mit den chinesischen Konkurrenten mithalten und billig zu betreiben sind.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/mistral-5-nvidia-china-open-weight-models/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-wirtschaft-1",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "EZB erhöht den Einlagenzins zum dritten Mal in diesem Jahr auf 2,75 Prozent",
+      "text": "Die Europäische Zentralbank hebt den Einlagenzins von 2,5 auf 2,75 Prozent an. Ihre Volkswirte erwarten für 2026 und 2027 eine Inflation von je 3,1 Prozent, im September waren es 3,0 und 2,5 Prozent. Der Energieschock, der im März begann, habe sich als hartnäckiger erwiesen. Erst 2029 soll die Teuerung wieder bei zwei Prozent liegen.",
+      "warum_wichtig": "Kredite bleiben teurer, Sparzinsen steigen, und weitere Erhöhungen sind nicht ausgeschlossen.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451330/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354685/ezb-erhoeht-zinsen-lagarde-macht-kredite-noch-einmal-teurer"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-wirtschaft-2",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Wall Street erholt sich kräftig: S&P 500 plus 3,2 Prozent, Nasdaq plus 4,1 Prozent",
+      "text": "Nach dem Ausverkauf bei KI-Werten im November schlossen die US-Indizes den zweiten Tag in Folge im Plus: Der S&P 500 legte 3,2 Prozent auf 7196 Punkte zu, der Nasdaq 4,1 Prozent auf 24.420 Punkte, der Dow Jones 2,2 Prozent. Laut Handelsblatt trieb die Erholung die Ankündigung von Samsung, bis zu 133 Milliarden Dollar in Chipfabriken in den USA zu investieren. Nvidia sprang um 11,9 Prozent.",
+      "warum_wichtig": "Die Bewegung zeigt, dass Anleger nach dem November-Einbruch wieder auf stabile KI-Nachfrage setzen.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-deutlich-im-plus/100278631.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/KI-Optimismus-kehrt-an-die-Wall-Street-zurueck-id31658474.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-wirtschaft-3",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Nvidia-Chipskandal: Lutnick weist Verantwortung zurück und beschuldigt Bessent",
+      "text": "Handelsminister Howard Lutnick sagte vor dem Senat, Finanzminister Scott Bessent und der Handelsbeauftragte Jamieson Greer hätten die Sperre der Nvidia-Partnerfirma Megaspeed wegen der China-Verhandlungen aufgeschoben. Justizminister Todd Blanche widersprach Lutnicks Ankündigung einer baldigen Anklage gegen eine frühere Megaspeed-Managerin. Laut TechCrunch will Lutnick Chiphersteller verpflichten, nach China geschmuggelte Chips per Software unbrauchbar zu machen.",
+      "warum_wichtig": "Der Streit in der US-Regierung entscheidet mit, wie streng die Exportkontrollen für KI-Chips nach China künftig durchgesetzt werden.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-tirol-1",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Tirol öffnet Optionsfenster für Pflegekräfte im alten Gehaltssystem",
+      "text": "Das Land Tirol ermöglicht Bediensteten im Gesundheits- und Pflegebereich mit Altverträgen den Wechsel ins neue Entlohnungssystem. Die individuelle Beratung ist für 2027 vorgesehen, der Wechsel soll ab 1. Juli 2027 möglich sein. AK, ÖGB und die Gewerkschaft Öffentlicher Dienst begrüßen den Schritt, die Liste Fritz hatte zuvor verfassungsrechtliche Bedenken angemeldet.",
+      "warum_wichtig": "Damit endet der Streit um ungleiche Pflegegehälter, der seit der Einführung des neuen Gehaltssystems die Landesbediensteten beschäftigt hat.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3384081/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949364/tiroler-landtag-eine-frohe-botschaft-zur-pflege-und-viele-harte-worte-zu-lebenskosten"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-tirol-2",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Tiroler Landtag erhöht die Hürde für den Klubstatus auf drei Mandate",
+      "text": "Der Landtag hat mit den Stimmen von ÖVP, SPÖ und FPÖ beschlossen, dass ein Klub künftig mindestens drei statt zwei Abgeordnete braucht. Liste Fritz, Grüne, NEOS und der freie Abgeordnete Georg Dornauer stimmten dagegen und sprachen von weniger Kontrolle. Die Befürworter rechnen mit Einsparungen von bis zu 185.000 Euro im Jahr. Derzeit haben nur die NEOS zwei Mandatare.",
+      "warum_wichtig": "Vor der Landtagswahl im Herbst 2027 verlieren kleine Fraktionen Klubförderung und Rechte.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3384201/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354903/klubstatus-im-tiroler-landtag-k252nftig-erst-ab-drei-mandataren"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-startups-1",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Solar Materials aus Magdeburg schließt Series B mit 25 Millionen Euro ab",
+      "text": "Das Recycling-Startup Solar Materials hat das zweite Closing seiner Series B abgeschlossen, das Volumen steigt auf 25 Millionen Euro und übertrifft das im April genannte Ziel von 20 Millionen. Lead-Investor ist ein von Crédit Mutuel Impact verwalteter Fonds, auch der EIC Fund der EU-Kommission investiert erneut. Mit dem Geld verdoppelt das Unternehmen seine Kapazität in Magdeburg auf 28.000 Tonnen und plant einen zweiten Standort in Europa.",
+      "warum_wichtig": "Die Runde zeigt, dass Investoren das Recycling ausgedienter Solarmodule als wachsenden europäischen Markt sehen.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/solar-materials-25-mio-euro-fuer-solarmodul-recycling/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
