@@ -1,0 +1,372 @@
+{
+  "format": "taeglich",
+  "titel": "Freitag, 18. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-18",
+    "bis": "2026-12-18"
+  },
+  "erschienen": "2026-12-19T03:08:49+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-18-weltpolitik-1",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Außenminister aus Europa und der Golfregion beraten in Berlin über den Iran-Konflikt",
+      "text": "Auf Einladung von Außenminister Wadephul und seinem türkischen Kollegen Fidan trafen sich in Berlin die Außenminister von Deutschland, Großbritannien, Frankreich und Italien mit jenen der Türkei, Ägyptens, Saudi-Arabiens und Pakistans. Anlass sind anhaltende Angriffe auf Handelsschiffe in der Straße von Hormus, die US-Vermittlung tritt laut tagesschau auf der Stelle. Die nächsten Beratungen in diesem Format sind für das erste Quartal in Ägypten angekündigt. Am selben Tag verhängten die USA laut Handelsblatt neue Sanktionen gegen den Handel mit iranischem Öl, die auch Firmen aus Indien, Pakistan und der Türkei treffen.",
+      "warum_wichtig": "Rund 40 Prozent der Öllieferungen nach Italien führen laut dem italienischen Außenminister durch die Straße von Hormus und das Rote Meer, ein Wiederaufflammen des Krieges träfe also auch Europas Energieversorgung.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-verhaengen-weitere-sanktionen-gegen-iran-handel/100136895.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-weltpolitik-2",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Ukraine greift die Krimbrücke erneut an",
+      "text": "Die Ukraine hat in der Nacht auf Freitag laut dem von Russland eingesetzten Gouverneur Aksjonow erneut die Krimbrücke angegriffen, der Zugverkehr wurde zeitweise gestoppt. Russland spricht von Drohnen und von keinen kritischen Schäden, die Ukraine hat sich nicht geäußert; das Ausmaß ließ sich unabhängig nicht überprüfen. Vor einem Monat hatte die Ukraine bereits einen Straßenabschnitt der Brücke zerstört.",
+      "warum_wichtig": "Die Brücke ist eine wichtige Nachschubroute für Russlands Truppen im Süden der Ukraine, Russland weicht seitdem verstärkt auf den Landweg aus.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+        },
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-weltpolitik-3",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Proteste gegen Israels neue Regierung werden gewalttätig, Netanjahu-Lager mobilisiert für Samstag",
+      "text": "Eine Woche nach der Wahl von Gadi Eisenkot zum Ministerpräsidenten kam es bei Protesten rechter Gruppen in mehreren Städten zu Ausschreitungen: Laut Medienberichten wurden Straßen blockiert, Journalisten angegriffen und Steine auf Polizisten geworfen, die Polizei nahm nach eigenen Angaben Dutzende Menschen fest. Der Standard berichtet zudem von rassistischen Übergriffen auf arabische Israelis. Für Samstagabend ist in Tel Aviv eine Großkundgebung mit dem abgewählten Premier Netanjahu als Hauptredner angekündigt.",
+      "warum_wichtig": "Der Machtwechsel in Israel verläuft damit nicht friedlich, was die Stabilität der neuen Regierung und ihre Politik im Gazakrieg beeinflussen kann.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354592/zunehmende-gewalt-der-anti-eisenkot-protestierenden-gegen-arabische-israelis"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-politik-1",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Bundesrat stimmt für Prüfung eines AfD-Verbots, Dobrindt lehnt die Arbeitsgruppe ab",
+      "text": "Zwölf von 16 Bundesländern stimmten im Bundesrat für eine Bund-Länder-Arbeitsgruppe, die ergebnisoffen den rechtlichen Umgang mit der AfD prüfen soll, einschließlich eines Parteiverbots und des Entzugs der staatlichen Finanzierung. Bayern und Sachsen-Anhalt stimmten dagegen, Hessen und Sachsen enthielten sich. Innenminister Dobrindt will die Arbeitsgruppe laut Berichten nicht einberufen und schlägt stattdessen ein unabhängiges Gremium aus sechs Richtern vor.",
+      "warum_wichtig": "Ob die Arbeitsgruppe tatsächlich arbeitet, entscheidet die Bundesregierung, und ein Verbotsverfahren wäre ein Einschnitt für die deutsche Politik.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
+        },
+        {
+          "name": "tagesschau (Dobrindt)",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-politik-2",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Verfassungsgerichtshof kippt Teile der Messengerüberwachung, NEOS wollen das Gesetz nicht weiterverfolgen",
+      "text": "Der Verfassungsgerichtshof hob Bestimmungen zur Rolle des Rechtsschutzbeauftragten und zur Beschaffung der Überwachungssoftware als verfassungswidrig auf. Grundsätzlich hält das Gericht die Überwachung verschlüsselter Kommunikation zur Terrorabwehr aber für zulässig. NEOS-Klubchef Shetty erklärte, man werde das Gesetz in dieser Form nicht weiterverfolgen, das Innenministerium will dagegen einen neuen Entwurf vorlegen.",
+      "warum_wichtig": "Das Prestigeprojekt von Innenminister Karner steht damit vor dem Aus, und in der Dreierkoalition ist offen, ob es einen neuen Anlauf gibt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451425/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355016/messenger-ueberwachung-steht-nach-hoechstgerichts-entscheidung-wohl-vor-dem-aus"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-politik-3",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen",
+      "text": "Der Bundestag beschloss mit den Stimmen von Union und SPD eine anlasslose Speicherung von IP-Adressen für drei Monate, Grüne, Linke und AfD stimmten dagegen. Gespeichert wird bei den Internetanbietern, Behörden dürfen nur bei Verdacht auf eine bestimmte Straftat zugreifen, Anwälte, Ärzte und Journalisten sind ausgenommen. Laut FAZ kündigte die FDP eine Verfassungsbeschwerde an.",
+      "warum_wichtig": "Damit endet ein rund 20 Jahre dauernder Streit um die Vorratsdatenspeicherung, vorerst in abgespeckter Form.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/bundestag-beschliesst-ip-speicherung-fdp-kuendigt-verfassungsbeschwerde-an-201788678.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-ki-1",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Britisches Parlament verlangt erneut Einsicht in den ungeschwärzten Sicherheitsbericht zu Anthropic",
+      "text": "Ausschussvorsitzender Liam Byrne fordert in einem Schreiben vom 16. Dezember Zugang zur ungeschwärzten Fassung des METR-Berichts über einen geschützten Leseraum. Anthropics Chefin für Großbritannien und Irland, Pip White, soll am 2. Februar 2027 erneut aussagen, eine Antwort wird bis 22. Dezember erwartet. Anthropic hatte die Einsicht am 4. Dezember und eine vertrauliche Einsicht am 11. Dezember abgelehnt, weil die Inhalte andere KI-Entwickler beschleunigen könnten.",
+      "warum_wichtig": "Der Streit zeigt, wie weit Aufsicht über die Sicherheitsarbeit eines führenden KI-Labors gehen soll.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-blockt-ab-britisches-parlament-kaempft-weiter-um-einblick-in-ki-sicherheitsbericht/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-ki-2",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Microsoft zieht den Umstieg auf quantensichere Verschlüsselung auf Ende 2027 vor",
+      "text": "Microsoft will seine kritischen Produkte und Dienste statt 2029 schon bis Ende 2027 auf quantensichere Verschlüsselung umstellen. Als Grund nennt der Konzern Erkenntnisse führender KI-Labore, nach denen KI neue Angriffe auf die Mathematik heutiger Verschlüsselung finden kann. Zuvor hatten Anthropic und OpenAI gemeinsam bestätigt, dass ihre unveröffentlichten Modelle Schwachstellen in Teilen der Internet-Verschlüsselung gefunden haben, und beide wollen ihre Systeme bis Mitte 2027 umstellen.",
+      "warum_wichtig": "KI-Modelle gelten nun als reales Risiko für die Verschlüsselung, die Webverkehr, Messenger und Zahlungen schützt.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/wegen-ki-risiken-microsoft-zieht-umstellung-auf-quantensichere-verschluesselung-auf-ende-2027-vor/"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-ki-3",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "OpenAI bringt ChatGPT Live-Video und löst den Advanced Voice Mode ab",
+      "text": "Mit dem neuen Sprachmodell GPT-Live-1.2 verarbeitet ChatGPT während eines Gesprächs fortlaufend Bilder der Handykamera oder des geteilten Bildschirms und antwortet in Echtzeit. Schwierigere Denkaufgaben gibt das Modell bei Bedarf an größere OpenAI-Modelle weiter. Es ist ab sofort Standard für die Tarife Plus, Pro, Business und Enterprise, Nutzer der kostenlosen Stufe erhalten die abgespeckte Variante Quip.",
+      "warum_wichtig": "ChatGPT kann damit zeigen und sprechen gleichzeitig, etwa beim Übersetzen von Speisekarten oder bei der Fehlersuche an Geräten, und setzt Claude und Gemini unter Druck.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-bringt-chatgpt-gleichzeitiges-sehen-hoeren-und-sprechen-bei/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-wirtschaft-1",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "USA setzen 47 weitere Firmen im Nvidia-Chipskandal auf die schwarze Liste",
+      "text": "Das US-Handelsministerium verhängte Exportbeschränkungen gegen 47 weitere Unternehmen mit Sitz in China, Singapur, Taiwan und anderen Ländern, darunter eine indonesische Tochter der Firma Megaspeed. Megaspeed steht im Zentrum des Skandals um mutmaßlich nach China geschmuggelte Nvidia-Chips für KI. Zuvor hatten die USA bereits Megaspeed-Töchter in Malaysia und Thailand gelistet.",
+      "warum_wichtig": "Die USA erhöhen den Druck auf Umwege, über die Hochleistungschips nach China gelangen, was Nvidia und den gesamten KI-Chipmarkt betrifft.",
+      "themen": [
+        "wirtschaft",
+        "weltpolitik"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Nvidia-Skandal-USA-setzen-47-Firmen-auf-schwarze-Liste-id31662602.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-wirtschaft-2",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Micron fällt trotz übertroffener Erwartungen, Wall Street erholt sich weiter",
+      "text": "Die Wall Street setzte ihre Erholung den dritten Tag in Folge fort: Der S&P 500 stieg um 1,5 Prozent auf 7.301 Punkte, der Nasdaq um 1,9 Prozent auf 24.888 Punkte. Der Speicherchiphersteller Micron übertraf mit seinen Quartalszahlen die Erwartungen, enttäuschte aber mit dem Ausblick und schloss 6,2 Prozent im Minus. Der Dax legte um 1,15 Prozent auf 25.464 Punkte zu.",
+      "warum_wichtig": "Micron liefert einen Hinweis darauf, ob die Erholung bei Chipwerten nach dem zweimonatigen Ausverkauf trägt.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-micron-aktie-verliert/100278991.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-wirtschaft-3",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Bank of Japan erhöht den Leitzins zum dritten Mal in diesem Jahr auf 1,5 Prozent",
+      "text": "Die japanische Notenbank hob ihren Leitzins von 1,25 auf 1,5 Prozent an. Es ist laut BBC das erste Mal seit 37 Jahren, dass sie die Zinsen dreimal in einem Jahr erhöht. Die Inflation liegt seit Monaten über dem Ziel von zwei Prozent.",
+      "warum_wichtig": "Höhere Zinsen in Japan können Anleger weltweit zum Umschichten bewegen, weil sie lange Kredite in Yen für Anlagen in höher verzinsten Währungen genutzt haben.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-tirol-1",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Brennerautobahn bekommt einen festen Lkw-Kontrollplatz bei Nößlach",
+      "text": "Die ASFINAG und das Land Tirol wollen in Nößlach einen dauerhaften Kontrollplatz für den Schwerverkehr errichten, der auch nach dem Luegbrücken-Provisorium bleibt. An Tagen mit viel Verkehr müssen Fahrzeuge über 3,5 Tonnen derzeit auf der linken Spur über die Luegbrücke fahren, was am Kontrollpunkt Nößlach überprüft wird. Laut ASFINAG gibt es dadurch nicht mehr Stau, 2026 sei der Verkehr sogar leicht gestiegen. Der neue Platz soll von Norden und Süden anfahrbar sein und neben dem Gewicht auch den technischen Zustand der Lkw prüfen.",
+      "warum_wichtig": "Die Brennerstrecke bleibt auch nach der Brückensanierung auf Kontrollen angewiesen, was Pendler und Transitverkehr betrifft.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3383961/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-tirol-2",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Tirolerinnen verdienen laut Rechnungshof österreichweit am wenigsten",
+      "text": "Laut Bundesrechnungshof lag das Bruttojahreseinkommen der Tiroler Frauen 2025 bei 29.230 Euro, im österreichischen Durchschnitt bei 32.550 Euro. Auch bei Vollzeitbeschäftigten liegt Tirol bei den Frauen auf dem letzten Platz, bei Männern und Frauen zusammen auf dem vorletzten. Der Median der Frauen-Vollzeiteinkommen beträgt in Tirol 85 Prozent des Männer-Medians.",
+      "warum_wichtig": "Die Zahlen belegen, dass Tirols Einkommen trotz hoher Lebenshaltungskosten weiter hinten liegen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3384165/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-startups-1",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Databricks sammelt vier Milliarden Dollar ein und wird mit 236 Milliarden Dollar bewertet",
+      "text": "Das Datenunternehmen aus San Francisco holte bei einer von TPG angeführten Runde vier Milliarden Dollar ein. Die Bewertung liegt um 24 Prozent über jener vom August. Das Geld soll vor allem in den Unternehmens-KI-Agenten Genie fließen, ein Börsengang wird laut Trending Topics nicht vor 2027 erwartet.",
+      "warum_wichtig": "Databricks gehört damit zu den wertvollsten privaten Technologiefirmen der Welt und zeigt, wie viel Kapital in KI-Software für Unternehmen fließt.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/databricks-holt-4-mrd-dollar-und-ist-jetzt-236-mrd-dollar-wert/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-startups-2",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Robotik-Startup Physical Intelligence holt 1,5 Milliarden Dollar und stellt neues Modell vor",
+      "text": "Das kalifornische Startup sammelte laut Forbes rund 1,5 Milliarden Dollar bei einer Bewertung von 20,6 Milliarden Dollar ein, angeführt von Avenir und Lux Capital. Im Frühjahr war es noch mit 11,5 Milliarden Dollar bewertet worden. Gleichzeitig stellte es sein neues Modell π1 vor, mit dem Roboter längere, komplexe Aufgaben erledigen sollen.",
+      "warum_wichtig": "Die Bewertung hat sich binnen weniger Monate fast verdoppelt, was zeigt, wie stark Investoren auf KI für Roboter setzen.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/physical-intelligence-finanzierung-pi1/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
