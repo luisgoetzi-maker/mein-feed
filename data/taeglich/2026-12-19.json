@@ -1,0 +1,261 @@
+{
+  "format": "taeglich",
+  "titel": "Samstag, 19. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-19",
+    "bis": "2026-12-19"
+  },
+  "erschienen": "2026-12-20T03:08:41+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "startups"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-19-weltpolitik-1",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "US-Geheimdienste vermuten russischen Militärgeheimdienst hinter Explosionen in Serbien",
+      "text": "Nach der Explosionsserie in der serbischen Sprengstofffabrik Prva Iskra bei Belgrad, bei der 16 Menschen starben und mehr als 1.700 verletzt wurden, machen US-Geheimdienste laut „New York Times“ den russischen Militärgeheimdienst GRU verantwortlich. Die Zeitung beruft sich auf mehrere anonyme US-Regierungsvertreter und einen Geheimdienstvertreter eines verbündeten Landes. Serbien will die Ermittlungen laut DER STANDARD international aufstellen; Verteidigungsminister Gašić hatte Sabotage kurz nach dem Unglück nicht ausgeschlossen, Belege nannte er nicht. Offiziell haben weder die USA noch Serbien eine Ursache bestätigt.",
+      "warum_wichtig": "Bestätigt sich der Verdacht, wäre es ein mutmaßlicher russischer Sabotageakt in einem Land, dessen Fabriken Munition indirekt an die Ukraine liefern.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355166/explosionen-in-serbien-russland-unter-verdacht-serbien-will-internationale-untersuchung"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/explosionen-in-serbien-us-geheimdienste-machen-russland-verantwortlich-201792035.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-weltpolitik-2",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "USA genehmigen Waffenlieferungen an Israel, Demokraten protestieren",
+      "text": "Das US-Außenministerium hat den Kongress über Waffenverkäufe im Wert von 7,8 Milliarden Dollar an vier Länder informiert, darunter Israel, die Vereinigten Arabischen Emirate, El Salvador und Georgien. Auf Israel entfallen laut Senatorin Jeanne Shaheen rund sechs Milliarden Dollar. Nach Angaben der „New York Times“ umfasst das Paket 40.000 schwere Bomben und 20.000 bunkerbrechende Gefechtsköpfe. Shaheen und der Abgeordnete Gregory Meeks kritisierten, die Regierung umgehe die Kontrolle des Kongresses.",
+      "warum_wichtig": "Der Kongress geht in die Weihnachtspause, und ein Stopp der Lieferung ist rechtlich kaum möglich, weil dafür eine Zweidrittelmehrheit in beiden Kammern nötig wäre.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355114/us-regierung-bringt-waffenlieferungen-f252r-israel-auf-weg"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-weltpolitik-3",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+      "text": "Ein Bundesgericht in New York hat Luigi Mangione wegen der Erschießung des Krankenversicherungschefs Brian Thompson zu 35 Jahren und fünf Monaten Haft verurteilt, wegen Stalkings mit Todesfolge. Die Anklage hatte lebenslange Haft gefordert, die Verteidigung höchstens 25 Jahre. Richterin Margaret Garnett begründete das Urteil unter anderem damit, dass Mangione seine Schuld eingestanden hat. Mangione entschuldigte sich im Gerichtssaal bei der Familie des Opfers.",
+      "warum_wichtig": "Die Strafe kann noch steigen, denn ab Februar muss sich Mangione in einem zweiten Verfahren vor einem Gericht des Bundesstaats New York verantworten.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-politik-1",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "SPD-Präsidium einigt sich auf Personalpaket für die neue Führung um Schwesig und Heil",
+      "text": "Das SPD-Präsidium hat sich auf das weitere Spitzenpersonal neben der Doppelspitze Manuela Schwesig und Hubertus Heil verständigt. Künftig soll es sechs stellvertretende Vorsitzende geben: Sarah Philipp, der Bremer Bürgermeister Bovenschulte, Bundesarbeitsminister Schweitzer, die saarländische Ministerpräsidentin Rehlinger, die sächsische Sozialministerin Köpping und die Europaabgeordnete Delara Burkard. Tim Klüssendorf soll Generalsekretär sein; die von der Arbeitsgemeinschaft Migration und Vielfalt vorgeschlagene Cansel Kiziltepe fand im Präsidium keine Mehrheit. Über das Paket entscheidet der Parteitag.",
+      "warum_wichtig": "Die Aufstellung zeigt, wie uneinig die Partei vor dem Neustart ist, bevor sie ihre Führung neu wählt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/personalpaket-spd-personalpaket-geschnuert-bovenschulte-soll-vize-werden/100279171.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-politik-2",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "Bayerns Freie Wähler wählen Fabian Mehring und Sonja Rahm zur Doppelspitze",
+      "text": "Auf einem Parteitag in München haben die Freien Wähler in Bayern Fabian Mehring und Sonja Rahm zu ihren neuen Vorsitzenden gewählt. Beide erhielten jeweils mehr als 90 Prozent der Stimmen. Die Partei will damit den Verlust von Hubert Aiwanger an der Spitze ausgleichen.",
+      "warum_wichtig": "Die Partei startet nach dem Abgang ihres bisherigen Vorsitzenden mit einer Doppelspitze in eine neue Phase.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/freie-waehler-bayern-fabian-mehring-und-sonja-rahm-fuehren-die-partei-als-doppelspitze-201791861.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/parteitag-mehring-und-rahm-bayerns-freie-waehler-haben-fuehrungsduo/100279169.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-ki-1",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "Anthropic sperrt ab dem nächsten Opus-Modell Anfragen zur Entwicklung großer Sprachmodelle",
+      "text": "Anthropic blockiert ab dem nächsten Opus-Modell Anfragen zum Pretraining großer Sprachmodelle, also zu Trainingsdaten, Tokenizern, Architekturen, Optimierung und Skalierung. Öffentliche Claude-Modelle sollen bei der Sprachmodell-Forschung nicht wesentlich besser werden als Claude Opus 5.5; deshalb bremst Anthropic diese Fähigkeiten laut THE DECODER schon seit dem Start von Claude Fable 5.2 im Training. Blockierte Anfragen werden in den Apps automatisch an ein älteres Modell weitergeleitet. Allgemeines Programmieren und klassisches maschinelles Lernen bleiben frei, für die interne Forschung gelten die Sperren nicht.",
+      "warum_wichtig": "Wer Claude für die Entwicklung eigener Sprachmodelle nutzt, stößt künftig auf Sperren, die Anthropic selbst als unpopulär einstuft.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/ki-darf-keine-bessere-ki-bauen-anthropic-bremst-claude-bei-der-ki-forschung-aber-nur-fuer-kunden/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-ki-2",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "Anthropic veröffentlicht die Programmiersprache Rattle als Forschungsvorschau",
+      "text": "Rattle ist eine an Rust angelehnte Sprache, mit der sich die Korrektheit von Programmen formal bis zum Maschinencode beweisen lassen soll. Als Machbarkeitsnachweis liefert Anthropic ein schnelles Kompressionsprogramm und ein formales Prozessormodell mit, auf dem Linux und das Spiel Doom laufen. Für den produktiven Einsatz taugt Rattle laut Anthropic nicht, es gab kein Sicherheits-Audit und es bleiben offene Annahmen.",
+      "warum_wichtig": "Das Projekt soll zeigen, wie sich Software prüfen lässt, wenn künftig KI-Modelle den größten Teil des Codes schreiben.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-veroeffentlicht-rattle-eine-programmiersprache-die-korrektheit-bis-zum-maschinencode-beweisen-soll/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-ki-3",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "Meta veröffentlicht offenes Modell Muse Glimmer 1.5, das auf einer einzelnen Grafikkarte läuft",
+      "text": "Das Modell hat 30 Milliarden Parameter und steht unter der Apache-2.0-Lizenz zur Verfügung. Lokal braucht es mindestens eine Grafikkarte mit 24 Gigabyte Speicher oder einen Mac mit M4- oder M5-Chip und 32 Gigabyte. Im Intelligence Index von Artificial Analysis steigt es von 6 auf 31 Punkte und führt damit laut THE DECODER alle offenen Modelle unter 50 Milliarden Parametern an.",
+      "warum_wichtig": "Starke Coding-Leistung auf dem eigenen Rechner macht KI-Assistenten ohne Cloud-Anbieter für mehr Menschen nutzbar.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/ki-auf-dem-eigenen-pc-metas-muse-glimmer-1-5-braucht-nur-eine-grafikkarte-und-24-gigabyte-speicher/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-wirtschaft-1",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "Nvidia-Chipskandal: Trump meldet Einigung im Kabinett, Anklage gegen Alice Huang soll bald folgen",
+      "text": "Nach eigenen Angaben hat Präsident Trump den Streit zwischen Handelsminister Lutnick und Finanzminister Bessent über den Umgang mit der mutmaßlichen Chip-Schmuggelfirma Megaspeed beigelegt. Lutnick sagte im Senat, Alice Huang und ihr Partner Kang Wei würden „sehr, sehr bald“ angeklagt; Justizminister Blanche erklärte, davon wisse er nichts. Senator Booker verlangt von Nvidia bis 3. Jänner Antworten auf 17 Fragen, der Vorsitzende des Bankenausschusses Tim Scott forderte mehrere Behörden auf, alle Unterlagen zu sichern.",
+      "warum_wichtig": "Der Skandal um Exportkontrollen für KI-Chips nach China zieht damit weitere Untersuchungen im Kongress nach sich, das die Demokraten im Jänner übernehmen.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Trump-will-Kabinettsstreit-um-Nvidia-Chips-geschlichtet-haben-id31663086.html"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-wirtschaft-2",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors",
+      "text": "Der US-Konzern Red Cat hat sich bis Fristende 50 Prozent der Anteile plus eine Aktie am österreichischen Motorenhersteller Steyr Motors gesichert. Er bot 39 Euro je Aktie, das Geschäft ist rund 200 Millionen Euro schwer; der Vollzug steht noch unter dem Vorbehalt restlicher Bedingungen. Steyr Motors will die Produktion im kommenden Jahr von zuletzt rund 1.200 auf etwa 3.000 Motoren hochfahren.",
+      "warum_wichtig": "Ein österreichischer Rüstungszulieferer gehört damit bald einem US-Konzern und bekommt Zugang zum größten Verteidigungsmarkt der Welt.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355125/us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-tirol-1",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "Neue Pendelbahn am Venet nach 14 Monaten Bauzeit eröffnet",
+      "text": "Die neue Pendelbahn am Venet bei Landeck ist am Samstag feierlich eröffnet worden. Die Bauzeit betrug 14 Monate. Die Bahn soll den Berg als Freizeit- und Hausberg langfristig erschließen.",
+      "warum_wichtig": "Für Wintersportler und Ausflügler im Oberland steht damit ab sofort die neue Bahn zur Verfügung.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3384375/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
