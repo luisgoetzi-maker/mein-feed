@@ -1,0 +1,954 @@
+{
+  "format": "woechentlich",
+  "titel": "Woche vom 13. bis 19. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-13",
+    "bis": "2026-12-19"
+  },
+  "erschienen": "2026-12-20T03:43:29+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [
+    {
+      "thema": "politik",
+      "grund": "In einer Woche fielen mit SPD-Spitze, AfD-Prüfung, TikTok-Strafe, EU-Parlament, Messengerüberwachung und IP-Speicherpflicht sechs Entscheidungen von Gewicht an."
+    },
+    {
+      "thema": "ki",
+      "grund": "Vier große Meldungen zu Claude und Anthropic, dazu neue Produkte von OpenAI und Google in derselben Woche."
+    }
+  ],
+  "meldungen": [
+    {
+      "id": "2026-12-13_2026-12-19-weltpolitik-1",
+      "datum": "2026-12-13",
+      "datum_bis": "2026-12-18",
+      "titel": "Israel: Eisenkots Regierung setzt Untersuchungskommission zum 7. Oktober ein, Proteste werden gewalttätig",
+      "text": "Die neue israelische Regierung unter Ministerpräsident Gadi Eisenkot hat am 14. Dezember eine staatliche Untersuchungskommission zum Hamas-Überfall vom 7. Oktober 2023 eingesetzt, die Netanjahu stets abgelehnt hatte. Einen Zwischenbericht soll es binnen eines Jahres geben, geprüft wird auch die Rolle Eisenkots selbst. Bei Protesten rechter Gruppen kam es laut Medienberichten zu Ausschreitungen, Festnahmen und Übergriffen auf Journalisten und auf arabische Israelis. Für Samstagabend war in Tel Aviv eine Großkundgebung mit Netanjahu als Hauptredner angekündigt.",
+      "warum_wichtig": "Die erste große Entscheidung der neuen Regierung rührt an die Verantwortung Netanjahus und verschärft den innenpolitischen Streit in Israel.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354067/israel-setzt-untersuchungskommission-zum-7-oktober-ein?ref=rss"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354592/zunehmende-gewalt-der-anti-eisenkot-protestierenden-gegen-arabische-israelis"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-weltpolitik-2",
+      "datum": "2026-12-14",
+      "datum_bis": "2026-12-18",
+      "titel": "Ukraine: Waffenruhen über die Feiertage und größter Gefangenenaustausch des Krieges",
+      "text": "Russland bestätigte drei Waffenruhen von je 48 Stunden zu Weihnachten, Neujahr und orthodoxem Weihnachten, Kiew stimmte zu. Seit dem 15. Dezember tauschen beide Seiten Kriegsgefangene aus, geplant sind insgesamt 3.404, bis zum 16. Dezember kamen mehr als 2.000 Menschen frei; vor den Feiertagen sollen laut US-Regierungskreisen weitere 1.400 folgen. Am 18. Dezember griff die Ukraine laut dem von Russland eingesetzten Gouverneur erneut die Krimbrücke an, Russland spricht von keinen kritischen Schäden.",
+      "warum_wichtig": "Erstmals seit Langem gibt es konkrete Entlastung für Gefangene und Front, auch wenn sich das Ausmaß der Waffenruhen erst zeigen muss.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451222/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-ukraine-krieg-groesster-gefangenenaustausch-gestartet/100278000.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-weltpolitik-3",
+      "datum": "2026-12-13",
+      "datum_bis": "2026-12-16",
+      "titel": "G20-Gipfel in Miami endet ohne Klima und Ukraine in der Erklärung, Trump und Selenskyj überwerfen sich",
+      "text": "Die Abschlusserklärung des G20-Gipfels erwähnt erstmals den Klimawandel nicht, auch der Ukraine-Krieg fehlt. Brasilien trug den Text laut dpa nicht mit, deshalb ist es keine offizielle G20-Erklärung. Putin war nur per Video zugeschaltet. Nach Selenskyjs Angebot, bei Kriegsende zurückzutreten, antwortete Trump knapp mit „Dann soll er es tun“; Selenskyj nahm das Angebot zurück und sprach von gefährlichen Signalen, das sei keine Vermittlung mehr.",
+      "warum_wichtig": "Die USA setzen in der G20 eigene Schwerpunkte, und das Verhältnis zwischen Washington und Kiew belastet die Verhandlungen über ein Kriegsende.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451156/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/gipfel-von-trump-g20-gipfel-erstmals-erklaerung-ohne-ein-wort-zum-klimawandel/100277758.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451265/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-weltpolitik-4",
+      "datum": "2026-12-13",
+      "datum_bis": "2026-12-19",
+      "titel": "Serbien: 16 Tote nach Explosionen in Fabrik, US-Geheimdienste vermuten Russland",
+      "text": "Bei der Explosionsserie in einer Sprengstofffabrik bei Belgrad starben laut zuletzt genannten Berichten 16 Menschen, mehr als 1.700 wurden verletzt. Serbien rief eine dreitägige Staatstrauer aus. Laut „New York Times“ machen US-Geheimdienste den russischen Militärgeheimdienst GRU verantwortlich und stützen sich dabei auf anonyme US-Regierungsvertreter. Offiziell haben weder Serbien noch die USA eine Ursache bestätigt; Serbien will die Ermittlungen international aufstellen.",
+      "warum_wichtig": "Sollte sich ein russischer Sabotageakt bestätigen, wäre es ein Angriff auf Rüstungsproduktion in Europa mit Folgen für die Sicherheit der ganzen Region.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355166/explosionen-in-serbien-russland-unter-verdacht-serbien-will-internationale-untersuchung"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/explosionen-in-serbien-us-geheimdienste-machen-russland-verantwortlich-201792035.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-weltpolitik-5",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "Kongress überstimmt Trumps Veto gegen das Epstein-Gesetz",
+      "text": "Das Repräsentantenhaus hat Trumps Veto mit 415 zu 5 Stimmen überstimmt, der Senat folgte mit 98 von 99 anwesenden Senatoren. Das Gesetz erlaubt den Generalstaatsanwälten der Bundesstaaten und Opfern, gegen das Justizministerium auf Herausgabe zurückgehaltener Epstein-Akten zu klagen. Trump hatte das Veto damit begründet, das Gesetz schade Opfern und Zeugen. Justizminister Todd Blanche kündigte an, rechtliche Schritte zu prüfen.",
+      "warum_wichtig": "Die Niederlage zeigt, dass Trump im Kongress auch bei den eigenen Leuten an Rückhalt verliert, und könnte zur Freigabe der Akten führen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451361/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354878/us-repraesentantenhaus-ueberstimmt-trumps-veto-zu-veroeffnetlichung-epstein-akten"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-politik-1",
+      "datum": "2026-12-16",
+      "datum_bis": "2026-12-19",
+      "titel": "SPD nominiert Schwesig und Heil als Doppelspitze und einigt sich auf das übrige Spitzenpersonal",
+      "text": "Nach dem angekündigten Verzicht von Lars Klingbeil nominierten SPD-Präsidium und Vorstand laut Parteikreisen einstimmig Hubertus Heil als Co-Vorsitzenden neben Manuela Schwesig. Später einigte sich das Präsidium auf sechs stellvertretende Vorsitzende, Tim Klüssendorf soll Generalsekretär werden. Über das Personalpaket entscheidet ein Bundesparteitag am 16. und 17. Jänner in Bremen.",
+      "warum_wichtig": "Die SPD stellt sich nach dem Rückzug Klingbeils neu auf, was auch die Statik der Koalition mit der Union berührt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/personalaufstellung-der-spd-schwesig-tritt-mit-heil-fuer-spd-spitze-an/100278168.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/personalpaket-spd-personalpaket-geschnuert-bovenschulte-soll-vize-werden/100279171.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-politik-2",
+      "datum": "2026-12-16",
+      "datum_bis": "2026-12-18",
+      "titel": "Bundesrat will AfD-Verbot prüfen lassen, Sachsen-Anhalt will Rundfunkverträge kündigen",
+      "text": "Zwölf von 16 Bundesländern stimmten im Bundesrat für eine Bund-Länder-Arbeitsgruppe, die ergebnisoffen den Umgang mit der AfD prüft, einschließlich eines Parteiverbots. Innenminister Dobrindt will sie laut Berichten nicht einberufen und schlägt ein unabhängiges Gremium aus sechs Richtern vor. In Sachsen-Anhalt beschloss der Landtag mit 43 zu 39 Stimmen den Weg zur Kündigung der Rundfunkstaatsverträge, laut ORF stimmten AfD und BSW dafür.",
+      "warum_wichtig": "Die Länder erhöhen den Druck auf den Bund beim Thema AfD-Verbot, während die AfD in Sachsen-Anhalt die Medienordnung angeht.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451235/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-politik-3",
+      "datum": "2026-12-17",
+      "datum_bis": null,
+      "titel": "EU verhängt Rekordstrafe von 1,91 Milliarden Euro gegen TikTok",
+      "text": "Die EU-Kommission bestraft TikTok wegen süchtig machender Funktionen. Die App soll die Endloswiedergabe abschalten, wirksamere Bildschirmpausen einführen und die nächtliche Nutzung durch Minderjährige verhindern. Bis Ende Mai 2027 muss TikTok Vorschläge vorlegen, bei Verstößen drohen tägliche Strafen von bis zu fünf Prozent des weltweiten Tagesumsatzes. TikTok lehnt die Entscheidung ab und kündigt Rechtsmittel an.",
+      "warum_wichtig": "Erstmals zwingt die EU eine große Plattform, das Suchtdesign ihrer App zu ändern.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451316/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354809/eu-verlangt-umbau-von-tiktok-und-verhaengt-19-milliarden-euro-strafe"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-politik-4",
+      "datum": "2026-12-14",
+      "datum_bis": "2026-12-15",
+      "titel": "EU-Parlament will Verbrenner-Aus lockern, strengere Made-in-Europe-Quoten und Ende des Ungarn-Verfahrens",
+      "text": "Das Europaparlament stimmte am 15. Dezember in Straßburg für eine Lockerung des Verbrenner-Aus: Die CO2-Flottengrenzen sollen 2035 um höchstens 95 Prozent gegenüber 2021 sinken statt auf null. Zuvor hatten Ausschüsse für strengere Made-in-Europe-Quoten bei Förderungen und öffentlichen Aufträgen gestimmt. Eine Mehrheit der Abgeordneten will außerdem das Artikel-7-Verfahren gegen Ungarn beenden, wegen der Reformen der Regierung unter Péter Magyar. Über Verbrenner-Aus und Quoten verhandeln noch Parlament und Mitgliedstaaten.",
+      "warum_wichtig": "Die Beschlüsse betreffen Autokäufer und Industrie direkt und zeigen einen Kurswechsel der EU in Klima- und Industriepolitik.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451113/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354370/eu-parlament-stimmt-fuer-lockerung-des-verbrenner-aus?ref=rss"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451052/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354394/europaeisches-parlament-empfiehlt-ende-des-artikel-7-verfahrens-gegen-ungarn?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-politik-5",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Verfassungsgerichtshof kippt Teile der Messengerüberwachung, NEOS wollen das Gesetz nicht weiterverfolgen",
+      "text": "Der Verfassungsgerichtshof hob Bestimmungen zur Rolle des Rechtsschutzbeauftragten und zur Beschaffung der Überwachungssoftware als verfassungswidrig auf. Grundsätzlich hält das Gericht die Überwachung verschlüsselter Kommunikation zur Terrorabwehr aber für zulässig. NEOS-Klubchef Shetty erklärte, man werde das Gesetz in dieser Form nicht weiterverfolgen, das Innenministerium will dagegen einen neuen Entwurf vorlegen.",
+      "warum_wichtig": "Das Vorhaben der Regierung steht damit vor dem Aus oder einer Neufassung, und die Koalition ist sich nicht einig.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451425/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355016/messenger-ueberwachung-steht-nach-hoechstgerichts-entscheidung-wohl-vor-dem-aus"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-politik-6",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen",
+      "text": "Der Bundestag beschloss mit den Stimmen von Union und SPD eine anlasslose Speicherung von IP-Adressen für drei Monate, Grüne, Linke und AfD stimmten dagegen. Gespeichert wird bei den Internetanbietern, Behörden dürfen nur bei Verdacht auf eine bestimmte Straftat zugreifen, Anwälte, Ärzte und Journalisten sind ausgenommen. Laut FAZ kündigte die FDP eine Verfassungsbeschwerde an.",
+      "warum_wichtig": "Die Regelung betrifft alle Internetnutzer in Deutschland und dürfte vor dem Verfassungsgericht landen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/bundestag-beschliesst-ip-speicherung-fdp-kuendigt-verfassungsbeschwerde-an-201788678.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-ki-1",
+      "datum": "2026-12-15",
+      "datum_bis": "2026-12-17",
+      "titel": "Claude bekommt Widgets per Prompt, Diktierfunktion Quick Write und Auto-Modellwahl für Enterprise",
+      "text": "Claude erstellt auf Wunsch eigene Widgets für iPhone, iPad und Android; die Funktion gibt es für Pro, Max und Ultra. Die Desktop-App für Mac, Windows und Linux bekam die Beta-Funktion Quick Write, mit der sich per Tastenkürzel in fast jede App diktieren lässt; Diktieren geht jetzt in 60 statt 23 Sprachen. Im Sprachmodus kann Claude Aufgaben wie Präsentationen oder Tabellen erledigen, während man weiterspricht. Für Enterprise-Kunden wählt in einer Beta die Funktion Auto Modell und Denkaufwand selbst.",
+      "warum_wichtig": "Alle vier Neuerungen kann man direkt im Alltag nutzen, vom Startbildschirm bis zum Diktat in jedem Programm.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/claudes-widgets-geben-einen-vorgeschmack-auf-das-selbst-gepromptete-smartphone-os/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/claude-waehlt-fuer-unternehmenskunden-das-passende-ki-modell-selbst-aus/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-ki-2",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "Anthropic sperrt ab dem nächsten Opus-Modell Anfragen zur Entwicklung großer Sprachmodelle",
+      "text": "Anthropic blockiert ab dem nächsten Opus-Modell Anfragen zum Pretraining großer Sprachmodelle, also zu Trainingsdaten, Tokenizern, Architekturen, Optimierung und Skalierung. Öffentliche Claude-Modelle sollen bei der Sprachmodell-Forschung nicht wesentlich besser werden als Claude Opus 5.5; deshalb bremst Anthropic diese Fähigkeiten laut THE DECODER schon seit dem Start von Claude Fable 5.2 im Training. Blockierte Anfragen werden in den Apps automatisch an ein älteres Modell weitergeleitet. Allgemeines Programmieren und klassisches maschinelles Lernen bleiben frei, für die interne Forschung gelten die Sperren nicht.",
+      "warum_wichtig": "Erstmals schränkt ein Anbieter gezielt ein, wofür Kunden sein Spitzenmodell nutzen dürfen, und das trifft auch Konkurrenten bei der KI-Forschung.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/ki-darf-keine-bessere-ki-bauen-anthropic-bremst-claude-bei-der-ki-forschung-aber-nur-fuer-kunden/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-ki-3",
+      "datum": "2026-12-17",
+      "datum_bis": "2026-12-19",
+      "titel": "Anthropic veröffentlicht KI-Hypothesen zur Biologie und die Beweis-Programmiersprache Rattle",
+      "text": "Im Programm Claude Conjectures legt Anthropic hunderte vorläufige Hypothesen aus der Biologie vor, die KI-Agenten aus Fachartikeln und öffentlichen Rohdaten abgeleitet haben; für die Überprüfung durch Forschende lobt es 120.000 Dollar Preisgeld aus. Zwei Tage später folgte die Programmiersprache Rattle als Forschungsvorschau, mit der sich die Korrektheit von Programmen formal bis zum Maschinencode beweisen lassen soll. Für den produktiven Einsatz taugt Rattle laut Anthropic nicht, es gab kein Sicherheits-Audit.",
+      "warum_wichtig": "Anthropic zeigt, wie KI-Agenten Forschung anstoßen können, und stellt die Ergebnisse zur Prüfung durch Fachleute bereit.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/von-korallen-bis-erbgut-eingriffen-anthropics-ki-agenten-liefern-hunderte-vorlaeufige-biologie-hypothesen/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-veroeffentlicht-rattle-eine-programmiersprache-die-korrektheit-bis-zum-maschinencode-beweisen-soll/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-ki-4",
+      "datum": "2026-12-15",
+      "datum_bis": "2026-12-18",
+      "titel": "Britisches Parlament fordert Anthropic-Sicherheitsbericht, vier US-Staaten verklagen KI-Firmen",
+      "text": "Ein britischer Parlamentsausschuss unter Liam Byrne verlangt erneut Einsicht in den ungeschwärzten Sicherheitsbericht der Organisation METR über Anthropic. Anthropic lehnte zuletzt am 11. Dezember auch eine vertrauliche Einsicht ab, weil die Inhalte andere KI-Entwickler beschleunigen könnten; eine Antwort wird bis 22. Dezember erwartet. In den USA verklagten vier Bundesstaaten OpenAI, Anthropic, Google und weitere Firmen und fordern einen Stopp von Training und Veröffentlichung hochriskanter Modelle, bis Sicherheit nachgewiesen ist.",
+      "warum_wichtig": "Die Aufsicht über Spitzenmodelle wird schärfer, in Großbritannien durch das Parlament und in den USA vor Gericht.",
+      "themen": [
+        "ki",
+        "politik"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/britisches-parlament-blitzt-zum-zweiten-mal-ab-anthropic-gibt-ungeschwaerzten-sicherheitsbericht-nicht-heraus/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-blockt-ab-britisches-parlament-kaempft-weiter-um-einblick-in-ki-sicherheitsbericht/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-ki-5",
+      "datum": "2026-12-14",
+      "datum_bis": "2026-12-18",
+      "titel": "OpenAI startet Skydive für den Mac und bringt Live-Video in ChatGPT",
+      "text": "Skydive ist eine neue Oberfläche in der ChatGPT-App für macOS, über die ChatGPT per Sprache oder Text den Computer bedient; es verarbeitet laut OpenAI ein laufendes Videosignal und arbeitet dadurch mehr als zehnmal schneller als mit einzelnen Screenshots. Zunächst erhalten es Pro-Abonnenten außerhalb des Europäischen Wirtschaftsraums, der Schweiz und des Vereinigten Königreichs sowie Business-Premium-Nutzer weltweit. Mit dem neuen Sprachmodell GPT-Live-1.2 verarbeitet ChatGPT außerdem fortlaufend Bilder der Handykamera oder des geteilten Bildschirms und löst den Advanced Voice Mode ab.",
+      "warum_wichtig": "OpenAI zieht bei der Computersteuerung und beim Sprechen mit Bild nach und setzt Claude und Google unter Druck.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-bringt-chatgpt-gleichzeitiges-sehen-hoeren-und-sprechen-bei/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-ki-6",
+      "datum": "2026-12-14",
+      "datum_bis": "2026-12-16",
+      "titel": "Google startet neuen Gemini-Agenten und das Cybersicherheits-Modell Titanium",
+      "text": "Der neue Gemini-Agent bündelt Fragen, Pläne und Hintergrundaufgaben in einer fortlaufenden Unterhaltung, erstellt jeden Morgen eine persönliche Übersicht und startet schrittweise in den USA, Kanada, Australien und Südkorea. Gemini Live läuft ab sofort weltweit auf Gemini 4 in mehr als 70 Sprachen und Dialekten. Das Modell Gemini Titanium für Cybersicherheit ist nur für geprüfte Partner zugänglich; laut Google fanden damit fünf externe Forscher binnen 48 Stunden mehr als 100 unbekannte Schwachstellen, unabhängige Tests gibt es bisher nicht.",
+      "warum_wichtig": "Google setzt mit einem dauerhaft aktiven Assistenten und einem Sicherheitsmodell zwei neue Schwerpunkte im Wettbewerb mit Anthropic und OpenAI.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/google-startet-neuen-gemini-agenten-und-ruestet-gemini-live-weltweit-mit-gemini-4-live-auf/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-ueber-100-zero-days-in-48-stunden/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-wirtschaft-1",
+      "datum": "2026-12-15",
+      "datum_bis": "2026-12-18",
+      "titel": "EZB und Bank of Japan erhöhen die Zinsen, Hernández de Cos wird neuer EZB-Präsident",
+      "text": "Die EZB hob den Einlagenzins am 17. Dezember von 2,5 auf 2,75 Prozent an, zum dritten Mal in diesem Jahr. Ihre Volkswirte erwarten für 2026 und 2027 je 3,1 Prozent Inflation, erst 2029 soll sie wieder bei zwei Prozent liegen. Einen Tag später erhöhte die Bank of Japan ihren Leitzins von 1,25 auf 1,5 Prozent, laut BBC erstmals seit 37 Jahren dreimal in einem Jahr. Zudem ernannten die Staats- und Regierungschefs den Spanier Hernández de Cos zum nächsten EZB-Präsidenten; er folgt am 8. Februar auf Christine Lagarde.",
+      "warum_wichtig": "Kredite bleiben teurer, und die Notenbanken rechnen mit einer länger anhaltenden Teuerung.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451330/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-spanier-hernandez-de-cos-wird-neuer-ezb-praesident/100278445.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-wirtschaft-2",
+      "datum": "2026-12-17",
+      "datum_bis": "2026-12-18",
+      "titel": "Wall Street erholt sich kräftig vom Ausverkauf bei KI-Werten",
+      "text": "Am 17. Dezember stieg der S&P 500 um 3,2 Prozent auf 7196 Punkte, der Nasdaq um 4,1 Prozent und Nvidia um 11,9 Prozent; laut Handelsblatt trieb die Erholung die Ankündigung von Samsung, bis zu 133 Milliarden Dollar in Chipfabriken in den USA zu investieren. Am 18. Dezember folgte der dritte Gewinntag in Folge mit einem Plus von 1,5 Prozent für den S&P 500 auf 7.301 Punkte. Der Speicherchiphersteller Micron fiel dagegen um 6,2 Prozent, weil sein Ausblick enttäuschte.",
+      "warum_wichtig": "Nach dem Einbruch der Vorwoche kehrt das Vertrauen in die KI-Werte vorerst zurück, was auch breite Index-ETFs stützt.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-deutlich-im-plus/100278631.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/KI-Optimismus-kehrt-an-die-Wall-Street-zurueck-id31658474.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-wirtschaft-3",
+      "datum": "2026-12-15",
+      "datum_bis": "2026-12-19",
+      "titel": "Nvidia-Chipskandal: Lieferstopp nach China, 47 weitere Firmen gelistet, Streit im US-Kabinett",
+      "text": "Laut Reuters unter Berufung auf anonyme Quellen stoppte Nvidia die Lieferung mehrerer zulässiger KI-Chips nach China. Im Schmuggelskandal um die Firma Megaspeed setzte das US-Handelsministerium 47 weitere Firmen auf die Exportliste. Handelsminister Lutnick und Finanzminister Bessent stritten öffentlich über die Verantwortung; Trump meldete am 19. Dezember eine Einigung. Lutnick kündigte eine baldige Anklage gegen die frühere Managerin Alice Huang an, Justizminister Blanche wusste davon nichts. Senator Booker verlangt von Nvidia bis 3. Jänner Antworten auf 17 Fragen.",
+      "warum_wichtig": "Der Skandal belastet Nvidia, den wichtigsten KI-Chiphersteller, und zeigt Risse in der US-Regierung bei den Chip-Exportregeln.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Nvidia-Skandal-USA-setzen-47-Firmen-auf-schwarze-Liste-id31662602.html"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-wirtschaft-4",
+      "datum": "2026-12-13",
+      "datum_bis": "2026-12-16",
+      "titel": "Indien schließt binnen vier Tagen Handelsabkommen mit Kanada, den USA und der EU",
+      "text": "Kanada und Indien schlossen am 13. Dezember ihre Verhandlungen ab, mehr als 95 Prozent der Zölle sollen sinken oder wegfallen. Am 14. Dezember unterzeichnete Trump am Rand des G20-Gipfels Abkommen mit Indien und Vietnam; Indien will in den kommenden Jahren Waren im Wert von 500 Milliarden Dollar in den USA kaufen. Am 16. Dezember unterzeichneten die EU und Indien nach Verhandlungen seit 2007 ihr Abkommen, Zölle auf 96,6 Prozent des Werts der EU-Warenexporte sollen fallen oder sinken. Europäisches Parlament und Rat müssen noch zustimmen.",
+      "warum_wichtig": "Vor dem Hintergrund von Trumps Zollpolitik öffnet sich Indien mehreren großen Märkten gleichzeitig und verschiebt den Welthandel.",
+      "themen": [
+        "wirtschaft",
+        "politik"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000353909/kanada-und-indien-schlie223en-freihandelsabkommen?ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/usa-usa-schliessen-milliardenschwere-handelsabkommen-mit-indien-und-vietnam/29669594.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451238/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354625/handelsabkommen-zwischen-eu-und-indien-unterzeichnet?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-wirtschaft-5",
+      "datum": "2026-12-19",
+      "datum_bis": null,
+      "titel": "US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors",
+      "text": "Der US-Konzern Red Cat hat sich bis Fristende 50 Prozent der Anteile plus eine Aktie am österreichischen Motorenhersteller Steyr Motors gesichert. Er bot 39 Euro je Aktie, das Geschäft ist rund 200 Millionen Euro schwer; der Vollzug steht noch unter dem Vorbehalt restlicher Bedingungen. Steyr Motors will die Produktion im kommenden Jahr von zuletzt rund 1.200 auf etwa 3.000 Motoren hochfahren.",
+      "warum_wichtig": "Ein österreichischer Rüstungszulieferer gehört damit bald einem US-Konzern und bekommt Zugang zum größten Verteidigungsmarkt der Welt.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355125/us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-tirol-1",
+      "datum": "2026-12-16",
+      "datum_bis": null,
+      "titel": "Tirol friert Preise für Öffi-Tickets bis März 2028 ein",
+      "text": "Die Landesregierung setzt die vertraglich vorgesehene Erhöhung von 3,08 Prozent im Verkehrsverbund Tirol zum 1. April 2027 aus. Das Klimaticket Tirol kostet weiter 625,60 Euro statt rund 644,90 Euro, Einzel-, Tages-, Wochen- und Monatskarten bleiben unverändert. Die Grünen verweisen auf einen Anstieg der Jahreskartenpreise um 30 Prozent in drei Jahren, die Liste Fritz nennt die Entscheidung ein Wahlzuckerl vor der Landtagswahl.",
+      "warum_wichtig": "Fahrgäste zahlen für Bus und Bahn in Tirol mindestens bis März 2028 nicht mehr.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3383917/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000354583/tiroler-regierung-setzt-preiserh246hung-bei-214ffi-tickets-aus?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-tirol-2",
+      "datum": "2026-12-16",
+      "datum_bis": null,
+      "titel": "Landtag beschließt Registrierungspflicht für Online-Kurzzeitvermietung",
+      "text": "Wer in Tirol über Plattformen wie Airbnb oder Booking.com eine Unterkunft für weniger als ein Jahr vermietet, muss sich künftig digital registrieren und bekommt eine Registrierungsnummer. Die Plattformen können verpflichtet werden, nicht registrierte Angebote zu sperren. Den Beschluss fassten ÖVP, SPÖ, FPÖ, Liste Fritz und NEOS, nur die Grünen stimmten dagegen. Die Regeln setzen eine EU-Verordnung um und sollen im März 2027 in Kraft treten.",
+      "warum_wichtig": "Vermieter müssen sich ab März 2027 registrieren, und das Land kann nicht gemeldete Angebote von den Plattformen entfernen lassen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3384019/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-tirol-3",
+      "datum": "2026-12-15",
+      "datum_bis": null,
+      "titel": "Tirol schafft im Doppelbudget 2026/27 laut Mattle keine neuen Schulden",
+      "text": "Landeshauptmann Anton Mattle sagt, Tirol sei das einzige Bundesland ohne neue Schulden. Trotz weniger Einnahmen, etwa rund 20 Millionen Euro weniger Ertragsanteile im Dezember, liegen die Investitionen bei über 600 Millionen Euro. Gespart wurde unter anderem bei der Lebensraum Tirol Holding und bei der Mindestsicherung. Die NEOS kritisieren fehlende Strukturreformen und die Information per Aussendung statt im Landtag.",
+      "warum_wichtig": "Das Budget bestimmt, wie viel das Land bis Ende 2027 investieren und sparen kann.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3383817/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-tirol-4",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Brennerautobahn bekommt einen festen Lkw-Kontrollplatz bei Nößlach",
+      "text": "Die ASFINAG und das Land Tirol wollen in Nößlach einen dauerhaften Kontrollplatz für den Schwerverkehr errichten, der auch nach dem Luegbrücken-Provisorium bleibt. An Tagen mit viel Verkehr müssen Fahrzeuge über 3,5 Tonnen derzeit auf der linken Spur über die Luegbrücke fahren, was am Kontrollpunkt Nößlach überprüft wird. Laut ASFINAG gibt es dadurch nicht mehr Stau. Der neue Platz soll neben dem Gewicht auch den technischen Zustand der Lkw prüfen.",
+      "warum_wichtig": "Die Lkw-Kontrollen an der Brennerroute werden zur Dauereinrichtung.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3383961/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-tirol-5",
+      "datum": "2026-12-14",
+      "datum_bis": null,
+      "titel": "Datenleck bei Feratel: Urlauber erhalten gefälschte WhatsApp-Zahlungsaufforderungen",
+      "text": "Nach einem Sicherheitsvorfall im Systemumfeld des Tourismus-Dienstleisters Feratel erhalten Urlauber gefälschte WhatsApp-Nachrichten, die sie zu Überweisungen auffordern. Offenbar stammen die Buchungsdaten aus dem Leck. Feratel versichert, das Leck sei geschlossen, das Ausmaß ist noch unklar. Es ist laut Tiroler Tageszeitung nicht die erste solche Attacke auf Buchungen.",
+      "warum_wichtig": "Wer eine Unterkunft in Tirol gebucht hat, sollte unerwartete Zahlungsaufforderungen nicht beantworten.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949159/datenleck-bei-feratel-wieder-cyber-attacke-auf-urlauber-buchungen"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-startups-1",
+      "datum": "2026-12-14",
+      "datum_bis": "2026-12-18",
+      "titel": "Milliardenrunden: Databricks, Ramp, Cyera und ClickHouse sammeln viel Geld ein",
+      "text": "Databricks holte vier Milliarden Dollar bei einer Bewertung von 236 Milliarden Dollar, angeführt von TPG. Ramp sammelt laut TechCrunch in einer noch laufenden Runde drei Milliarden Dollar bei 78 Milliarden Dollar Bewertung ein. Die KI-Sicherheitsfirma Cyera schloss eine Runde über eine Milliarde Dollar bei 20 Milliarden Dollar Bewertung ab, ClickHouse 500 Millionen Dollar bei 25 Milliarden Dollar.",
+      "warum_wichtig": "Die Bewertungen steigen binnen weniger Monate um ein Viertel bis zur Hälfte, und das Geld fließt vor allem in KI-Agenten und ihre Infrastruktur.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/databricks-holt-4-mrd-dollar-und-ist-jetzt-236-mrd-dollar-wert/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-startups-2",
+      "datum": "2026-12-18",
+      "datum_bis": null,
+      "titel": "Robotik-Startup Physical Intelligence holt 1,5 Milliarden Dollar und stellt neues Modell vor",
+      "text": "Das kalifornische Startup sammelte laut Forbes rund 1,5 Milliarden Dollar bei einer Bewertung von 20,6 Milliarden Dollar ein, angeführt von Avenir und Lux Capital. Im Frühjahr war es noch mit 11,5 Milliarden Dollar bewertet worden. Gleichzeitig stellte es sein neues Modell π1 vor, mit dem Roboter längere, komplexe Aufgaben erledigen sollen.",
+      "warum_wichtig": "Die Bewertung hat sich binnen Monaten fast verdoppelt, ein Zeichen für den Geldfluss in KI für Roboter.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/physical-intelligence-finanzierung-pi1/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-startups-3",
+      "datum": "2026-12-14",
+      "datum_bis": "2026-12-17",
+      "titel": "Europa: Monzo, Sibill, iSEE und Solar Materials holen Geld ein",
+      "text": "Die britische Neobank Monzo holt 500 Millionen Dollar bei einer Bewertung von 9,4 Milliarden Dollar, angeführt von DE Shaw Ventures. Das Mailänder Fintech Sibill sammelt 25,6 Millionen Euro für KI-Buchhaltung ein. Das Raumfahrt-Startup iSEE, gegründet von Linzer Gründern, erhält elf Millionen Euro Seed-Finanzierung für Weltraumradar; der erste Flug ist für April 2027 geplant. Solar Materials aus Magdeburg schließt seine Series B mit 25 Millionen Euro ab.",
+      "warum_wichtig": "Die Runden zeigen, dass europäische Startups in Fintech, KI-Software, Raumfahrt und Recycling weiter Kapital bekommen, auch in Österreich.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Sifted",
+          "url": "https://sifted.eu/articles/monzo-funding-round-500/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/sibill-series-b-25-mio-euro/"
+        },
+        {
+          "name": "brutkasten",
+          "url": "https://brutkasten.com/artikel/isee-spacetech-von-oberoesterreichischen-gruendern-holt-11-mio-euro-seed-investment"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/solar-materials-25-mio-euro-fuer-solarmodul-recycling/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13_2026-12-19-startups-4",
+      "datum": "2026-12-16",
+      "datum_bis": null,
+      "titel": "Berliner Logistik-Einhorn Forto meldet Insolvenz an",
+      "text": "Forto, früher FreightHub, hat beim Amtsgericht Charlottenburg Insolvenz angemeldet; der Betrieb läuft weiter. Das Unternehmen sagt, es habe nicht rechtzeitig die Mittel für den Weg in die Gewinnzone bekommen. Forto war 2022 mit 2,1 Milliarden Dollar bewertet und hatte mehr als 600 Millionen Dollar Kapital eingesammelt. Ein Investor oder neuer Eigentümer soll bis zum ersten Quartal 2027 gefunden werden.",
+      "warum_wichtig": "Die Pleite eines der größten deutschen Startups zeigt, dass hohe Bewertungen ohne Gewinn nicht tragen.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/dienstleister/logistik-unicorn-berliner-start-up-forto-meldet-insolvenz-an/100278336.html"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/forto-insolvenz-logistik-unicorn/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": [
+    {
+      "typ": "finanzierungsrunden",
+      "thema": "startups",
+      "titel": "Finanzierungsrunden der Woche",
+      "eintraege": [
+        {
+          "name": "Databricks",
+          "betrag": "4 Milliarden Dollar",
+          "land": "USA",
+          "bereich": "Daten und Unternehmens-KI-Agenten",
+          "investoren": "TPG",
+          "datum": "2026-12-18",
+          "quelle": {
+            "name": "Trending Topics",
+            "url": "https://www.trendingtopics.eu/databricks-holt-4-mrd-dollar-und-ist-jetzt-236-mrd-dollar-wert/"
+          }
+        },
+        {
+          "name": "Physical Intelligence",
+          "betrag": "1,5 Milliarden Dollar",
+          "land": "USA",
+          "bereich": "Robotik und KI für Roboter",
+          "investoren": "Avenir, Lux Capital",
+          "datum": "2026-12-18",
+          "quelle": {
+            "name": "Trending Topics",
+            "url": "https://www.trendingtopics.eu/physical-intelligence-finanzierung-pi1/"
+          }
+        },
+        {
+          "name": "Cyera",
+          "betrag": "1 Milliarde Dollar",
+          "land": "USA",
+          "bereich": "KI-Sicherheit",
+          "investoren": "Cyberstarts, Goldman Sachs, Accel, Sequoia, Blackstone",
+          "datum": "2026-12-16",
+          "quelle": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+          }
+        },
+        {
+          "name": "ClickHouse",
+          "betrag": "500 Millionen Dollar",
+          "land": "USA",
+          "bereich": "Datenbanken für KI-Agenten",
+          "investoren": "Goldman Sachs",
+          "datum": "2026-12-14",
+          "quelle": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+          }
+        },
+        {
+          "name": "Sibill",
+          "betrag": "25,6 Millionen Euro",
+          "land": "Italien",
+          "bereich": "KI-Buchhaltung",
+          "investoren": "CDP Venture Capital, Kfund, Creandum, Keen Venture Partners",
+          "datum": "2026-12-15",
+          "quelle": {
+            "name": "Trending Topics",
+            "url": "https://www.trendingtopics.eu/sibill-series-b-25-mio-euro/"
+          }
+        },
+        {
+          "name": "iSEE",
+          "betrag": "11 Millionen Euro",
+          "land": "Österreich",
+          "bereich": "Raumfahrt und Weltraumradar",
+          "investoren": "Matterwave Ventures, B&C, TTTech, Bayern Kapital",
+          "datum": "2026-12-15",
+          "quelle": {
+            "name": "brutkasten",
+            "url": "https://brutkasten.com/artikel/isee-spacetech-von-oberoesterreichischen-gruendern-holt-11-mio-euro-seed-investment"
+          }
+        }
+      ]
+    }
+  ]
+}
