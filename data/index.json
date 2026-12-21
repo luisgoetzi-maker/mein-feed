@@ -1,7 +1,18 @@
 {
-  "aktualisiert": "2026-12-20T03:43:29+01:00",
+  "aktualisiert": "2026-12-21T03:11:20+01:00",
   "start": "2026-11-08",
   "ausgaben": [
+    {
+      "format": "taeglich",
+      "titel": "Sonntag, 20. Dezember 2026",
+      "zeitraum": {
+        "von": "2026-12-20",
+        "bis": "2026-12-20"
+      },
+      "datei": "data/taeglich/2026-12-20.json",
+      "status": "ok",
+      "erschienen": "2026-12-21T03:08:38+01:00"
+    },
     {
       "format": "taeglich",
       "titel": "Samstag, 19. Dezember 2026",
@@ -78,83 +89,6 @@
       "datei": "data/taeglich/2026-12-13.json",
       "status": "ok",
       "erschienen": "2026-12-14T03:08:37+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Samstag, 12. Dezember 2026",
-      "zeitraum": {
-        "von": "2026-12-12",
-        "bis": "2026-12-12"
-      },
-      "datei": "data/taeglich/2026-12-12.json",
-      "status": "ok",
-      "erschienen": "2026-12-13T03:08:36+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Freitag, 11. Dezember 2026",
-      "zeitraum": {
-        "von": "2026-12-11",
-        "bis": "2026-12-11"
-      },
-      "datei": "data/taeglich/2026-12-11.json",
-      "status": "ok",
-      "erschienen": "2026-12-12T03:08:43+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Donnerstag, 10. Dezember 2026",
-      "zeitraum": {
-        "von": "2026-12-10",
-        "bis": "2026-12-10"
-      },
-      "datei": "data/taeglich/2026-12-10.json",
-      "status": "ok",
-      "erschienen": "2026-12-11T03:08:34+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Mittwoch, 9. Dezember 2026",
-      "zeitraum": {
-        "von": "2026-12-09",
-        "bis": "2026-12-09"
-      },
-      "datei": "data/taeglich/2026-12-09.json",
-      "status": "ok",
-      "erschienen": "2026-12-10T03:07:33+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Dienstag, 8. Dezember 2026",
-      "zeitraum": {
-        "von": "2026-12-08",
-        "bis": "2026-12-08"
-      },
-      "datei": "data/taeglich/2026-12-08.json",
-      "status": "ok",
-      "erschienen": "2026-12-09T03:08:04+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Montag, 7. Dezember 2026",
-      "zeitraum": {
-        "von": "2026-12-07",
-        "bis": "2026-12-07"
-      },
-      "datei": "data/taeglich/2026-12-07.json",
-      "status": "ok",
-      "erschienen": "2026-12-08T03:08:07+01:00"
-    },
-    {
-      "format": "taeglich",
-      "titel": "Sonntag, 6. Dezember 2026",
-      "zeitraum": {
-        "von": "2026-12-06",
-        "bis": "2026-12-06"
-      },
-      "datei": "data/taeglich/2026-12-06.json",
-      "status": "ok",
-      "erschienen": "2026-12-07T03:08:20+01:00"
     },
     {
       "format": "woechentlich",

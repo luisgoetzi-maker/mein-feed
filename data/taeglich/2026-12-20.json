@@ -1,0 +1,180 @@
+{
+  "format": "taeglich",
+  "titel": "Sonntag, 20. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-20",
+    "bis": "2026-12-20"
+  },
+  "erschienen": "2026-12-21T03:08:38+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "tirol",
+    "startups"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-20-weltpolitik-1",
+      "datum": "2026-12-20",
+      "datum_bis": null,
+      "titel": "Hisbollah mobilisiert in Beirut Zehntausende gegen die Regierung, ein Mensch wird erschossen",
+      "text": "Die Hisbollah hat in Beirut zu einer Großkundgebung gegen den Regierungsbeschluss zu ihrer Entwaffnung aufgerufen. Laut AFP nahmen mehr als 150.000 Anhänger teil, am Rande fielen Schüsse, bei denen ein Mensch getötet wurde. Die Armee nahm einen mutmaßlichen Schützen fest. Hisbollah-Chef Naim Kassem forderte die Ausweisung des US-Botschafters und drohte der Regierung mit Eskalation, falls sie ihre Beschlüsse nicht zurücknehme. Die Proteste laufen seit knapp drei Wochen.",
+      "warum_wichtig": "Der Machtkampf zwischen der bewaffneten Hisbollah und dem libanesischen Staat ist die schwerste Konfrontation seit fast zwei Jahrzehnten und könnte in Gewalt umschlagen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451586/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-weltpolitik-2",
+      "datum": "2026-12-20",
+      "datum_bis": null,
+      "titel": "Ukraine legt mit mehr als 200 Drohnen und Raketen den Zugverkehr über die Krim-Brücke lahm",
+      "text": "Die Ukraine hat die Krim-Brücke nach eigenen Angaben in einer mehrstufigen Operation erneut angegriffen. Laut dem russisch eingesetzten Regionschef waren es mehr als 200 Drohnen und Raketen, laut ukrainischem Generalstab kam der Bahnverkehr vollständig zum Erliegen. Die Brücke war schon im November teilweise zerstört und am Freitag erneut getroffen worden. Behörden prüfen derzeit, wie schwer die Schäden sind.",
+      "warum_wichtig": "Die Brücke ist Russlands wichtigste Versorgungsverbindung zur Krim, ihr Ausfall erschwert den Nachschub für die Halbinsel.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/jetzt/livebericht/3000000355167/krim-bruecke-von-ukraine-mit-drohnen-und-raketen-angegriffen"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-weltpolitik-3",
+      "datum": "2026-12-20",
+      "datum_bis": null,
+      "titel": "Proteste gegen Israels neue Regierung eskalieren: 43 Polizisten verletzt, 45 Festnahmen",
+      "text": "Bei der größten und gewalttätigsten Kundgebung gegen die Regierung von Gadi Eisenkot in Tel Aviv wurden laut Polizei 43 Beamte verletzt und 45 Menschen festgenommen. Polizei und Medien berichten von Wasserwerfern und Tränengas. Ex-Regierungschef Benjamin Netanjahu rief seine Anhänger auf, die Proteste bis zum Sturz der Regierung fortzusetzen, rief aber auch zum Gewaltverzicht auf. Eisenkot sagte im Kabinett, man werde der Gewalt nicht weichen.",
+      "warum_wichtig": "Die Proteste gegen die erst kürzlich gebildete Regierung verschärfen sich bereits am zweiten Wochenende in Folge und gefährden ihre Stabilität.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355198/eisenkot-warnt-opposition-vor-anwendung-von-gewalt-netanjahu-rief-zu-regierungssturz-auf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-politik-1",
+      "datum": "2026-12-20",
+      "datum_bis": null,
+      "titel": "Österreich zählt heuer erstmals seit 1997 weniger als 10.000 Asylanträge",
+      "text": "In den ersten elf Monaten wurden laut neuer Asylstatistik 8.933 Anträge gestellt, im Vorjahreszeitraum waren es knapp 15.700. Mehr als 5.600 davon stammen von bereits im Land lebenden Personen, vor allem nachgeborenen Kindern von Flüchtlingen; nur gut 3.300 Anträge waren neue. Bis Ende November mussten 14.759 Personen das Land verlassen, knapp 5.000 davon mit Asylbezug. Innenminister Gerhard Karner spricht von einer Minuszuwanderung, die FPÖ von der üblichen Zahlenspielerei.",
+      "warum_wichtig": "Die Zahlen sind das Hauptargument der Regierung in der Migrationspolitik und bestimmen die Debatte über weitere Verschärfungen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451572/"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41566065/asylantraege-in-oesterreich-liegen-erstmals-seit-1997-unter-10000"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-ki-1",
+      "datum": "2026-12-20",
+      "datum_bis": null,
+      "titel": "#DeClaude: Boykottaufruf gegen Anthropic wegen gesperrter Hilfe bei Sprachmodell-Forschung",
+      "text": "Nach der Ankündigung von Anthropic, dass Claude ab dem nächsten Opus-Modell nicht mehr bei Pretraining-Forschung für große Sprachmodelle hilft, kündigen Entwickler und Forscher unter dem Hashtag DeClaude ihre Abos. Kritik gibt es vor allem, weil Anthropics eigene interne Modelle von der Sperre ausgenommen sind; unter anderem äußerten sich Yann LeCun und Nathan Lambert. Auf Hacker News drehten sich zehn der 30 meistgelesenen Beiträge des Wochenendes um Anthropic, alle kritisch. Anthropic hatte die Sperre am Freitag angekündigt.",
+      "warum_wichtig": "Der Streit zeigt, wie stark die Sperre das Vertrauen von Entwicklern und Forschern in Claude belastet.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/declaude-anthropic-ki-forschung-kritik/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-wirtschaft-1",
+      "datum": "2026-12-20",
+      "datum_bis": null,
+      "titel": "US-Senat verabschiedet drei Gesetze für strengere Kontrolle von KI-Chip-Exporten",
+      "text": "Im Zuge der Nvidia-Affäre hat der US-Senat am Sonntag drei Gesetzentwürfe verabschiedet. Exporteure von KI-Chips müssen demnach jeden Verdacht auf illegale Umleitung sofort melden, zudem sollen Maßnahmen gegen Länder verschärft werden, die Exportbeschränkungen nach China umgehen. Das Repräsentantenhaus muss noch zustimmen und könnte am Montag darüber abstimmen.",
+      "warum_wichtig": "Wird das Paket Gesetz, steigen die Auflagen für Nvidia und andere Chipfirmen, und der Handelskonflikt mit China könnte neu entflammen.",
+      "themen": [
+        "wirtschaft",
+        "ki",
+        "weltpolitik"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451592/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355249/nvidia-aff228re-us-senat-will-chip-exporte-strenger-kontrollieren"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-wirtschaft-2",
+      "datum": "2026-12-20",
+      "datum_bis": null,
+      "titel": "Alphabet zahlt in der EU außerhalb Irlands nur 362 Millionen Dollar Steuern",
+      "text": "Im ersten öffentlichen länderspezifischen EU-Steuerbericht weist Alphabet für 2025 außerhalb Irlands lediglich 362 Millionen Dollar Ertragsteuern aus, bei Erlösen von rund 100 Milliarden Dollar in Europa. In Irland zahlte der Konzern 1,1 Milliarden Dollar bei 6,2 Milliarden Dollar Gewinn. Kritiker sprechen von Gewinnverschiebung, Irland weist das zurück; Google verweist auf hohe Investitionen in Europa.",
+      "warum_wichtig": "Erstmals lässt sich öffentlich nachvollziehen, wie wenig ein Großkonzern in den meisten EU-Ländern versteuert, was die Debatte um Digitalsteuern anheizen dürfte.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451601/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/it-internet/alphabet-google-mutter-zahlt-in-eu-ausserhalb-irlands-kaum-steuern/100279297.html"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
