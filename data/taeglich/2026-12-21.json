@@ -1,0 +1,341 @@
+{
+  "format": "taeglich",
+  "titel": "Montag, 21. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-21",
+    "bis": "2026-12-21"
+  },
+  "erschienen": "2026-12-22T03:08:40+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-21-weltpolitik-1",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "UN-Sicherheitsrat nominiert Catherine Pollard als Übergangs-Generalsekretärin",
+      "text": "Der UN-Sicherheitsrat hat die Diplomatin Catherine Pollard aus Guyana als vorläufige Generalsekretärin nominiert. Sie soll vom 1. Jänner bis 28. Februar 2027 das Amt von António Guterres führen, die Generalversammlung muss noch zustimmen. Für einen dauerhaften Nachfolger fehlt weiter die Einigung, weil sich die ständigen Mitglieder blockieren.",
+      "warum_wichtig": "Erstmals führt eine Frau die UNO, wenn auch nur kommissarisch, und die Suche nach einem dauerhaften Nachfolger geht ab Jänner mit Österreich im Sicherheitsrat weiter.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451711/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355452/-uno-sicherheitsrat-nominiert-vorl228ufige-generalsekret228rin?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-weltpolitik-2",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "Mutmaßlicher US-Drohnenangriff im Irak tötet Kataib-Hisbollah-Kommandanten und drei Iraner",
+      "text": "Im Süden des Irak ist laut ORF unter Berufung auf Agenturen ein Kommandant der pro-iranischen Miliz Kataib Hisbollah getötet worden, dazu drei Iraner, wie das iranische Konsulat in Basra bestätigte. Der Angriff wird mutmaßlich den USA zugeschrieben; DER STANDARD beruft sich auf Axios. Eine offizielle Stellungnahme der USA liegt nicht vor. Zuvor war ein Ultimatum des irakischen Premiers an die Miliz abgelaufen, sich aufzulösen und zu entwaffnen.",
+      "warum_wichtig": "Der Angriff verschärft den Konflikt zwischen den USA und Iran, der nun auch im Irak ausgetragen wird.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451713/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355455/usa-fliegen-laut-medienbericht-angriff-auf-iranische-ziele-im-irak?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-weltpolitik-3",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "Serbiens Ex-Premier Vučević wegen Korruptionsverdachts festgenommen",
+      "text": "Der frühere serbische Ministerpräsident Miloš Vučević und acht weitere Personen sind festgenommen worden. Die Staatsanwaltschaft in Novi Sad nennt Amtsmissbrauch, Geldwäsche und Steuerhinterziehung im Zusammenhang mit überteuerten Grundstückskäufen. Die Festnahmen folgen auf den Wahlsieg der Studentenliste, Präsident Vučić spricht von „revolutionärem Terror“.",
+      "warum_wichtig": "Nach dem Machtwechsel gehen die Behörden gegen enge Vertraute von Präsident Vučić vor, was die politische Lage in Serbien weiter zuspitzt.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451637/"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/serbien-vor-der-praesidentenwahl-droht-aleksandar-vui-bald-die-verhaftung-201796322.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-politik-1",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "Justizministerin Sporrer legt Entwurf für „Nur Ja heißt Ja“ im Sexualstrafrecht vor",
+      "text": "Justizministerin Anna Sporrer hat einen Reformentwurf zum Sexualstrafrecht in die Regierungsabstimmung geschickt. Er führt das Ja-heißt-Ja-Prinzip ein, verbietet Deepfakes und unerwünschte Nacktbilder und sieht härtere Strafen bei Gruppendelikten vor. Die ÖVP will ein Gesamtpaket, würde aber dem Konsensprinzip vorab zustimmen; über Gruppendelikte will sie noch reden.",
+      "warum_wichtig": "Sexuelle Handlungen wären künftig nur noch bei erkennbarer Zustimmung straffrei, was die Beweislage in Verfahren grundlegend verändert.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355314/geplante-neuerungen-im-sexualstrafrecht-nutzer-von-nudifier-apps-sollen-bestraft-werden?ref=rss"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41567505/sexualstrafrecht-oevp-will-weiterhin-gesamtpaket-aber-bei-reform-nicht-bremsen"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949621/nur-ja-heisst-ja-warum-kuenftig-maenner-den-erklaerungsbedarf-haben-sollen"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-politik-2",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "EU und Großbritannien wenden Zölle auf Elektroautos vorerst ab",
+      "text": "Die EU und Großbritannien haben bei ihrem Partnerschaftsrat Zölle von zehn Prozent auf Elektroautos abgewendet. Die verschärften Ursprungsregeln für Batterien gelten ab 1. Jänner 2027, Hersteller dürfen Batterien aber noch bis Ende 2029 rechnerisch anrechnen; Herkunftsnachweise von 2026 gelten bis Ende 2028. Großbritannien nahm 2025 laut heise 35 Prozent der EU-Elektroauto-Exporte ab.",
+      "warum_wichtig": "Ohne die Einigung hätten ab Jänner Zölle den wichtigsten Exportmarkt für europäische Elektroautos belastet.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/EU-und-Grossbritannien-wenden-Zoelle-auf-E-Autos-vorerst-ab-11568714.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Bruessel-und-London-verschieben-Zollregelung-fuer-E-Autos-id31669508.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-ki-1",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "Anthropic startet Claude Opus 5.6 und Sonnet 5.6",
+      "text": "Anthropic hat Claude Opus 5.6 und Sonnet 5.6 veröffentlicht, zum unveränderten Preis. Opus 5.6 ist besser bei Bildverständnis, Frontend-Arbeit und dem Lesen dichter Dokumente, bei Programmieraufgaben erreicht es 57,6 Prozent im Test FrontierCode 2.0 nach 47,3 Prozent bei Opus 5.5. Sonnet 5.6 ist neues Standardmodell im kostenlosen Tarif, das Denken ist bei beiden immer eingeschaltet. Bis 3. Jänner gelten auf bezahlten Tarifen bis zu doppelte Nutzungslimits.",
+      "warum_wichtig": "Wer Claude nutzt, bekommt ab sofort stärkere Modelle ohne Preisaufschlag, und auch Gratis-Nutzer arbeiten mit Sonnet 5.6.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropics-claude-opus-5-6-und-sonnet-5-6-starten-mit-besserem-computer-use-und-visuellen-verstaendnis/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-ki-2",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "Anthropic testet 14 Tage Wartezeit für Forschung an KI-Fortschritt mit neuem Modell",
+      "text": "Anthropic hat ein internes Spitzenmodell, „Model 8“, 14 Tage lang nicht für Capabilities-Forschung freigegeben, etwa zur Verbesserung von Training oder Trainingsumgebungen. Für Sicherheitsarbeit blieb es nutzbar. Laut ersten Ergebnissen entfielen nur etwa 0,3 Prozent der Nutzung auf solche Forschung, beim Vorgängermodell waren es in den ersten zwei Wochen rund 12 Prozent.",
+      "warum_wichtig": "Es ist ein erster Versuch, die Selbstbeschleunigung der KI-Entwicklung durch eine Wartezeit zu bremsen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-ki-3",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "OpenAI startet Partnerprogramm Voyager mit dem unveröffentlichten Modell GPT-Ada",
+      "text": "OpenAI gibt ausgewählten Partnern über das geschlossene Programm Voyager Zugang zu Modellen in Entwicklung, zuerst zu GPT-Ada. Laut OpenAI baute das Modell in 48 Stunden einen Pokerbot, den der Forscher Noam Brown für den stärksten seiner Art hält. Laut Axios verhandeln OpenAI und Anthropic mit Partnern über exklusive Zugänge, teils im neunstelligen Dollarbereich.",
+      "warum_wichtig": "Die stärksten KI-Modelle könnten künftig zuerst zahlungskräftigen Großkunden vorbehalten bleiben.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-startet-partnerprogramm-voyager-mit-forschungsmodell-gpt-ada/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-wirtschaft-1",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "Commerzbank-Chefin Orlopp und drei Vorstände bieten ihren Rückzug an",
+      "text": "Commerzbank-Chefin Bettina Orlopp und drei weitere Vorstandsmitglieder haben dem Aufsichtsrat Aufhebungsvereinbarungen angeboten. Orlopp bleibt bis zum Amtsantritt eines Nachfolgers. Im Gegenzug verzichtet Unicredit, die knapp unter 50 Prozent hält, auf ihren Antrag auf Vertrauensentzug gegen den Vorstand bei der außerordentlichen Hauptversammlung am 4. Februar.",
+      "warum_wichtig": "Der Machtkampf um die Commerzbank endet mit einem Führungswechsel unter dem Einfluss von Unicredit.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-wirtschaft-2",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "US-Kongress beschließt drei Gesetze zu KI-Chip-Exporten, die auch die EU treffen",
+      "text": "Nach dem Senat hat auch das Repräsentantenhaus drei Gesetze zur Kontrolle von KI-Chip-Exporten angenommen. Exporteure wie Nvidia müssen jeden Verdacht auf illegale Umleitung, etwa nach China, sofort melden, und der Kongress erhält mehr Kontrolle über Exportentscheidungen. Der Match Act setzt Verbündete wie EU-Staaten unter Druck, ähnliche Beschränkungen einzuführen; EU-Kommissionspräsidentin von der Leyen kritisierte ihn als extraterritoriale Exportkontrolle. Ob Präsident Trump unterschreibt, ist offen.",
+      "warum_wichtig": "Die Regeln treffen Chiphersteller direkt und verschärfen den Handelskonflikt auch mit Europa.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451715/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/it-internet/ki-wettlauf-us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china/100279580.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-wirtschaft-3",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "IG Metall macht bei Volkswagen den Weg für Warnstreiks nach Jahreswechsel frei",
+      "text": "Die Tarifkommission der IG Metall hat einstimmig für Warnstreiks bei Volkswagen nach dem Jahreswechsel gestimmt; die Friedenspflicht endet am 31. Dezember. Die Gewerkschaft fordert fünf Prozent mehr für rund 120.000 Beschäftigte und lehnt Nullrunden 2027 und 2028 sowie Kürzungen bei Zulagen ab. Volkswagen nennt die Ankündigung unangemessen, die nächste Verhandlungsrunde ist am 7. Jänner in Hannover.",
+      "warum_wichtig": "Ab Jänner drohen Produktionsausfälle bei Europas größtem Autokonzern.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/ab-januar-vw-tarifstreit-ig-metall-macht-weg-fuer-warnstreiks-frei/100279516.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355417/eil-ig-metall-macht-weg-f252r-warnstreiks-bei-volkswagen-frei?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-tirol-1",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "Tirols Gemeinde-Investitionsfonds soll um 100 Millionen Euro auf 300 Millionen wachsen",
+      "text": "Der Gemeinde-Investitionsfonds des Landes Tirol soll um 100 Millionen Euro auf insgesamt 300 Millionen Euro aufgestockt werden. Gemeinden erhalten daraus Darlehen mit einem fixen Zinssatz von einem Prozent und Laufzeiten von 10 bis 30 Jahren für Schulen, Krankenhäuser, Feuerwehrhäuser und Pflegeheime. Bisher werden 80 Projekte gefördert, Anträge über mehr als 135 Millionen Euro liegen vor.",
+      "warum_wichtig": "Tiroler Gemeinden können dringende Bauprojekte günstiger finanzieren.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF Tirol",
+          "url": "https://tirol.orf.at/stories/3384588/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-startups-1",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "Wiener KI-Startup fonio sammelt laut Bericht knapp 30 Millionen Dollar ein",
+      "text": "Das Wiener Startup fonio, das KI-Telefonagenten für kleine Unternehmen anbietet, hat laut Trending Topics knapp 30 Millionen Dollar zugesagt bekommen, doppelt so viel wie geplant. Die Investoren sind nicht genannt, die Bewertung soll deutlich über den 140 Millionen Dollar der letzten Runde liegen. Das Unternehmen hat laut dem Bericht rund 8.400 Kunden in elf Märkten und 19,2 Millionen Dollar wiederkehrenden Jahresumsatz.",
+      "warum_wichtig": "Es ist eine der größten Finanzierungsrunden eines österreichischen KI-Startups in diesem Jahr.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/fonio-finanzierungsrunde-30-millionen-dollar/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-startups-2",
+      "datum": "2026-12-21",
+      "datum_bis": null,
+      "titel": "Wiener KI-Firma Earendil holt 25 Millionen Dollar und startet Pi Roam",
+      "text": "Earendil um Armin Ronacher und Mario Zechner hat eine Seed-Runde über 25 Millionen Dollar von Union Square Ventures, Accel und Balderton abgeschlossen. Gleichzeitig startet die Firma Pi Roam, ein quelloffenes „agentisches Betriebssystem“, in dem mehrere Personen gemeinsam KI-Agenten bauen und betreiben. Pi Roam ist in der Alpha-Phase und zunächst nur für macOS verfügbar.",
+      "warum_wichtig": "Ein österreichisches Team bekommt internationales Kapital für offene Software, mit der KI-Agenten gebaut werden.",
+      "themen": [
+        "startups",
+        "ki"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/earendil-finanzierung-25-mio-dollar/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
