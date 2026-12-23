@@ -1,0 +1,382 @@
+{
+  "format": "taeglich",
+  "titel": "Dienstag, 22. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-22",
+    "bis": "2026-12-22"
+  },
+  "erschienen": "2026-12-23T03:08:36+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-22-weltpolitik-1",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Russland greift Kiew kurz vor einer Weihnachtswaffenruhe mit Raketen an",
+      "text": "Russland hat Kiew am Dienstagabend mit ballistischen Raketen angegriffen. Laut Bürgermeister Witali Klitschko wurden Infrastruktur und ein neunstöckiger Wohnblock getroffen, in weiten Teilen der Stadt fiel der Strom aus. Der Angriff kam unmittelbar vor der ersten von drei zweitägigen, von den USA vermittelten Waffenruhen rund um Weihnachten, Neujahr und das orthodoxe Weihnachtsfest. Präsident Selenskyj dankte Trump nach einem Telefonat für die Entscheidung zur Luftabwehr, die Abfangraketen sollen bald eintreffen.",
+      "warum_wichtig": "Die Angriffe stellen die Waffenruhe schon vor ihrem Beginn auf die Probe, während die Ukraine auf zugesagte Luftabwehr wartet.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451814/"
+        },
+        {
+          "name": "FAZ-Liveblog Ukrainekrieg",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-armee-greift-kiew-mit-ballistischen-raketen-an-faz-110683325.html"
+        },
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-weltpolitik-2",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Israels neuer Premier Eisenkot trifft Trump in Mar-a-Lago",
+      "text": "Israels neuer Ministerpräsident Gadi Eisenkot hat US-Präsident Trump zu einem ersten persönlichen Gespräch getroffen. Im Mittelpunkt standen laut tagesschau Gaza und der Umgang mit der Hamas, laut Handelsblatt auch der Iran. Nach Angaben Trumps gibt es für ein erneutes militärisches Vorgehen gegen den Iran keinen unmittelbaren Plan.",
+      "warum_wichtig": "Das Treffen zeigt, wie eng Washington und die neue israelische Regierung bei Gaza und Iran künftig zusammenarbeiten wollen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-weiteres-schiff-bei-iran-blockade-ausser-gefecht-gesetzt/100136895.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-weltpolitik-3",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Iran meldet neuen Angriff auf US-Basis in Kuwait und droht mit Rache",
+      "text": "Die iranische Revolutionsgarde meldet einen erneuten Angriff auf ein US-Raketenabwehrsystem auf der Basis Ali al-Salem in Kuwait. Teheran droht außerdem mit Vergeltung für den Tod von drei Iranern und eines Kommandeurs der Kataib Hisbollah bei einem Drohnenangriff im Irak, für den laut Axios die USA verantwortlich sind. Das US-Zentralkommando teilte zudem mit, im Golf von Oman mit der „Ken G“ das achte Schiff außer Gefecht gesetzt zu haben, das die Blockade iranischer Häfen durchbrechen wollte.",
+      "warum_wichtig": "Der Krieg um die Straße von Hormus geht weiter und trifft auch Golfstaaten, in denen US-Truppen stationiert sind.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-weiteres-schiff-bei-iran-blockade-ausser-gefecht-gesetzt/100136895.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-politik-1",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Merz lehnt Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung ab",
+      "text": "Bundeskanzler Friedrich Merz hat eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens abgelehnt. Zuvor hatten im Bundesrat zwölf von 16 Ländern dafür gestimmt, auch Innenminister Dobrindt ist dagegen. Mehrere Parteien, darunter die SPD, kritisieren die Absage. Ein Verbotsantrag bleibt möglich, weil ihn auch der Bundesrat selbst stellen kann.",
+      "warum_wichtig": "Die Absage verschiebt den Streit um ein mögliches AfD-Verbot von Bund und Ländern in die Koalition und in den Bundesrat.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355456/merz-erteilt-bund-l228nder-arbeitsgruppe-zur-afd-eine-absage?ref=rss"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/friedrich-merz-spricht-ein-machtwort-zum-umgang-mit-der-afd-201799174.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-politik-2",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Deutschland setzt ab Jänner weniger feste und mehr mobile Grenzkontrollen ein",
+      "text": "Ab dem 1. Jänner soll es an Deutschlands Grenzen weniger stationäre Kontrollen und mehr mobile Fahndungen im Bereich von 30 Kilometern vor der Grenze geben. Das teilte ein Sprecher des Innenministeriums der Deutschen Presse-Agentur mit. Rund 12.000 Bundespolizistinnen und Bundespolizisten bleiben im Einsatz, Zurückweisungen sind weiter vorgesehen. Begründet wird der Schritt auch mit gesunkenen Asylzahlen.",
+      "warum_wichtig": "Pendler und Reisende, auch an der Grenze zu Österreich, müssen künftig voraussichtlich weniger warten.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355654/ab-j228nner-weniger-feste-kontrollen-an-deutschen-grenzen?ref=rss"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949735/ab-jaenner-weniger-feste-kontrollen-an-deutschen-grenzen"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-politik-3",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Verfassungsgericht weist Klage von Kommunen zu Pflegekosten ab",
+      "text": "Das Bundesverfassungsgericht hat die Klage von sieben Kommunen aus Nordrhein-Westfalen gegen das Angehörigen-Entlastungsgesetz von 2020 abgewiesen. Das Gesetz verpflichtet Angehörige pflegebedürftiger Eltern erst ab einem Bruttoeinkommen von 100.000 Euro im Jahr zu Unterhalt. Die Kommunen hatten argumentiert, dass dadurch Kosten bei ihnen als Sozialhilfeträgern hängen bleiben.",
+      "warum_wichtig": "Die Kommunen müssen die Pflegekosten, die nicht mehr bei Angehörigen eingeholt werden können, weiterhin tragen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/urteil-zu-pflegekosten-warum-die-laender-die-verlierer-sind-201799220.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-ki-1",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Anthropic: KI-Agenten übernehmen laut internen Daten die Hälfte der Forschungsarbeit",
+      "text": "Laut The Decoder zeigen neue interne Daten von Anthropic, dass KI-Agenten rund die Hälfte der Forschungsarbeit auf hoher Automatisierungsstufe übernehmen. Die Codeproduktion pro Person sei auf das 150-Fache gestiegen. Interne Dokumente sollen zeigen, dass das Unternehmen bis zum nächsten Sommer mit sich selbst verbessernder KI rechnet und sein nächstes großes Training deshalb vorsorglich verzögert.",
+      "warum_wichtig": "Es sind die bisher genauesten Messdaten dazu, wie weit KI ihre eigene Entwicklung schon selbst vorantreibt.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/ki-entwickelt-ki-bei-anthropic-laeuft-die-haelfte-der-forschungsarbeit-auf-hoher-automatisierungsstufe/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-ki-2",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "OpenAI bringt GPT-6.2 Cyber für die selbstständige Suche nach Sicherheitslücken",
+      "text": "OpenAI erweitert sein Sicherheitsprogramm Daybreak um das spezialisierte Modell GPT-6.2 Cyber. Es soll Schwachstellen in fertiger Software und Geräte-Firmware weitgehend selbstständig finden und beheben, teils auch ohne lesbaren Quellcode. Auf dem Benchmark ExploitBench Plus erreichte es 82,7 Prozent, das Google-Modell Gemini Titanium kam auf 63,5 Prozent.",
+      "warum_wichtig": "Ein Modell, das Lücken ohne Quellcode findet, nützt Verteidigern und Angreifern gleichermaßen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/openais-gpt-6-2-cyber-findet-sicherheitsluecken-in-fertiger-software-und-firmware-weitgehend-selbststaendig/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-ki-3",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Meta startet Muse Network: KI-Agenten stimmen sich untereinander ab",
+      "text": "Mit Muse Network vernetzt Meta seinen KI-Agenten Muse mit den Agenten von Freunden, Familie und Kollegen, damit sie etwa Termine und Reiseplanungen untereinander abstimmen. Ein zweites Modell prüft jede ausgehende Nachricht, und Nutzer können die Gespräche live mitlesen. Eine Einladung muss von einem Facebook-Freund oder einem gegenseitig gefolgten Instagram-Kontakt kommen. Eine indische Organisation fordert bereits, Muse auf WhatsApp zu blockieren, solange keine anderen KI-Assistenten zugelassen sind.",
+      "warum_wichtig": "Erstmals sollen KI-Assistenten verschiedener Personen in einem großen Netzwerk direkt miteinander verhandeln.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/metas-ki-agent-muse-verhandelt-termine-kuenftig-mit-den-agenten-von-freunden/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-wirtschaft-1",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "S&P senkt Nvidias Bonität, Aktie fällt um 4,6 Prozent",
+      "text": "Die Ratingagentur S&P hat Nvidias langfristige Bonitätsnote wegen Mängeln in der Unternehmensführung von AA auf AA- gesenkt, der Ausblick bleibt negativ. Die Aktie schloss laut n-tv um 4,6 Prozent tiefer bei 134,93 Dollar. Konzernchef Jensen Huang stellte in einem Podcast ein Übergangsteam und einen schriftlichen Nachfolgeplan für den Fall seines plötzlichen Ausfalls vor.",
+      "warum_wichtig": "Die Herabstufung macht die Führungskrise bei einem der wichtigsten KI-Chipkonzerne auch für Kreditgeber zum Thema.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Ratingagentur-S-P-stuft-Nvidias-Kreditwuerdigkeit-herab-id31673524.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-wirtschaft-2",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Chip-Exportgesetz belastet US-Techwerte, der DAX setzt die Weihnachtsrally fort",
+      "text": "Der DAX schloss zum vierten Mal in Folge im Plus, um 0,6 Prozent auf 25.939 Punkte. An der Wall Street gaben die Kurse nach dem Kongressbeschluss zu schärferen Chip-Exportkontrollen nach: Der Nasdaq verlor 1,1 Prozent auf 24.746 Punkte, der S&P 500 0,4 Prozent auf 7.318 Punkte. Die EU und China protestieren; sollte Trump das Paket unterzeichnen, drohen laut tagesschau auch europäischen Firmen wie ASML Einschränkungen.",
+      "warum_wichtig": "Die Regeln könnten einen neuen Handelskonflikt mit den USA auslösen und treffen auch europäische Chipzulieferer.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/KI-Sorgen-trueben-Stimmung-ab-der-Wall-Street-id31673660.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-wirtschaft-3",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "EZB genehmigt Übernahme der Addiko Bank durch Raiffeisen Bank International",
+      "text": "Die Europäische Zentralbank hat die Übernahme der Addiko Bank durch die Raiffeisen Bank International genehmigt. Für den Abschluss fehlen noch Freigaben, etwa aus Montenegro und Bosnien-Herzegowina, die die RBI in den kommenden Wochen erwartet. Der Kaufpreis beträgt 517 Millionen Euro, der Ergebnisbeitrag soll im ersten Quartal 2027 verbucht werden.",
+      "warum_wichtig": "Der Zukauf nähert sich dem Abschluss und erweitert das Geschäft der RBI in Südosteuropa.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355517/ezb-gibt-gruenes-licht-fuer-addiko-uebernahme-durch-rbi?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-tirol-1",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Medizintechnikfirma BHS Technologies in Kematen ist pleite, 38 Jobs betroffen",
+      "text": "Über die BHS Technologies GmbH in Kematen im Bezirk Innsbruck-Land ist am Landesgericht Innsbruck das Insolvenzverfahren eröffnet worden. Die Firma entwickelte ein robotisches Operationsmikroskop und wird laut Gläubigerschützern nicht fortgeführt. Betroffen sind 38 Beschäftigte und 55 Gläubiger mit rund 3,7 Millionen Euro. Investorengespräche waren Mitte Dezember ohne Ergebnis geblieben.",
+      "warum_wichtig": "Für 38 Beschäftigte endet der Job knapp vor Weihnachten, und ein Tiroler Medizintechnik-Hersteller fällt aus.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3384778/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355632/tiroler-medizintechnik-unternehmen-bhs-mit-38-mitarbeitern-insolvent?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-tirol-2",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Krankenstände in Tirol steigen deutlich, Grippefälle verdoppeln sich fast",
+      "text": "In der Kalenderwoche 51 stiegen die Krankenstände in Tirol laut Österreichischer Gesundheitskasse deutlich. Die Influenza-Fälle nahmen um 94,8 Prozent auf 226 zu, die Covid-19-Meldungen um 53,4 Prozent auf 428. Insgesamt gab es 22.355 Arbeitsunfähigkeitsmeldungen, ein Plus von 14,6 Prozent. Die Grippefälle liegen aber weiter 63,4 Prozent unter dem Vorjahreswert.",
+      "warum_wichtig": "Die Gesundheitskasse rät zur Grippeimpfung, weil die Infektionen über die Feiertage weiter steigen dürften.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3384655/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-startups-1",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Drohnenbauer Quantum Systems wird mit 11 Milliarden Dollar bewertet",
+      "text": "Der Münchner Drohnenhersteller Quantum Systems hat das erste Closing einer Aufstockung seiner Series D bei einer Bewertung von 11 Milliarden Dollar unterzeichnet, rund 10,3 Milliarden Euro. Wie viel frisches Geld fließt, nannte das Unternehmen nicht; laut Handelsblatt sollten es 100 bis 150 Millionen Dollar sein. Im Juli lag die Bewertung noch bei rund 8 Milliarden Dollar.",
+      "warum_wichtig": "Die Bewertung zeigt, wie stark Investoren auf europäische Rüstungs- und Drohnentechnik setzen.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Sifted",
+          "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/quantum-systems-bewertung-11-milliarden-dollar/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-startups-2",
+      "datum": "2026-12-22",
+      "datum_bis": null,
+      "titel": "Klagenfurter Drohnen-Startup Avemoy ist insolvent",
+      "text": "Das Klagenfurter Drohnen-Startup Avemoy, ein Spinoff der Universität Klagenfurt, ist laut brutkasten in Konkurs, der Betrieb ist bereits eingestellt. Erst im Spätsommer hatte das Unternehmen seine ersten Drohnensysteme für Gewächshäuser ausgeliefert.",
+      "warum_wichtig": "Der Fall zeigt, wie riskant Hardware-Startups auch nach den ersten Auslieferungen bleiben.",
+      "themen": [
+        "startups"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "brutkasten",
+          "url": "https://brutkasten.com/artikel/avemoy-klagenfurter-drohnen-startup-ist-insolvent"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
