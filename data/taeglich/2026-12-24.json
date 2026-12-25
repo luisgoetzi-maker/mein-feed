@@ -1,0 +1,306 @@
+{
+  "format": "taeglich",
+  "titel": "Donnerstag, 24. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-24",
+    "bis": "2026-12-24"
+  },
+  "erschienen": "2026-12-25T03:11:34+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "startups"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-24-weltpolitik-1",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "Erste Weihnachtswaffenruhe in der Ukraine hält weitgehend, Kreml lehnt Verlängerung ab",
+      "text": "Die erste der drei zweitägigen Waffenruhen hält laut beiden Kriegsparteien weitgehend, obwohl sie sich gegenseitig einzelne Verstöße vorwerfen. Der ukrainische Präsident Selenskyj sagte, an den meisten Frontabschnitten sei es ruhig, es habe aber Tote unter Zivilisten in frontnahen Orten gegeben. Moskau nennt mehr als 340 ukrainische Verstöße. Selenskyj sowie Deutschland, Frankreich und Großbritannien wollen die Feuerpausen auf zwei Wochen ausdehnen, der Kreml verweist darauf, dass nur drei Feuerpausen vereinbart seien.",
+      "warum_wichtig": "Ob aus den drei Feuerpausen eine längere Waffenruhe wird, hängt jetzt an der Haltung Moskaus.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451966/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-weltpolitik-2",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "Selbstmordanschlag auf Trauerfeier in Pakistan tötet mindestens 27 Menschen",
+      "text": "Im Nordwesten Pakistans hat ein Attentäter bei einer Trauerfeier im Dorf Qambar Khel in der Provinz Khyber Pakhtunkhwa eine Sprengstoffweste gezündet. Laut den Agenturen AFP und AP starben mindestens 27 Menschen, Reuters nannte unter Berufung auf die Polizei zunächst 19 Tote. Bekannt hat sich bisher niemand, die Regierung macht die pakistanischen Taliban verantwortlich, die das bestreiten.",
+      "warum_wichtig": "Es ist laut AP einer der folgenschwersten Anschläge in Pakistan seit Jahren und verschärft die Spannungen mit dem Nachbarland Afghanistan.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451937/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-weltpolitik-3",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "Iran meldet Abschuss einer US-Seedrohne, Kuwait wehrt erneut Drohnen ab",
+      "text": "Die iranischen Revolutionsgarden haben nach eigenen Angaben in der Straße von Hormus eine autonome US-Überwasserdrohne zerstört. Solche Drohnen sollen Schiffe über die südliche Route der Meerenge leiten, die der Iran weitgehend blockiert. Kuwait meldete zudem die Abwehr neuer Drohnenangriffe; am Montag hatte der Iran nach eigenen Angaben eine US-Basis in Kuwait angegriffen. Die Angaben stammen von den Konfliktparteien und sind unabhängig kaum überprüfbar.",
+      "warum_wichtig": "Der Konflikt um die Straße von Hormus und die US-Stützpunkte am Golf geht auch über die Feiertage weiter.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355866/iran-us-seedrohne-in-stra223e-von-hormuz-zerst246rt"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-zerstoert-us-seedrohne-in-strasse-von-hormus/100136895.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451968/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-politik-1",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "Kindergarten-Gesetzesentwurf: kleinere Gruppen, mehr Betreuungsplätze, zweites Gratisjahr ab 2027",
+      "text": "Der Bund hat im Rahmen der Reformpartnerschaft den Entwurf eines Qualitätsrahmengesetzes für Kindergärten vorgelegt. Die maximale Gruppengröße soll bis 2036 auf 22 Kinder sinken, der Betreuungsschlüssel auf eins zu elf. Für unter Dreijährige gilt ab 2027 höchstens 15 Kinder pro Gruppe, bis zum Kindergartenjahr 2032/33 soll die Betreuungsquote in dieser Altersgruppe 40 Prozent erreichen. Ab September 2027 soll es ein zweites verpflichtendes und kostenloses Kindergartenjahr geben. Die Begutachtungsfrist läuft bis 3. Februar 2027.",
+      "warum_wichtig": "Erstmals soll der Bund bundesweit einheitliche Mindeststandards für Kindergärten vorgeben, sofern er sie auch bezahlt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451936/"
+        },
+        {
+          "name": "Salzburger Nachrichten",
+          "url": "https://www.sn.at/politik/innenpolitik/rahmengesetz-soll-neue-vorgaben-fuer-kindergaerten-bringen-art-691045"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-ki-1",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "Altman fordert eine eigene US-Behörde zur Aufsicht über die mächtigsten KI-Systeme",
+      "text": "OpenAI-Chef Sam Altman schlägt auf X eine US-Bundesbehörde vor, die gemeinsame Leistungsgrenzen festlegt, Sicherheitsnachweise verlangt und die Entwicklung bei den wenigen Firmen mit potenziell katastrophalen Systemen prüfen darf. Langfristig solle sie auch begrenzen, wie intelligent KI im Vergleich zum Menschen werden darf. OpenAI bevorzugt bundesweite Regeln statt einzelner Gesetze der Bundesstaaten. Anthropic-Chef Dario Amodei hatte zuvor ähnliche Forderungen erhoben.",
+      "warum_wichtig": "Die beiden größten KI-Labore fordern nun beide staatliche Aufsicht, was die Chancen auf ein US-Bundesgesetz erhöht.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-ki-2",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "Gericht in Amsterdam verbietet Meta den Verkauf der KI-Brillen in den Niederlanden",
+      "text": "Das Bezirksgericht Amsterdam hat Meta per einstweiliger Verfügung den Verkauf seiner Kamerabrillen mit sofortiger Wirkung untersagt, weil sie heimliche Aufnahmen im großen Stil ermöglichen. Zudem darf Meta Aufnahmen von Menschen in den Niederlanden weder verarbeiten noch für das Training von KI-Modellen nutzen. Bei Verstößen drohen ab dem 18. Jänner 100.000 Euro Bußgeld pro Tag, bis zu zehn Millionen Euro insgesamt. Meta hat Berufung angekündigt.",
+      "warum_wichtig": "Es ist das erste Verkaufsverbot für KI-Brillen in der EU und könnte andere Gerichte und Datenschutzbehörden beeinflussen.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451946/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-ki-3",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "Aufgaben-App Things lässt sich per MCP mit Claude und ChatGPT verbinden",
+      "text": "Die Aufgaben-App Things, Apples Mac-App des Jahres 2026, unterstützt ab Version 3.26 als öffentliche Beta das Model Context Protocol. Claude und andere KI-Assistenten können damit Aufgaben und Listen anlegen und organisieren. Ein lokaler Server auf dem Mac erlaubt auch Lesezugriff, ein Cloud-Server kann unterwegs nur Einträge erstellen und ändern.",
+      "warum_wichtig": "Wer Things nutzt, kann Aufgaben jetzt direkt im Gespräch mit Claude verwalten, auch vom Handy aus.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-wirtschaft-1",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "Trump will das umstrittene Chip-Exportgesetz unterschreiben",
+      "text": "US-Präsident Trump kündigte im Sender NBC an, das vom Kongress beschlossene Gesetz zur Kontrolle von Chip-Exporten zu unterzeichnen, obwohl es „viele Probleme verursachen kann“. Es gibt dem Kongress mehr Kontrolle über den Export von KI-Chips und verpflichtet Firmen, den Vertriebsweg lückenlos zu dokumentieren. Die verlängerte Zollpause mit China gilt laut einem US-Regierungsvertreter nicht für Exportkontrollen, Peking droht mit Vergeltung, die EU behält sich Gegenmaßnahmen vor.",
+      "warum_wichtig": "Das Gesetz trifft Chiphersteller und Verbündete wie die Niederlande und Japan und birgt Konfliktstoff mit China und der EU.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451969/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-wirtschaft-2",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "Imperial Brands will Übernahme durch Altria und Japan Tobacco annehmen, rund 36 Milliarden Euro",
+      "text": "Der Verwaltungsrat des britischen Tabakkonzerns Imperial Brands ist laut eigener Mitteilung geneigt, das fünfte Angebot von Altria, dem Hersteller von Marlboro in den USA, und Japan Tobacco zu empfehlen. Geboten werden 40 Pfund je Aktie in bar, insgesamt etwa 30 Milliarden Pfund. Die endgültige Entscheidung soll bis 15. Jänner fallen, die Aktie stieg um rund fünf Prozent. Bei Zustimmung verlässt Imperial den Londoner Leitindex FTSE 100.",
+      "warum_wichtig": "Der Zusammenschluss würde einen der größten Tabakkonzerne der Welt schaffen und ist die nächste große Übernahme eines britischen Börsenunternehmens in diesem Jahr.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355876/marlboro-konzern-will-gauloises-und-co-uebernehmen"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-wirtschaft-3",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "USA planen Flüssiggaslieferungen an Europa im Wert von 45 Milliarden Dollar",
+      "text": "Laut dem US-Botschafter in Belgien, Bill White, wollen die USA in den kommenden 13 Jahren Flüssigerdgas im Wert von 45 Milliarden Dollar nach Europa liefern und damit russische Importe ersetzen. Diese fallen ab 1. Jänner durch EU-Sanktionen weg. Die Pläne sollen in den kommenden Tagen vorgestellt werden, die Angaben stammen aus einem Bericht der Financial Times.",
+      "warum_wichtig": "Europa ersetzt russisches Gas damit stärker durch US-Gas, wie es das Handelsabkommen mit den USA vorsieht.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451956/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/energie-usa-planen-offenbar-grosse-lng-lieferungen-nach-europa/100280121.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-tirol-1",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "Große Lawinengefahr in fast ganz Tirol, Straßensperren möglich",
+      "text": "Der Tiroler Lawinenwarndienst hebt die Gefahr in fast ganz Tirol bis Freitag auf Stufe vier von fünf und erwartet viele spontane und auch große Lawinen. In höheren Lagen fällt teils mehr als ein Meter Neuschnee, in tieferen Lagen drohen Überflutungen und Rutschungen. Das Land rät, gesicherte Pisten nicht zu verlassen und nicht notwendige Fahrten zu verschieben. Am Heiligen Abend galt auf einigen Straßen bereits Kettenpflicht, kurzfristige Sperren sind möglich.",
+      "warum_wichtig": "Wer über die Feiertage Ski fährt oder reist, muss mit Sperren und Einschränkungen rechnen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3385007/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949835/viel-regen-und-schnee-in-tirol-strassensperren-und-kettenpflicht-am-heiligen-abend"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-tirol-2",
+      "datum": "2026-12-24",
+      "datum_bis": null,
+      "titel": "Streit um Gewerbegebiet Unterbürg in St. Johann endet mit Grundstückstausch",
+      "text": "Das umstrittene, 7,5 Hektar große Gewerbegebiet Unterbürg bei St. Johann in Tirol wird nicht umgesetzt. Stattdessen wird ein bestehendes Gewerbegebiet erweitert, die Fläche bleibt landwirtschaftliche Vorsorgefläche. Ein Teil geht an die Landeslehranstalt Weitau, die dafür zwei Hektar für eine neue Volksschule abtritt. Laut Tiroler Tageszeitung kosten die Grundstücksgeschäfte 14,5 Millionen Euro, die der Bodenfonds vorfinanziert.",
+      "warum_wichtig": "Nach einer Volksbefragung 2025 mit 56 Prozent Nein ist der jahrelange Streit damit beendet und die Gemeinde bekommt Platz für eine Schule.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3384932/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949833/unterbuerg-ist-geschichte-grundstuecks-deals-kosten-14-5-millionen-euro"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
