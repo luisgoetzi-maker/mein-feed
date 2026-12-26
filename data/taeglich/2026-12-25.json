@@ -1,0 +1,159 @@
+{
+  "format": "taeglich",
+  "titel": "Freitag, 25. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-25",
+    "bis": "2026-12-25"
+  },
+  "erschienen": "2026-12-26T03:08:36+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "startups"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-25-weltpolitik-1",
+      "datum": "2026-12-25",
+      "datum_bis": null,
+      "titel": "Finnland: Abgeschossenes Flugobjekt war wohl ein russischer Marschflugkörper",
+      "text": "Präsident Alexander Stubb sagte am Freitag, die am Mittwoch rund 20 Kilometer nordöstlich von Pihtipudas abgeschossene Rakete sei sehr wahrscheinlich ein mit Sprengstoff bestückter russischer Marschflugkörper vom Typ Ch-101 gewesen. Nach seinen Angaben gibt es keinen Hinweis auf einen gezielten Angriff auf Finnland, der russische Botschafter wurde laut tagesschau einbestellt. Der Vorfall wird von Fachleuten als mögliche Eskalation im hybriden Krieg gedeutet.",
+      "warum_wichtig": "Es ist ein seltener Fall, dass ein Nato-Land eine russische Waffe über eigenem Gebiet abfängt, und die Nato-Partner beschäftigen sich damit.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452000/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355898/finnland-sieht-hinter-russischem-marschflugkoerperskeinen-gezielten-angriff-noch-nicht?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-weltpolitik-2",
+      "datum": "2026-12-25",
+      "datum_bis": null,
+      "titel": "Ukraine und Russland: Erste Weihnachtswaffenruhe endet, Kiew wird danach beschossen",
+      "text": "Die erste von drei vereinbarten Waffenruhen ist am Freitagabend ausgelaufen. Beide Seiten warfen einander zuvor Hunderte Verstöße vor; ukrainischen Angaben zufolge starben mindestens vier Zivilisten. Rund eine Stunde nach Ende der Feuerpause meldete Kiew laut Bürgermeister Klitschko einen Angriff mit ballistischen Raketen. Die nächsten Waffenruhen sind für den 31. Dezember und 1. Jänner sowie den 6. und 7. Jänner geplant.",
+      "warum_wichtig": "Die Feuerpause brachte dem Hinterland kurz Ruhe, hielt aber nicht über ihr Ende hinaus.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452026/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-politik-1",
+      "datum": "2026-12-25",
+      "datum_bis": null,
+      "titel": "Bund, Länder und Gemeinden wollen Ganztagsschulen ab 2031 kostenlos anbieten",
+      "text": "Die Reformpartnerschaft hat sich darauf geeinigt, Ganztagsschulen deutlich auszubauen und ab 2031 gratis anzubieten. Laut Bildungsminister Christoph Wiederkehr sollen auch Ferienbetreuung ausgebaut und ein gemeinsames Dienstrecht für rund 40.000 Beschäftigte geschaffen werden. Eine Finanzierungsvereinbarung im Finanzausgleich fehlt noch, und laut ORF haben nicht alle Länder zugestimmt; die Gewerkschaft reagierte skeptisch.",
+      "warum_wichtig": "Bisher besucht nur etwa ein Drittel der Kinder in den betroffenen Schulstufen eine ganztägige Betreuung, Eltern würden entlastet.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451995/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355889/ganztagsschule-reformpartnerschaft-will-auch-mehr-ferienbetreuung?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-wirtschaft-1",
+      "datum": "2026-12-25",
+      "datum_bis": null,
+      "titel": "KI-Chip-Exportgesetz: China droht mit Gegenmaßnahmen, ASML unter Druck",
+      "text": "Präsident Trump will das vom Kongress fast einstimmig beschlossene Gesetz zur Verschärfung der Exportkontrollen für KI-Chips unterzeichnen, obwohl er laut eigener Aussage dadurch viele Probleme erwartet. Peking sieht laut heise einen Verstoß gegen das Busan-Abkommen und erwägt laut Reuters weitreichende Beschränkungen bis hin zu einem Exportverbot für seltene Erden. Der niederländische Chipausrüster ASML erzielt rund ein Viertel seines Umsatzes in China.",
+      "warum_wichtig": "Der Streit gefährdet die erst am Mittwoch um sechs Monate verlängerte Zollpause zwischen den USA und China und trifft auch europäische Zulieferer.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000355885/china-droht-den-usa-trump-will-doch-exportkontrollen-fuer-ki-chips?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-tirol-1",
+      "datum": "2026-12-25",
+      "datum_bis": null,
+      "titel": "Große Lawinengefahr: Orte abgeschnitten, Straßen und Skigebiete gesperrt",
+      "text": "Nach bis zu 80 Zentimetern Neuschnee gilt in weiten Teilen Tirols Lawinenwarnstufe 4 von 5. Prägraten in Osttirol mit über 1.100 Menschen ist von der Straße abgeschnitten, ebenso Obergurgl und Zwieselstein im Ötztal zeitweise; gesperrt waren unter anderem die Zillertalstraße zwischen Finkenberg und Ginzling und die Virgentalstraße. Der Stubaier Gletscher, der Kaunertaler Gletscher und die Mutterer Alm blieben zu. Für Samstag rechnet die Gemeinde Prägraten nicht mit einer Öffnung, der Lawinenwarndienst rät zu großer Zurückhaltung.",
+      "warum_wichtig": "Gäste und Einheimische in den betroffenen Tälern sitzen fest, und am sonnigen Stefanitag drohen Lawinenunfälle im Gelände.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3385070/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949872/heftige-schneefaelle-in-tirol-orte-abgeschnitten-strassen-und-skigebiete-gesperrt"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-tirol-2",
+      "datum": "2026-12-25",
+      "datum_bis": null,
+      "titel": "Pill: Volles Rückhaltebecken bedroht Siedlung, Häuser geräumt",
+      "text": "In Pill im Bezirk Schwaz hat ein volles Rückhaltebecken am Freitagabend zur Gefahr einer Hangrutschung geführt. Unterhalb liegt eine Siedlung mit rund zehn Häusern, drei bis vier davon wurden laut Feuerwehr geräumt. Weil der Hang weiter abbricht, ist ein Einsatz im Becken zu gefährlich; ein Landesgeologe will die Lage am Samstag um 8 Uhr beurteilen.",
+      "warum_wichtig": "Bewohner mussten über Weihnachten ihre Häuser verlassen, und die Lage kann sich bei weiterem Regen verschärfen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3385111/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949894/hangrutsch-nach-starkem-regen-wohnhaus-in-pill-betroffen-bewohner-in-sicherheit"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
