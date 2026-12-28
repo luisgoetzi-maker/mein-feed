@@ -1,0 +1,223 @@
+{
+  "format": "taeglich",
+  "titel": "Sonntag, 27. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-27",
+    "bis": "2026-12-27"
+  },
+  "erschienen": "2026-12-28T03:08:46+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "politik",
+    "startups"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-27-weltpolitik-1",
+      "datum": "2026-12-27",
+      "datum_bis": null,
+      "titel": "Serbien wählt Studentenlisten-Kandidat Saičić mit 83,7 Prozent zum Präsidenten",
+      "text": "Radomir Saičić, Chemieprofessor und Kandidat der Studentenliste, erhielt laut der Wahlbeobachtungs-NGO CRTA 83,7 Prozent der Stimmen, eine Stichwahl ist nicht nötig. Der Sozialist Ivica Dačić kam auf 9,2 Prozent, die Fortschrittspartei SNS von Ex-Präsident Aleksandar Vučić boykottierte die Wahl. Die Beteiligung lag laut CRTA bei 33,2 Prozent, bei der Parlamentswahl im Oktober waren es 69 Prozent. Die Studentenbewegung hat den Ökonomen Dejan Šoškić als Premier nominiert, er will bis Mitte Jänner sein Kabinett vorstellen.",
+      "warum_wichtig": "Nach der Parlamentswahl im Oktober besetzt die Studentenbewegung nun auch das Präsidentenamt und löst die Ära Vučić ab.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452158/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356018/geringe-beteiligung-bei-serbischer-pr228sidentenwahl?ref=rss"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/radomir-saii-gewinnt-praesidentenwahl-in-serbien-triumphal-accg-201808132.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-weltpolitik-2",
+      "datum": "2026-12-27",
+      "datum_bis": null,
+      "titel": "Ukraine setzt eigene ballistische Raketen ein, Selenskyj warnt vor Großangriff vor Neujahr",
+      "text": "Nach dem Ende der Weihnachtswaffenruhe griff Russland laut Selenskyj mit mindestens elf ballistischen Raketen und Dutzenden Drohnen an, vor allem Energieanlagen; in Kiew sind laut Selenskyj rund 3.000 Wohnblöcke ohne Heizung. Laut tagesschau starben bei den Angriffen am Sonntag mindestens zwölf Menschen. Die Ukraine beschoss laut Selenskyj eine russische Fabrik für Bauteile von Iskander- und Kinschal-Raketen, erstmals auch mit selbst entwickelten ballistischen Raketen. Selenskyj sagt, die Geheimdienste hätten klare Hinweise auf einen massiven russischen Angriff kurz vor Neujahr; eine zweitägige Waffenruhe soll in der Nacht auf Silvester beginnen.",
+      "warum_wichtig": "Heizung und Strom in Kiew sind im Winter bedroht, und die Ukraine kann nun mit eigenen ballistischen Raketen Rüstungsfabriken in Russland treffen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452123/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/jetzt/livebericht/3000000355956/kurz-nach-waffenruhe-ende-explosionen-in-kyjiw-gemeldet?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-weltpolitik-3",
+      "datum": "2026-12-27",
+      "datum_bis": null,
+      "titel": "Iran will Atomprogramm fortsetzen, Uran soll im Land bleiben; Vance soll Gespräche angeboten haben",
+      "text": "Der Chef der iranischen Atomenergiebehörde, Mohammed Eslami, sagte laut Staatsmedien, die Atomaktivitäten würden \"stärker als zuvor\" fortgesetzt, eine Verlagerung des angereicherten Urans ins Ausland sei \"keinesfalls\" ein Thema. Ein ranghoher iranischer Vertreter erklärte laut Reuters, US-Vizepräsident Vance habe vor drei Wochen direkte Gespräche vorgeschlagen, die Einladung habe eine WhatsApp-Nummer enthalten. Teheran hat laut dem Bericht noch nicht geantwortet, eine US-Stellungnahme lag nicht vor, die Angabe ist unabhängig nicht bestätigt.",
+      "warum_wichtig": "Die harte Linie im Atomstreit und das unbestätigte Gesprächsangebot zeigen, wie weit Teheran und Washington nach den jüngsten Angriffen von einer Lösung entfernt sind.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452149/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356000/iran-will-atomaktivitaeten-staerker-als-zuvor-fortsetzen?ref=rss"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356020/iranischer-vertreter-vance-schlug-direkte-gespr228che-vor?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-ki-1",
+      "datum": "2026-12-27",
+      "datum_bis": null,
+      "titel": "Google schränkt Gemini-Modelle Carbon und Neon bei Angriffen auf Verschlüsselung ein",
+      "text": "Google Deepmind führt für seine neuesten Gemini-Modelle Carbon und Neon Sperren ein, die Anfragen zum Brechen weit verbreiteter Verschlüsselungsverfahren blockieren. Zudem verbietet die Nutzungsrichtlinie ausdrücklich, die Sicherheit gängiger Kryptografie mit den Modellen zu schwächen. Entwickler und Forscher dürfen Gemini weiter nutzen, um Code auf Post-Quanten-Kryptografie umzustellen. Google räumt ein, dass das Modell einzelne legitime Anfragen fälschlich ablehnen kann.",
+      "warum_wichtig": "Nachdem Anthropic und OpenAI im Dezember Schwächen in verbreiteter Kryptografie gemeldet haben, folgt nun auch Google mit Schutzmaßnahmen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-wirtschaft-1",
+      "datum": "2026-12-27",
+      "datum_bis": null,
+      "titel": "Trump unterschreibt Chip-Exportgesetz nicht, lässt es aber ohne Unterschrift in Kraft treten",
+      "text": "Trump schrieb auf Truth Social, das Gesetz sei unnötig und schade den Beziehungen zu China erheblich, er werde es aber nicht per Veto stoppen. Am Heiligen Abend hatte er laut NBC noch gesagt, er werde unterzeichnen. Das Gesetz verbietet Nvidia und anderen Herstellern, neue KI-Chip-Generationen nach China und in einige weitere Länder zu liefern, und gibt dem Kongress mehr Aufsicht über ältere Modelle wie den Nvidia H200. Chinas Handelsministerium droht mit \"entschlossenen Gegenmaßnahmen\", laut Reuters erwägt Peking neue Beschränkungen bei Seltenen Erden.",
+      "warum_wichtig": "Das Gesetz trifft Nvidia und europäische Zulieferer wie ASML und erhöht das Risiko einer chinesischen Antwort bei Seltenen Erden.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452172/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/usa-trump-laesst-gesetz-zu-chip-exporten-ohne-seine-unterschrift-in-kraft-treten/29669594.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-wirtschaft-2",
+      "datum": "2026-12-27",
+      "datum_bis": null,
+      "titel": "Trane kauft Kühlspezialisten Baltimore Aircoil für 6,75 Milliarden Dollar",
+      "text": "Der Klimatechnik-Konzern Trane übernimmt Baltimore Aircoil vom Eigentümer Amsted für 6,75 Milliarden Dollar, bezahlt aus Barmitteln und neuen Schulden. Das Unternehmen baut Kühltürme und Kühler, seine wichtigsten Kunden sind Betreiber von Rechenzentren und Hyperscaler. Trane hatte dieses Jahr bereits LiquidStack, Stellar Energy Americas und Cancoil gekauft. Der Abschluss wird im späten zweiten Quartal 2027 erwartet.",
+      "warum_wichtig": "Kühlung wird zum Engpass beim Ausbau von KI-Rechenzentren, und Trane will dafür das komplette Angebot aus einer Hand liefern.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/sfr-bouygues-iliad-orange-plus-9-more-ma-deals/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-tirol-1",
+      "datum": "2026-12-27",
+      "datum_bis": null,
+      "titel": "Vierschanzentournee startet am Montag, erstmals mit Frauen und Flutlicht am Bergisel",
+      "text": "Die 75. Vierschanzentournee beginnt am Montag, den 28. Dezember. Erstmals springen auch die Frauen mit. Das Springen am Bergisel in Innsbruck folgt Anfang Jänner, laut Terminübersichten am 2. und 3. Jänner; dafür wurde dort erstmals eine Flutlichtanlage gebaut, die Kosten lagen laut Land Tirol bei voraussichtlich 4,8 Millionen Euro. Mit Raffael Zimmermann aus Mils springt ein Tiroler als Ersatz für den verletzten Jonas Schuster im Weltcup.",
+      "warum_wichtig": "Die Veranstaltung am Bergisel bringt Verkehr und Andrang nach Innsbruck, die Flutlichtanlage macht dort erstmals Abendspringen möglich.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949972/eine-premiere-kommt-selten-allein-was-man-ueber-die-75-tournee-wissen-muss"
+        },
+        {
+          "name": "Land Tirol",
+          "url": "https://www.tirol.gv.at/presse/meldungen/meldung/flutlicht-am-bergisel-ebnet-weg-fuer-frauen-vierschanzentournee/"
+        },
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3385122/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-tirol-2",
+      "datum": "2026-12-27",
+      "datum_bis": null,
+      "titel": "Pill: Bewohner von sechs Häusern dürfen frühestens am Montag zurück",
+      "text": "Das Rückhaltebecken in Pill ist übervoll, ein Bagger räumt Geröll hinter den Häusern und das Becken aus, die Feuerwehr überwacht die Arbeiten. Die Bewohner der sechs Häuser unterhalb des Beckens bleiben vorerst evakuiert, weil der Hang noch durchnässt ist. Laut tirol.ORF.at dürfen sie frühestens am Montag zurückkehren, die Zufahrtsstraße ist fertig. Die Straße in die Wattener Lizum ist nach einem Steinschlag am Samstagabend wieder offen.",
+      "warum_wichtig": "Die Evakuierten können ihre Häuser weiter nicht nutzen, solange der Hang nicht abgetrocknet ist.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3385175/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30949959/entspannung-in-pill-evakuierte-bewohner-duerfen-auf-baldige-rueckkehr-in-ihre-haeuser-hoffen"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
