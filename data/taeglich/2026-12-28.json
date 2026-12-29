@@ -1,0 +1,244 @@
+{
+  "format": "taeglich",
+  "titel": "Montag, 28. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-28",
+    "bis": "2026-12-28"
+  },
+  "erschienen": "2026-12-29T03:08:45+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "startups"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-28-weltpolitik-1",
+      "datum": "2026-12-28",
+      "datum_bis": null,
+      "titel": "USA greifen Militäranlage in Kuba an, Havanna bricht die Beziehungen ab",
+      "text": "In der Nacht auf Montag haben vier US-Kampfjets vom Typ F-35 laut Generalstabschef Dan Caine ein Lager eines Marinestützpunkts in Havanna bombardiert. Präsident Trump spricht von einem Schlag gegen Angriffsdrohnen und nennt Kuba eine direkte Bedrohung, Belege legte er laut Standard nicht vor. Kuba weist das zurück und bricht die diplomatischen Beziehungen zu den USA ab. Außenminister Rubio soll am Montag und Dienstag Gespräche mit Havanna führen, Kuba sagt, es habe keinen Kontakt gegeben, Trump warnt, man sei noch nicht fertig.",
+      "warum_wichtig": "Ein US-Angriff auf einen Staat in der Karibik trifft die Beziehungen weit über Kuba hinaus: Russland, China und der Iran verurteilen ihn, und der UN-Sicherheitsrat hat auf Antrag Chinas und Russlands eine Sondersitzung angesetzt.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452229/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/jetzt/livebericht/3000000356044/usa-greifen-militaeranlage-in-kuba-an-trump-will-angriffswaffen-getroffen-haben?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-weltpolitik-2",
+      "datum": "2026-12-28",
+      "datum_bis": null,
+      "titel": "Putin räumt russischen Marschflugkörper über Finnland ein",
+      "text": "Der russische Präsident Putin hat in einem von ihm angestoßenen Telefonat mit seinem finnischen Amtskollegen Stubb bestätigt, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen ist. Er sprach von einer technischen Störung und äußerte Bedauern. Stubb betonte die Schwere des Vorfalls und sagte, so etwas dürfe sich nicht wiederholen. Die finnische Luftwaffe hatte das Flugobjekt in der Vorwoche abgeschossen.",
+      "warum_wichtig": "Moskau bestätigt damit, was Finnland zuvor vermutet hatte: dass das abgeschossene Flugobjekt ein russischer Marschflugkörper war.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452249/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-weltpolitik-3",
+      "datum": "2026-12-28",
+      "datum_bis": null,
+      "titel": "Spanien: König beginnt Gespräche zur Regierungsbildung, Feijóo vor dem Machtwechsel",
+      "text": "Nach der vorgezogenen Wahl vom 29. November hat König Felipe VI. am Montag die Konsultationen aufgenommen und zunächst Vertreter kleinerer Parteien empfangen. Bis Dienstag sollen acht Politiker angehört werden, mehrere Regionalparteien, darunter katalanische Separatisten, lehnten die Teilnahme ab. Die Konservativen unter Alberto Núñez Feijóo haben die Wahl gewonnen und kommen mit der rechtspopulistischen Vox und der Regionalpartei UPN laut Handelsblatt auf 186 von 350 Sitzen. Offen ist, ob Vox in die Regierung eintritt oder eine Minderheitsregierung nur stützt.",
+      "warum_wichtig": "Nach gut achteinhalb Jahren steht in Spanien ein Machtwechsel von Pedro Sánchez zu einer Regierung an, die auf Vox angewiesen sein dürfte.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/nach-der-vorgezogenen-wahl-spaniens-koenig-beginnt-gespraeche-zur-regierungsbildung/100280674.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452242/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-politik-1",
+      "datum": "2026-12-28",
+      "datum_bis": null,
+      "titel": "Teilpension: bisher nur 542 Anträge statt der erwarteten 10.000 pro Jahr",
+      "text": "Die zu Jahresbeginn eingeführte Teilpension wird kaum genutzt: Bisher gab es laut ORF nur 542 Anträge, die Regierung war von rund 10.000 pro Jahr ausgegangen. Die eingeplanten Einsparungen dürften damit nicht erreicht werden, laut Standard fehlt das Geld im Budget.",
+      "warum_wichtig": "Die Regierung hat bei der Pensionsreform mit Einsparungen gerechnet, die jetzt im Budget ausbleiben.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452205/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356122/teilpension-st246223t-weiterhin-auf-kaum-interesse?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ki-1",
+      "datum": "2026-12-28",
+      "datum_bis": null,
+      "titel": "Anthropic schaltet Geräteprüfung in Claude Desktop nach Kritik ab",
+      "text": "Ein Nutzer hatte in Tests der Windows-Version von Claude Desktop ein Prüfmodul namens Umber Finch beschrieben, das 153 Systemabfragen ausführte und auch Tastatur- und Mausaktivität erfasste. Anthropic hat den Test inzwischen abgeschaltet. Ein Anthropic-Mitarbeiter erklärte, die Funktion habe nur bei einzelnen Konten laufen sollen, um Account-Farmen und den verbotenen Weiterverkauf von Claude-Zugängen zu erkennen; Chats seien nicht gelesen worden.",
+      "warum_wichtig": "Es geht um Datenschutz in einer App, die viele direkt nutzen, und Anthropic hat versprochen, eine künftige Prüfung genauer zu erklären.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-geraet-wegen-versteckter-datensammlung-in-claude-apps-in-die-kritik/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ki-2",
+      "datum": "2026-12-28",
+      "datum_bis": null,
+      "titel": "Mistral bestätigt Angriff auf Sandboxes seiner Vibe-Dienste, Nutzer erst nach sieben Wochen informiert",
+      "text": "Unbekannte griffen auf Sandboxes von Mistrals Vibe Code und Vibe Work zu, die am 3. und 4. November angelegt wurden. Mistral kann bisher nicht sagen, ob Quellcode, Dokumente, Sitzungsverläufe oder Zugangsdaten kopiert wurden. Betroffene Nutzer wurden erst am 24. Dezember per E-Mail informiert. Sie sollten Passwörter und API-Schlüssel, die sie dort verwendet haben, sofort ersetzen.",
+      "warum_wichtig": "Wer in diesen KI-Sandboxes Schlüssel oder Passwörter hinterlegt hatte, muss sie ersetzen, weil damit Zugriff auf andere Systeme möglich wäre.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/mistral-cyber-attacke-vibe-sandbox/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ki-3",
+      "datum": "2026-12-28",
+      "datum_bis": null,
+      "titel": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab",
+      "text": "Die Verbraucherzentrale Niedersachsen beanstandet Klauseln in den Nutzungsbedingungen von Metas KI-Agent Muse als unangemessen benachteiligend. Kritisiert werden unklare Regeln zu persönlichen Inhalten, mögliche rückwirkende Gebühren, Mängel beim Datenschutz und ein fehlendes Impressum.",
+      "warum_wichtig": "Meta hat den Agenten erst in der Vorwoche gestartet und muss nun möglicherweise die Bedingungen ändern.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/it-internet/soziale-medien-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab/100280696.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-wirtschaft-1",
+      "datum": "2026-12-28",
+      "datum_bis": null,
+      "titel": "Commerzbank-Aufsichtsrat wehrt sich gegen Abwahl von neun Mitgliedern durch Unicredit",
+      "text": "Unicredit will bei einer außerordentlichen Hauptversammlung am 4. Februar neun der zehn Aktionärsvertreter im Commerzbank-Aufsichtsrat abwählen lassen. Der Aufsichtsrat hält das nicht für geboten, warnt vor zu großem Einfluss der Mailänder Bank und davor, dass ein plötzlicher Wechsel die Arbeitsfähigkeit des Gremiums gefährden könnte.",
+      "warum_wichtig": "Die Abstimmung im Februar entscheidet, ob Unicredit die Kontrolle über den Aufsichtsrat der Commerzbank bekommt.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356161/commerzbank-aufsichtsrat-bleibt-auf-konfrontationskurs-zu-unicredit?ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-wirtschaft-2",
+      "datum": "2026-12-28",
+      "datum_bis": null,
+      "titel": "Singapur klagt Nvidia-Kunden Megaspeed wegen Server-Weitergabe an",
+      "text": "Die Polizei in Singapur hat den Cloud-Anbieter Megaspeed angeklagt, der sich mit anderen verschworen haben soll, 576 Server mit Nvidia-Chips im Wert von knapp 162 Millionen Dollar unrechtmäßig weiterzugeben. Zwei Firmen sollen beim Kauf falsche Angaben zum Empfänger gemacht haben. Ob die Server nach China gelangten, ließ die Polizei offen. Megaspeed weist frühere Verstöße gegen US-Exportkontrollen zurück.",
+      "warum_wichtig": "Der Fall zeigt, wie schwer sich die US-Exportkontrollen für KI-Chips durchsetzen lassen, während in Washington gerade ein verschärftes Chip-Gesetz in Kraft tritt.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Singapur-klagt-frueheren-Nvidia-Kunden-Megaspeed-an-11572437.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-tirol-1",
+      "datum": "2026-12-28",
+      "datum_bis": null,
+      "titel": "Fernpasstunnel: Landesverwaltungsgericht weist Beschwerde der Umweltinitiativen ab",
+      "text": "Das Landesverwaltungsgericht Tirol hat die Beschwerde von verkehrswende.at und der Bürgerinitiative Lebensraum Gurgltal, Außerfern und Mieminger Plateau gegen den positiven naturschutzrechtlichen Bescheid zum Fernpasstunnel abgewiesen. Die Fernpassstraße GmbH bereitet nun alle Schritte für einen raschen Baustart vor, einen Termin nennt sie nicht. Die Initiative hält das Urteil für rechtlich falsch und fordert Ausgleichsflächen.",
+      "warum_wichtig": "Eine der wichtigsten Hürden für das Großprojekt an der Fernpassroute ist damit genommen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3385324/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
