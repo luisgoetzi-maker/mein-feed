@@ -1,0 +1,278 @@
+{
+  "format": "taeglich",
+  "titel": "Dienstag, 29. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-29",
+    "bis": "2026-12-29"
+  },
+  "erschienen": "2026-12-30T03:08:35+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "startups"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-29-weltpolitik-1",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "UN-Sicherheitsrat berät über US-Angriff auf Kuba, Zweifel an Washingtons Begründung wachsen",
+      "text": "Nach dem US-Angriff auf Havanna vom Montag kam der UN-Sicherheitsrat auf Antrag Russlands und Chinas zu einer Sondersitzung zusammen. UN-Generalsekretär Guterres nannte den Angriff laut tagesschau einen Verstoß gegen das Völkerrecht. Der US-Botschafter Waltz legte Karten und Fotos von Drohnenbooten vor, die sich unabhängig nicht überprüfen ließen; Experten bezweifeln laut tagesschau, dass Kuba eine solche Bedrohung darstellt. Großbritannien erklärte, den Einsatz nicht zu unterstützen, und Panama bot sich als Ort für Gespräche an.",
+      "warum_wichtig": "Mit dem Veto der USA im Sicherheitsrat bleibt die Kritik folgenlos, doch der Druck auf Washington wächst, auch im künftig demokratisch kontrollierten US-Kongress.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452309/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-weltpolitik-2",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "Spanien: Vox sichert Feijóo die Mehrheit, König erteilt Auftrag zur Regierungsbildung",
+      "text": "König Felipe VI. hat den Chef der konservativen Volkspartei, Alberto Núñez Feijóo, mit der Regierungsbildung beauftragt. Vox-Chef Abascal kündigte an, dass alle 52 Abgeordneten seiner Partei für Feijóo stimmen. Damit kommt das rechte Lager auf 186 von 350 Sitzen. Offen ist, ob Vox in die Regierung eintritt oder eine Minderheitsregierung nur stützt.",
+      "warum_wichtig": "Für Pedro Sánchez endet nach gut acht Jahren die Amtszeit, und erstmals seit dem Ende der Diktatur könnte eine rechtsnationale Partei an Spaniens Zentralregierung beteiligt sein.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452317/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-weltpolitik-3",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "Russland und die Ukraine vereinbaren Austausch von je 700 Kriegsgefangenen am 30. und 31. Dezember",
+      "text": "Russland und die Ukraine wollen am 30. und 31. Dezember jeweils 700 Kriegsgefangene austauschen, wie der russische Chefunterhändler Medinski mitteilte. US-Präsident Trump bestätigte die Angaben; der Austausch soll in Belarus stattfinden. Mitte Dezember hatte es bereits den bisher größten Gefangenenaustausch des Krieges gegeben.",
+      "warum_wichtig": "Der Austausch ist eines der wenigen konkreten Ergebnisse der von den USA geführten Friedensbemühungen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452318/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/jetzt/livebericht/3000000356170/ukraine-stromausfaelle-in-neun-regionen-nach-russischen-angriffen?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-politik-1",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "Österreich und Portugal planen Pandur-Geschäft über 1,1 Milliarden Euro",
+      "text": "Laut einem Ministerratsvortrag wollen Österreich und Portugal die Modernisierung der Pandur-Radpanzer gemeinsam beschaffen. Das Auftragsvolumen beträgt laut Verteidigungsministerium 1,1 Milliarden Euro und umfasst die Überholung der portugiesischen Flotte, neue Fahrzeuge und Mörserträgersysteme. Die Regierung will ehestmöglich ein Bundesgesetz dafür vorlegen, damit der Vertrag mit dem Hersteller unterzeichnet werden kann.",
+      "warum_wichtig": "Es wäre ein Rüstungsexport in Milliardenhöhe, der ohne ein vom Nationalrat beschlossenes Gesetz nicht zustande kommt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452338/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356307/214sterreich-paktiert-pandur-gesch228ft-mit-portugal?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-politik-2",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "Deutschland: Spritpreisdeckel gilt ab 6. Jänner, Branche erwartet zugleich steigende Preise",
+      "text": "Die ersten bundesweiten Höchstpreise für Benzin und Diesel gelten ab dem 6. Jänner um 12 Uhr, das Bundeskartellamt veröffentlicht sie erstmals am 5. Jänner. Der Deckel ist bis Ende April befristet und kann bis Ende 2027 verlängert werden. Zum Jahreswechsel läuft aber der Tankrabatt aus, und höhere Beimischungspflichten für Biokraftstoffe kommen dazu. Der Branchenverband Fuels und Energie rechnet deshalb laut Handelsblatt mit bis zu 30 Cent mehr je Liter.",
+      "warum_wichtig": "Autofahrer in Deutschland zahlen ab Jänner trotz Preisdeckel wohl mehr, weil der Deckel erst nach dem Wegfall des Tankrabatts greift.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Neue-Markttransparenzstelle-fuer-Spritpreise-11573149.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/autofahren-verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden/100280916.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-ki-1",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "Claude-App baut per Textbefehl eigene Widgets für iPhone, iPad und Android",
+      "text": "Die Claude-App für iOS, iPadOS und Android kann künftig Widgets für den Startbildschirm aus einem Textbefehl erzeugen. Die Funktion ist im Betatest und für Pro-, Max- und Ultra-Abos verfügbar. Die Widgets können auf freigegebene Apps und vom Nutzer erlaubte Websites zugreifen und sich auch bei geschlossener App alle 15 bis 60 Minuten aktualisieren. Gesundheits-, Finanz- und Fitness-Apps sind vorerst ausgeschlossen, und Erzeugung wie Nutzung verbrauchen Tokens aus dem Abo.",
+      "warum_wichtig": "Wer die Claude-App nutzt, kann sich eigene kleine Anzeigen wie einen Countdown oder eine Terminvorbereitung ohne Programmierkenntnisse bauen lassen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-ki-2",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "Anthropic entschuldigt sich für verdecktes Prüfmodul Umber Finch und löscht die Daten",
+      "text": "Anthropic hat nach massiver Kritik das verdeckte Prüfmodul Umber Finch für alle Nutzer abgeschaltet, die erhobenen Daten gelöscht und eine Entschuldigung veröffentlicht. Die Prüfung lief vom 15. bis 27. Dezember in Claude Desktop und erreichte weniger als zehn Prozent der privaten Konten. Auch die mobilen Claude-Apps enthielten ähnlichen Code, der mit kommenden Updates entfernt wird. Anthropic nennt als Grund koordinierten Kontomissbrauch und verschärft die interne Prüfung vor Freigaben.",
+      "warum_wichtig": "Die Datenerfassung betraf Nutzer ohne ihr Wissen, und mit dem Update ist der Code aus Claude Desktop nun entfernt.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-ki-3",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "Hacker stehlen Code von zwei Google-Modellen Gemini 4 Hydrogen und Carbon",
+      "text": "Ein Angreifer hat am 24. und 25. Dezember über eine Schwachstelle bei Mitarbeiter-Zugangsdaten in eine Gemini-Testumgebung eingegriffen und Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon kopiert. Laut Google gibt es keine Hinweise auf manipulierte Modelle oder Zugriff auf Nutzer- und Trainingsdaten. Der Konzern untersucht den Vorfall mit Strafverfolgern. Die Alphabet-Aktie verlor am Dienstag laut Handelsblatt 1,6 Prozent.",
+      "warum_wichtig": "Es ist ein erfolgreicher Diebstahl von Code aus der Spitzenklasse der KI-Modelle, und Google sieht weitere Versuche gegen KI-Unternehmen.",
+      "themen": [
+        "ki",
+        "wirtschaft"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-wirtschaft-1",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "US-Richterin stoppt Aktien-Derivate ohne Laufzeit von Coinbase, Kalshi und Bitnomial",
+      "text": "Eine Bundesrichterin in Manhattan hat Genehmigungen der Terminmarktaufsicht CFTC für Aktien-Perpetuals gekippt, also Derivate ohne festes Laufzeitende auf einzelne Aktien. Die CFTC hatte sie im November erlaubt und hat nun sieben Tage Zeit, die Anordnung umzusetzen. Laut Richterin Schofield hat die Behörde die Produkte rechtswidrig als Terminkontrakte eingestuft, und Privatanleger könnten zu stark gehebelt handeln.",
+      "warum_wichtig": "Kryptoplattformen dürfen vorerst keine gehebelten Dauer-Derivate auf Aktien anbieten, was klassische Börsen stärkt.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-tirol-1",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "Tirol hebt Einkommensgrenzen der Wohnbauförderung ab 1. Jänner an",
+      "text": "Ab 1. Jänner steigt die Einkommensgrenze für Ein-Personen-Haushalte von 3.800 auf 4.100 Euro und für Zwei-Personen-Haushalte von 6.300 auf 6.700 Euro. Für jede weitere Person erhöht sie sich um 510 statt bisher 480 Euro. Die Berechnungsgrundlage der Wohnbeihilfe steigt von 1.300 auf 1.400 Euro, und die Wohnstarthilfe für unter 35-Jährige wird stärker nach Einkommen gestaffelt.",
+      "warum_wichtig": "Mehr Haushalte aus dem Mittelstand haben ab Jänner Anspruch auf Förderung, und Bezieher von Wohnbeihilfe bekommen mehr.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3385454/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-tirol-2",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "Impfen in Tiroler Apotheken startet voraussichtlich erst im Februar",
+      "text": "Das Gesetz zum Impfen in Apotheken tritt mit Jahresbeginn in Kraft, in Tirol kann es laut Apothekerkammer aber erst im Februar losgehen. Bisher haben über 300 Apothekerinnen und Apotheker die nötige Fortbildung absolviert, rund 100 weitere sind für Kurse im Jänner angemeldet. Zunächst sind die Zeckenimpfung ab 14 Jahren, die Vierfachimpfung gegen Diphtherie, Tetanus, Polio und Keuchhusten sowie die Hepatitis-B-Impfung vorgesehen. Die Ärztekammer lehnt das Impfen in Apotheken ab.",
+      "warum_wichtig": "Wer sich in der Apotheke impfen lassen will, muss in Tirol rund einen Monat länger warten als im Gesetz vorgesehen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3385479/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-tirol-3",
+      "datum": "2026-12-29",
+      "datum_bis": null,
+      "titel": "Pill: Auch die letzten evakuierten Bewohner dürfen nach den Murenabgängen heim",
+      "text": "Nach den Murenabgängen in Pill ist das gefährliche Geröll weggeräumt. Der Bürgermeister hat deshalb die Sperre der beiden letzten betroffenen Häuser aufgehoben. Damit dürfen alle evakuierten Bewohner nach Hause zurückkehren.",
+      "warum_wichtig": "Die Evakuierung, die seit Weihnachten gedauert hat, ist beendet.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30950034/nach-murenabgaengen-in-pill-auch-die-letzten-evakuierten-bewohner-duerfen-nach-hause"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
