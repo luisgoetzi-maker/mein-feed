@@ -1,0 +1,330 @@
+{
+  "format": "taeglich",
+  "titel": "Mittwoch, 30. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-30",
+    "bis": "2026-12-30"
+  },
+  "erschienen": "2026-12-31T03:08:36+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-30-weltpolitik-1",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "USA setzen nach dem Kuba-Angriff auf Gespräche, Havanna dementiert Verhandlungen",
+      "text": "Nach dem US-Militärschlag auf Anlagen im Hafen von Havanna sagt Präsident Trump, Außenminister Rubio spreche „täglich, ja stündlich“ mit kubanischen Vertretern. Kubas Vizeaußenminister Fernández de Cossio widerspricht: Es gebe weder Verhandlungen noch einen geregelten Dialog, nur Kommunikation. Präsident Díaz-Canel hatte zuvor die diplomatischen Beziehungen zu den USA abgebrochen, zeigt sich aber grundsätzlich verständigungsbereit. Papst Leo äußert große Sorge, und die deutsche Bundesregierung rückt laut tagesschau deutlicher von Washington ab.",
+      "warum_wichtig": "Ob aus dem Militärschlag ein Verhandlungsprozess oder eine weitere Eskalation wird, entscheidet sich in diesen Tagen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452440/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356408/papst-leo-in-grosser-sorge-um-lage-der-menschen-in-kuba"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-weltpolitik-2",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "Zweite Waffenruhe in der Ukraine beginnt nach schweren Angriffen und Gefangenenaustausch",
+      "text": "Seit Mittwoch 22.01 Uhr gilt in der Ukraine eine 48-stündige Waffenruhe, die zweite von drei vereinbarten Feuerpausen. Kurz davor griff Russland laut Präsident Selenskyj mit 15 ballistischen Raketen, bis zu 40 Marschflugkörpern und etwa 350 Drohnen an, große Teile von Kiew waren ohne Strom. In der russischen Stadt Lgow starben nach russischen Angaben bei einem ukrainischen Angriff mindestens 18 Menschen. Parallel läuft der größte Gefangenenaustausch des Krieges: Am Mittwoch kamen je 350 Gefangene frei, am Silvestertag folgen nochmals so viele, ein weiterer Austausch ist für den 7. Jänner vereinbart.",
+      "warum_wichtig": "Die Feuerpause und der Austausch sind die greifbarsten Ergebnisse der US-Vermittlung, ihre Haltbarkeit ist aber unsicher.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356421/russland-griff-die-ukraine-einmal-mehr-direkt-vor-einer-kampfpause-besonders-hart-an"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452433/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-weltpolitik-3",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "Frankreich meldet Cyberangriffe von beispiellosem Ausmaß, auch Italien stark betroffen",
+      "text": "Premier Sébastien Lecornu spricht von einer Welle von Cyberangriffen „von beispielloser Intensität“ und warnt vor weiteren Unterbrechungen staatlicher Dienste. In der Nacht auf Mittwoch wurden die Website der Nationalversammlung und die Seite zu den Parlamentswahlen gehackt, die Pariser Staatsanwaltschaft ermittelt. In Italien zählten die Behörden zwischen dem 23. und 28. Dezember 101 bestätigte Vorfälle, im Vorjahreszeitraum waren es sechs. Lecornu macht künstliche Intelligenz für eine Industrialisierung der Angriffe verantwortlich.",
+      "warum_wichtig": "Die Angriffe häufen sich in ganz Europa und treffen zunehmend Staat und Banken.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452423/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-politik-1",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "Brandanschlag auf die SPÖ-Zentrale in Wien, Staatsschutz ermittelt",
+      "text": "In der Nacht auf Mittwoch wurde ein Fenster der SPÖ-Zentrale in der Löwelstraße eingeschlagen und ein brennender Kanister in ein Servicebüro geworfen. Ein Polizist des Objektschutzes bemerkte den Brand gegen 2.45 Uhr, verletzt wurde niemand. Die Polizei geht von Brandstiftung aus, neben dem Landeskriminalamt ermittelt der Staatsschutz. Bundespräsident Van der Bellen, Innenminister Karner und alle Parteien verurteilten die Tat.",
+      "warum_wichtig": "Ein Anschlag auf eine Parteizentrale trifft den demokratischen Wettbewerb selbst und führt zu einer seltenen Einigkeit aller Parteien.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356347/brandstiftung"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452404/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-politik-2",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "Pistorius ließ geheimen Bundeswehr-Operationsplan vor AfD-Regierungsübernahme aus Sachsen-Anhalt holen",
+      "text": "Laut Spiegel hat der Militärische Abschirmdienst im November den mehr als tausend Seiten starken „Operationsplan Deutschland“ aus dem Innenministerium in Magdeburg abgeholt. Der Plan enthält Standorte, Transportwege und die Verlegung von Nato-Truppen an die Ostflanke. Verteidigungsminister Pistorius wollte verhindern, dass eine AfD-geführte Landesregierung Zugriff auf die Details bekommt. Die neue Landesregierung wollte sich nicht äußern.",
+      "warum_wichtig": "Der Bund zieht wegen der AfD-Regierung Geheimschutz-Unterlagen aus einem Bundesland ab, ein Vorgang mit Folgen für die Zusammenarbeit von Bund und Ländern.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356389/pistorius-liess-geheimen-bundeswehrplan-vor-afd-regierungsuebernahme-aus-sachsen-anhalt-abholen"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452425/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-politik-3",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "Bundesanwaltschaft übernimmt Fall eines mutmaßlich russisch gesteuerten Brandanschlags auf Drohnenzulieferer",
+      "text": "Die Bundesanwaltschaft ermittelt gegen zwei Letten, die am 20. Dezember in Südbaden festgenommen wurden. Ihnen werden die Vorbereitung einer terroristischen Straftat und Agententätigkeit zu Sabotagezwecken vorgeworfen, hinter dem Auftrag vermuten die Ermittler staatliche russische Stellen. Bei der Firma, die Teile für militärisch nutzbare Drohnen herstellen soll, wurden Material für Brandsätze gefunden. Die Bundesregierung erwägt diplomatische Schritte.",
+      "warum_wichtig": "Der Fall könnte zu diplomatischen Folgen gegenüber Russland führen und zeigt die Sabotagegefahr für die deutsche Rüstungsindustrie.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-bundesanwaltschaft-vermutet-russland-hinter-geplantem-anschlag/100281156.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-ki-1",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "SpaceX trainierte Grok laut New York Times über ein Jahr heimlich mit Claude-Antworten",
+      "text": "Laut einem Bericht der New York Times verglichen Teams von Musks KI-Firma Antworten von Grok mit denen von Claude und luden sie teils direkt in Grok hoch. Anthropic verbietet das in seinen Nutzungsbedingungen und sperrte Zugänge, worauf Ingenieure auf Privatkonten und Drittanbieter auswichen. Nach einer Beschwerde von Anthropic beendete SpaceX die Projekte mit Hunderten Beteiligten, Anthropic darf die Nutzung künftig prüfen. Anthropic ist zugleich der größte Kunde von SpaceX, Musk spricht von einem Streit über verunreinigte Daten.",
+      "warum_wichtig": "Der Fall zeigt, wie hart um das Abschreiben bei Spitzenmodellen gestritten wird, und belastet die Geschäftsbeziehung zwischen zwei Schwergewichten.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/elon-musks-ki-firma-spacexsi-trainierte-grok-heimlich-mit-claude-antworten/"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/spacex-grok-claude-anthropic-training/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-ki-2",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "Anthropic speichert Nutzungsdaten bei Claude Opus 5.6 auch für Firmen mit Null-Datenspeicherung 30 Tage",
+      "text": "Für Opus 5.6 gilt künftig eine Speicherfrist von 30 Tagen, auch bei Firmenkunden mit Verträgen ohne Datenspeicherung. Das betrifft die API, Claude Code sowie AWS Bedrock, Google Cloud und Microsoft Foundry, Privatnutzer der Claude-Apps sind nicht betroffen. Anthropic begründet den Schritt mit dem Schutz vor Jailbreaks, staatlicher Spionage und Datenerpressung, die Daten fließen nicht ins Training ein. Wer keine Speicherung will, kann auf Opus 5.5 ausweichen oder die Beta von Enterprise Frontier Safeguards nutzen.",
+      "warum_wichtig": "Firmen mit strengen Datenschutzvorgaben müssen prüfen, ob sie Opus 5.6 weiter einsetzen dürfen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-ki-3",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "Fünf KI-Chefs sollen am 9. Februar im US-Kongress aussagen",
+      "text": "Im Energie- und Handelsausschuss des Repräsentantenhauses sollen am 9. Februar Sam Altman von OpenAI, Dario Amodei von Anthropic, Elon Musk, Sundar Pichai von Google und Mark Zuckerberg von Meta befragt werden. Es geht um Regeln und Leitplanken für KI. Die Demokraten übernehmen Anfang Jänner die Mehrheit in beiden Kammern und können damit Vorladungen aussprechen.",
+      "warum_wichtig": "Mit der neuen Mehrheit der Demokraten bekommt die Debatte über KI-Regeln in den USA mehr Gewicht.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-wirtschaft-1",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "Fed-Protokoll deutet weitere Zinserhöhungen 2027 an, Wall Street schließt im Minus",
+      "text": "Laut dem veröffentlichten Protokoll der Fed-Sitzung vom 8. und 9. Dezember sah eine deutliche Mehrheit der Notenbanker Bedarf für weitere Zinserhöhungen im Jahr 2027, weil die Inflation hoch bleibe. Dow Jones fiel um ein Prozent, S&P 500 und Nasdaq verloren je 0,8 Prozent, vor allem Technologie- und KI-Werte gaben nach. Anleger zweifeln zusätzlich an der Dauerhaftigkeit des schuldenfinanzierten Ausbaus der KI-Infrastruktur.",
+      "warum_wichtig": "Höhere Zinsen verteuern den Ausbau der KI-Rechenzentren und drücken auf die Bewertungen der Techwerte.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Duestere-Zinsaussichten-belasten-die-Wall-Street-id31691028.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus/100281136.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-wirtschaft-2",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "SK Hynix bestellt für 6,5 Milliarden Euro Chipanlagen bei ASML",
+      "text": "Der südkoreanische Speicherchip-Hersteller kauft Anlagen für 6,53 Milliarden Euro, die bis 2028 geliefert werden. Es ist der bisher größte bekannte Auftrag eines Einzelkunden bei ASML. SK Hynix will damit die durch KI getriebene Nachfrage bedienen und plant für Anfang 2027 die Eröffnung einer neuen Fabrik in Yongin für Chips für KI-Rechenzentren.",
+      "warum_wichtig": "Der Auftrag zeigt, dass die Chipindustrie ihre Kapazitäten für KI trotz Börsenzweifeln weiter massiv ausbaut.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/halbleiter-sk-hynix-bestellt-fuer-65-milliarden-euro-chipanlagen-bei-asml/100281110.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-tirol-1",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "Silvesterlauf und Bergsilvester sperren Straßen in Innsbruck, Staus am Neujahrswochenende erwartet",
+      "text": "Laut Tiroler Tageszeitung bringen Silvesterlauf und Bergsilvester Straßensperren in Innsbruck. Zum Skispringen am Bergisel werden Tausende Fans erwartet. Auch auf den Tiroler Transitrouten rechnet der ARBÖ am verlängerten Neujahrswochenende mit Staus.",
+      "warum_wichtig": "Wer am Jahreswechsel in oder durch Innsbruck unterwegs ist, muss mit Sperren und Verzögerungen rechnen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30950184/silvesterfeiern-skispringen-und-rueckreise-die-tiroler-stau-hotspots-am-neujahrswochenende"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-tirol-2",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "Flughafen Innsbruck führt ab 1. Jänner neue Lärmklassen bei den Landegebühren ein",
+      "text": "Das Entgeltmodell teilt Flugzeuge ab 45 Tonnen in fünf Lärmklassen. Laute Maschinen zahlen Zuschläge von 100 oder 250 Euro, besonders leise erhalten Abschläge von 60 oder 120 Euro. Das System muss in Summe erlösneutral bleiben, die Mehreinnahmen dürfen also nicht für zusätzlichen Lärmschutz verwendet werden.",
+      "warum_wichtig": "Nach über 20 Jahren wird das Entgeltmodell für Fluglärm in Innsbruck neu gefasst.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3385563/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-startups-1",
+      "datum": "2026-12-30",
+      "datum_bis": null,
+      "titel": "Wiener Holzbau-Scaleup Gropyus meldet auch für die Muttergesellschaft Insolvenz an",
+      "text": "Die Rettung in letzter Minute ist gescheitert: Für drei deutsche Töchter werden reguläre Insolvenzverfahren eröffnet, für die Gropyus AG in Wien soll in Kürze ein Antrag folgen. Etwa 500 Arbeitsplätze in Wien, Berlin und Richen sind betroffen. Seit 2019 flossen oder wurden rund 440 Millionen Euro zugesagt, laut Medienberichten fehlte zuletzt vor allem ein Investor, der 73 Millionen Euro nicht zahlte. Eine Sanierung per Insolvenzplan oder ein Verkauf von Geschäftsbereichen bleibt möglich.",
+      "warum_wichtig": "Trotz rund 440 Millionen Euro an Finanzierung scheitert das Unternehmen, und rund 500 Arbeitsplätze sind gefährdet.",
+      "themen": [
+        "startups",
+        "wirtschaft"
+      ],
+      "hauptthema": "startups",
+      "update": false,
+      "quellen": [
+        {
+          "name": "brutkasten",
+          "url": "https://brutkasten.com/artikel/gropyus-ag-insolvenzantrag"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/gropyus-insolvenz-muttergesellschaft-440-millionen/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
