@@ -1,0 +1,275 @@
+{
+  "format": "taeglich",
+  "titel": "Donnerstag, 31. Dezember 2026",
+  "zeitraum": {
+    "von": "2026-12-31",
+    "bis": "2026-12-31"
+  },
+  "erschienen": "2027-01-01T03:08:48+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "tirol",
+    "startups"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-31-weltpolitik-1",
+      "datum": "2026-12-31",
+      "datum_bis": null,
+      "titel": "Trump erwägt laut US-Medien neue große Angriffe auf den Iran, Teheran droht mit Gegenschlag",
+      "text": "Nach Berichten der New York Times und von Axios hat Präsident Trump am Mittwoch in Florida mit seinem Sicherheitsteam über eine Wiederaufnahme großer Kampfeinsätze gegen den Iran beraten. Eine Entscheidung sei nicht gefallen, die Berater seien uneins. Außenminister Araghchi erklärte, die iranischen Streitkräfte seien bereit; Israel erhöhte laut Medien seine Alarmbereitschaft. Der Ölpreis stieg um mehr als fünf Prozent, die Sorte Brent kostete zuletzt rund 89 Dollar je Fass.",
+      "warum_wichtig": "Eine neue Eskalation am Persischen Golf würde die Schifffahrt durch die Straße von Hormus und die Energiepreise weltweit treffen.",
+      "themen": [
+        "weltpolitik",
+        "wirtschaft"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356456/berichte-trump-erw228gt-neue-angriffe-gegen-den-iran?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-weltpolitik-2",
+      "datum": "2026-12-31",
+      "datum_bis": null,
+      "titel": "CIA-Bericht widerspricht Trumps Begründung für den Angriff auf Kuba",
+      "text": "Laut den US-Sendern CNN und CBS News kommt ein Lagebericht der CIA zu dem Schluss, dass kubanische Drohnen das US-Festland nicht hätten erreichen können. Trump hatte den Angriff auf Militäranlagen im Hafen von Havanna am Montag mit einer direkten Bedrohung für die USA begründet. Die Berichte stützen sich auf mehrere anonyme US-Beamte, eine Stellungnahme des Weißen Hauses nannten die Medien nicht.",
+      "warum_wichtig": "Die Begründung für den ersten US-Angriff auf Kuba seit Jahrzehnten gerät ins Wanken, was die Kritik im UN-Sicherheitsrat und in den Hauptstädten stärken dürfte.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356491/medien-kubas-drohnen-h228tten-usa-laut-cia-nicht-erreicht?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-weltpolitik-3",
+      "datum": "2026-12-31",
+      "datum_bis": null,
+      "titel": "Größter Gefangenenaustausch des Ukraine-Krieges abgeschlossen, zweite Waffenruhe hält weitgehend",
+      "text": "Russland und die Ukraine haben am Donnerstag nochmals je 350 Gefangene übergeben. Insgesamt kamen bei dem unter US-Vermittlung vereinbarten Austausch 3.404 Soldaten frei, so viele wie nie zuvor. Die zweite von drei 48-Stunden-Waffenruhen gilt bis zum Abend des 1. Jänner. Beide Seiten melden Verstöße, die Ukraine zählte bis zum Abend drei Tote. Die dritte Feuerpause ist für den 6. und 7. Jänner angekündigt.",
+      "warum_wichtig": "Die Feuerpausen entlasten die Bevölkerung kurz, doch niemand rechnet damit, dass sie den Krieg dem Ende näher bringen.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-politik-1",
+      "datum": "2026-12-31",
+      "datum_bis": null,
+      "titel": "Mutmaßlicher Cyberangriff auf den Brandenburger Landtag, Berliner Abgeordnetenhaus womöglich betroffen",
+      "text": "Laut Deutscher Presse-Agentur warnte der IT-Dienstleister Glomas seine Kunden, Anwendungen vom Netz zu trennen. Die Landtagsverwaltung nahm daraufhin die Parlamentsdokumentation, die Bibliothek und das Lobbyregister vorübergehend offline. Dringende Anträge laufen über eine Mailadresse. Auch das Berliner Abgeordnetenhaus könnte betroffen sein.",
+      "warum_wichtig": "Parlamente in Brandenburg und möglicherweise Berlin sind über ihren Dienstleister angreifbar, während ähnliche Angriffe in mehreren Ländern zunehmen.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-mutmasslicher-cyberangriff-auf-landtag-von-brandenburg-faz-110093143.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-politik-2",
+      "datum": "2026-12-31",
+      "datum_bis": null,
+      "titel": "SPÖ-Ministerien legen Gesetzesvorschlag gegen K.-o.-Tropfen vor",
+      "text": "Frauen-, Justiz- und Gesundheitsressort der SPÖ wollen das Neue-Psychoaktive-Substanzen-Gesetz nach deutschem Vorbild verschärfen. Der Verkauf der Industriechemikalien GBL und BDO an Privatpersonen soll verboten werden, bei Verstößen drohen bis zu 70.000 Euro Strafe, auch der unberechtigte Besitz soll strafbar werden. Der Entwurf liegt bei den Koalitionspartnern ÖVP und NEOS.",
+      "warum_wichtig": "Ohne Zustimmung von ÖVP und NEOS bleiben die beiden Substanzen in Österreich weiter frei erhältlich.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452480/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356480/ko-tropfen-sp214-legt-gesetzesvorschlag-vor?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-politik-3",
+      "datum": "2026-12-31",
+      "datum_bis": null,
+      "titel": "OSZE-Vorsitze offiziell bestätigt: Österreich führt die Organisation 2029",
+      "text": "Der amtierende Vorsitzende, der Schweizer Außenminister Cassis, gab die Reihenfolge bekannt: Norwegen 2027, Aserbaidschan 2028, Österreich 2029 und Armenien 2030. Das Außenministerium in Wien gratulierte Norwegen und sprach von einer Stärkung der Handlungsfähigkeit der OSZE.",
+      "warum_wichtig": "Österreich leitet in vier Jahren die in Wien ansässige Sicherheitsorganisation, in der auch Russland und die Ukraine vertreten sind.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452506/"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356502/vier-laender-teilen-sich-den-osze-vorsitz?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-ki-1",
+      "datum": "2026-12-31",
+      "datum_bis": null,
+      "titel": "Anthropic wehrt Hackerangriff auf seine Systeme ab, Amodei kündigt Sicherheit als oberste Priorität an",
+      "text": "Anthropic hat laut Reuters Eindringversuche bemerkt, die jenen auf Google ähnelten, über die Google am Dienstag berichtet hatte. Es gebe keine Hinweise auf gestohlenen Quellcode, Kundendaten oder Modellgewichte. Konzernchef Dario Amodei schrieb auf X, die Abwehr habe auch mit Glück zu tun gehabt. Anthropic habe bereits einige seiner besten Entwickler in die Sicherheit versetzt und wolle den Schwerpunkt im Jänner ausbauen.",
+      "warum_wichtig": "Nach dem Diebstahl von Code bei Google zeigt sich, dass auch die Anbieter von Claude Ziel solcher Angriffe sind.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Anthropic-vereitelt-Angriff-auf-KI-Systeme-id31691112.html"
+        },
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-ki-2",
+      "datum": "2026-12-31",
+      "datum_bis": null,
+      "titel": "US-Behörden nennen gefährdete Verschlüsselung, NIST verkürzt Frist für P-256 und Ed25519 auf Ende 2027",
+      "text": "NSA, CISA, NIST und zwei weitere US-Stellen erklärten, welche Verfahren wegen mathematischer Entdeckungen von KI-Laboren zügig ersetzt werden sollen. Sofort entschärft werden sollen unter anderem DSA und veraltete Diffie-Hellman-Gruppen. Die weit verbreiteten 256-Bit-Kurven P-256 und Ed25519 dürfen nach dem 31. Dezember 2027 nicht mehr für neue Signaturen und den Schlüsselaustausch genutzt werden; bisher galt 2035. Die Behörden nennen die Entdeckungen nicht.",
+      "warum_wichtig": "Browser, Messenger und Server müssen binnen eines Jahres auf quantensichere Verfahren umsteigen, ausgelöst durch Ergebnisse von KI-Forschung.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/nsa-encryption-deadline-2027/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-wirtschaft-1",
+      "datum": "2026-12-31",
+      "datum_bis": null,
+      "titel": "USA setzen Einfuhrverbot für chinesische Autos bis mindestens 2042 in Kraft",
+      "text": "Laut Weißem Haus hat Trump den überparteilich beschlossenen Connected Vehicle Security Act unterzeichnet. Er verbietet Einfuhr, Herstellung und Verkauf von Autos mit China-Bezug für mindestens 15 Jahre, das Handelsministerium kann das Verbot verlängern. Für schwere Lkw und Busse aus China gilt das Verbot bis 2032. Peking nannte den Schritt eine Politisierung des Handels und kündigte an, seine Interessen zu verteidigen.",
+      "warum_wichtig": "Chinesische Hersteller sind vom größten Automarkt der Welt auf Dauer ausgeschlossen, und der Handelsstreit mit China verschärft sich.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452493/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/us-handel-usa-verbieten-chinesische-autos-bis-2042/100281245.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-wirtschaft-2",
+      "datum": "2026-12-31",
+      "datum_bis": null,
+      "titel": "Trump verhängt Zoll auf raffiniertes Kupfer, Preis steigt um bis zu neun Prozent",
+      "text": "Per Verordnung legte Trump einen Einfuhrzoll von 15 Prozent auf raffiniertes Kupfer ab dem 1. Jänner 2027 fest, ab 1. Jänner 2028 sollen es 30 Prozent sein. Der Kupferpreis in London stieg daraufhin um bis zu neun Prozent. Größter Lieferant der USA ist mit 46 Prozent Chile.",
+      "warum_wichtig": "Kupfer ist für Stromnetze, Rechenzentren und Elektroautos zentral, ein teurerer Rohstoff verteuert diese Investitionen.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-wirtschaft-3",
+      "datum": "2026-12-31",
+      "datum_bis": null,
+      "titel": "Trump erhöht Zölle auf Autos und Autoteile aus Kanada auf 35 Prozent",
+      "text": "Laut Weißem Haus steigt der Zoll auf Pkw aus Kanada von 25 auf 35 Prozent, für wichtige Autoteile gilt derselbe Satz. Fahrzeuge und Teile, die unter das Freihandelsabkommen USMCA fallen, werden nur auf den Wert der Bestandteile besteuert, die nicht aus den USA stammen.",
+      "warum_wichtig": "Der Handelsstreit zwischen den USA und Kanada verschärft sich zum Jahreswechsel und trifft die eng verflochtene nordamerikanische Autoindustrie.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-erhoeht-zoelle-auf-autos-aus-kanada-auf-35-prozent/100281296.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452518/"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
