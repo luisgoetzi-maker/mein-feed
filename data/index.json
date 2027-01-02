@@ -1,7 +1,18 @@
 {
-  "aktualisiert": "2027-01-01T04:44:48+01:00",
+  "aktualisiert": "2027-01-02T03:11:33+01:00",
   "start": "2026-11-08",
   "ausgaben": [
+    {
+      "format": "taeglich",
+      "titel": "Freitag, 1. Jänner 2027",
+      "zeitraum": {
+        "von": "2027-01-01",
+        "bis": "2027-01-01"
+      },
+      "datei": "data/taeglich/2027-01-01.json",
+      "status": "ok",
+      "erschienen": "2027-01-02T03:08:38+01:00"
+    },
     {
       "format": "taeglich",
       "titel": "Donnerstag, 31. Dezember 2026",

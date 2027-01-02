@@ -1,0 +1,373 @@
+{
+  "format": "taeglich",
+  "titel": "Freitag, 1. Jänner 2027",
+  "zeitraum": {
+    "von": "2027-01-01",
+    "bis": "2027-01-01"
+  },
+  "erschienen": "2027-01-02T03:08:38+01:00",
+  "status": "ok",
+  "fehler": null,
+  "ruhig": [
+    "startups"
+  ],
+  "luecken": [],
+  "ausnahmen": [],
+  "meldungen": [
+    {
+      "id": "2027-01-01-weltpolitik-1",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "USA und Israel greifen erneut den Iran an",
+      "text": "Am Abend des 1. Jänner haben die USA und Israel nach eigenen Angaben erneut den Iran angegriffen, nachdem Trump einen Tag zuvor Spekulationen über baldige Angriffe zurückgewiesen hatte. Laut Trump trafen Raketen und Drohnen iranische Ziele, das US-Zentralkommando sprach von großen Kampfeinsätzen gegen die Revolutionsgarden. Explosionen gab es laut iranischen Medien in Teheran, Maschhad und Isfahan, in Maschhad nennen sie Tote und rund 20 Verletzte. Medien berichten unter Berufung auf US-Beamte, dass dabei die Superbombe MOAB eingesetzt wurde; der Iran droht mit einer harten Antwort und hat seinen Luftraum gesperrt.",
+      "warum_wichtig": "Die Eskalation erhöht die Gefahr eines offenen Krieges im Nahen Osten, Großbritannien zog bereits Botschaftspersonal aus dem Iran ab.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452593/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-usa-haben-offenbar-superbombe-moab-gegen-den-iran-eingesetzt/100136895.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-weltpolitik-2",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "USA bereiten laut Medienbericht zweite Angriffswelle gegen Kuba vor",
+      "text": "Nach dem US-Angriff auf eine Militäranlage in Havanna bereiten die USA laut „Wall Street Journal“ unter Berufung auf Regierungsvertreter eine mögliche zweite Angriffswelle vor. Das Pentagon bringe dafür Material in Stellung, Trump schließe auch Bodentruppen nicht aus. Die USA erneuerten zudem ihre weitreichenden Forderungen an Havanna, das laut BBC erklärt, die angegriffenen Drohnen seien nur zur Verteidigung gedacht. Kubas Führung zeigte sich am Jahrestag der Revolution zuversichtlich.",
+      "warum_wichtig": "Ein weiterer Angriff würde den Konflikt zwischen den USA und Kuba deutlich ausweiten, den der UN-Sicherheitsrat bereits beschäftigt.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356558/us-bericht-china-und-russland-unterst252tzen-kuba-bei-drohnen-entwicklung?ref=rss"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452589/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-weltpolitik-3",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "Ukraine: Neujahrs-Waffenruhe endet, Raketenalarm in Kiew",
+      "text": "Die zweitägige Feuerpause zwischen Russland und der Ukraine endete am 2. Jänner um 0:01 Uhr Moskauer Zeit, kurz danach warnte die ukrainische Luftabwehr vor ballistischen Raketen und Kampfdrohnen. Beide Seiten warfen sich Verstöße vor, laut ukrainischem Generalstab wurden seit Silvester mindestens sechs Zivilisten getötet; eine unabhängige Prüfung war nicht möglich. Am Silvestertag tauschten beide Seiten je 350 Gefangene aus. Putin hat Trump eine weitere kurze Feuerpause für das orthodoxe Weihnachtsfest am 6. und 7. Jänner zugesagt.",
+      "warum_wichtig": "Die kurzen Waffenruhen haben die Angriffe nicht gestoppt, ein dauerhafter Frieden ist weiter nicht in Sicht.",
+      "themen": [
+        "weltpolitik"
+      ],
+      "hauptthema": "weltpolitik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-neujahrs-waffenruhe-in-der-ukraine-beendet/100281355.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/jetzt/livebericht/3000000356505/selenskyj-erste-gripen-kampfjets-aus-schweden-im-februar?ref=rss"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452585/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-politik-1",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "EU-Verbot für russisches Flüssiggas tritt in Kraft",
+      "text": "Seit 1. Jänner darf Flüssiggas (LNG) aus Russland nicht mehr in die EU eingeführt werden. Das Verbot ist Teil des stufenweisen Ausstiegs der EU aus russischem Gas, Pipelinegas soll später folgen.",
+      "warum_wichtig": "Die EU beendet damit einen wichtigen Teil ihrer Gasimporte aus Russland und entzieht Moskau eine Einnahmequelle.",
+      "themen": [
+        "politik",
+        "wirtschaft"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Fluessiggas-darf-nun-nicht-mehr-aus-Russland-kommen-id31693493.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-politik-2",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "Mutmaßlicher Hackerangriff auf internes CDU-Portal",
+      "text": "Die CDU hat ihr internes Portal „CDU plus“ am Silvesterabend abgeschaltet und geht laut einer Sprecherin von einem Angriff aus. Unbefugte verbreiteten dort gefälschte Beiträge, die scheinbar aus Kreisverbänden stammten und Kanzler Merz kritisierten; die Kreisverbände bestreiten, sie verfasst zu haben. Zuvor war bereits von einem Cyberangriff auf Landtage in Deutschland berichtet worden. Die Behörden sind informiert, die Partei rekonstruiert den Ablauf.",
+      "warum_wichtig": "Die Angriffe treffen Parteien und Landtage gleichzeitig, Urheber und Motiv sind noch nicht geklärt.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": true,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/cyberkriminalitaet-hacker-attackieren-interne-plattform-der-cdu/100281390.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-internes-cdu-portal-offline-partei-geht-von-angriff-aus-faz-110093143.html"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-politik-3",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "Griechenland: Social-Media-Verbot für unter 15-Jährige gilt",
+      "text": "In Griechenland ist seit 1. Jänner das Verbot sozialer Netzwerke für Kinder unter 15 Jahren in Kraft. Das Parlament hatte es im Oktober beschlossen, auch mit Zustimmung der Eltern dürfen die Jugendlichen die großen Plattformen nicht nutzen. Die Plattformen sind für die Altersprüfung verantwortlich und riskieren bei Verstößen hohe Geldstrafen.",
+      "warum_wichtig": "Griechenland ist eines der ersten EU-Länder mit einem solchen Verbot und setzt andere Regierungen unter Zugzwang.",
+      "themen": [
+        "politik"
+      ],
+      "hauptthema": "politik",
+      "update": false,
+      "quellen": [
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/social-media-verbot-fuer-unter-15-jaehrige-in-griechenland-accg-201818812.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://de.euronews.com/2026/12/30/griechenland-ab-01012027-social-media-verbot-fur-kinder-unter-15"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-ki-1",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "Anthropic räumt zweiten Datenfehler bei Claude ein: Chat-Titel gingen an Sift",
+      "text": "Anthropic hat eingeräumt, von Juni 2024 bis Dezember 2026 versehentlich Titel von Chats, Projekten und Artefakten sowie Seitenadressen an den Betrugsschutzdienst Sift geschickt zu haben. Betroffen waren Claude im Web und am Desktop sowie die Web- und Desktop-Versionen von Claude Code, nicht aber die Schnittstelle für Entwickler und Cloud-Angebote. Vollständige Gespräche waren laut Anthropic nicht betroffen. Der Fehler ist behoben, Sift soll die Daten löschen und sie nicht für Training nutzen.",
+      "warum_wichtig": "Nach dem Fall Umber Finch ist es schon die zweite Datenpanne bei Claude binnen weniger Tage, Titel können auch ganze Eingaben enthalten.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": true,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/anthropic-entschuldigung-chat-titel-sift/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-ki-2",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "Grok 5 startet als Beta, liegt aber hinter Claude Opus 5.6",
+      "text": "SpaceX hat Grok 5 als Beta gestartet, ein Modell mit 1,8 Billionen Parametern. Laut Artificial Analysis erreicht es 60 Punkte im Intelligenz-Index und liegt damit hinter GPT-6.3 Astra mit 61 und Claude Opus 5.6 mit 65. Beim Programmieren-Test Terminal-Bench steigt es auf 68 Prozent, Opus 5.6 kommt auf 73,7 Prozent. Die Schnittstelle kostet in der Beta 1 Dollar je Million Eingabe-Token.",
+      "warum_wichtig": "Das Modell holt stark auf, die Spitzenplätze bei Claude und OpenAI bleiben laut dieser Auswertung aber bestehen.",
+      "themen": [
+        "ki"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "THE DECODER",
+          "url": "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-ki-3",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "China legt Entwurf für KI-Gesetz gegen Kontrollverlust vor",
+      "text": "China hat den Wortlaut eines Gesetzentwurfs veröffentlicht, nach dem KI jederzeit unter menschlicher Kontrolle bleiben muss. Anbieter müssen Vorkehrungen gegen extreme Risiken treffen, bei kritischen Systemen auch eine funktionierende Notabschaltung nachweisen. Bei Verstößen drohen Geldbußen, in schweren Fällen die Abschaltung oder Vernichtung von KI-Systemen. Es wäre der erste umfassende Rechtsrahmen für KI in China.",
+      "warum_wichtig": "Das Gesetz würde die Entwicklung von KI im zweitgrößten KI-Markt der Welt verbindlich regeln.",
+      "themen": [
+        "ki",
+        "weltpolitik"
+      ],
+      "hauptthema": "ki",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452552/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ki-gesetz-china-will-kontrollverlust-bei-ki-per-gesetz-verhindern/100281369.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-wirtschaft-1",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "Freihandelsabkommen zwischen EU und Indonesien wird angewendet",
+      "text": "Die EU und Indonesien wenden seit 1. Jänner ihr Freihandelsabkommen vorläufig an, die endgültige Zustimmung des EU-Rats fehlt noch. Zölle auf Maschinen, Elektrogeräte und die meisten Chemie- und Pharmaprodukte fallen sofort, jene auf Autos innerhalb von fünf Jahren. Die EU-Kommission erwartet binnen 15 Jahren fast 40 Prozent mehr Exporte nach Indonesien und erhofft sich besseren Zugang zu Nickel und Kobalt.",
+      "warum_wichtig": "Das Abkommen verringert die Abhängigkeit der EU von China bei Batterierohstoffen und gilt als Antwort auf die US-Zollpolitik.",
+      "themen": [
+        "wirtschaft",
+        "politik"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/welthandel-eu-und-indonesien-bauen-zoelle-ab/100281394.html"
+        },
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356532/eu-indonesien-freihandelsabkommen-in-kraft-getreten?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-wirtschaft-2",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "Südkoreas Exporte verdoppeln sich im Dezember dank KI-Chips",
+      "text": "Südkoreas Ausfuhren stiegen im Dezember um 103,3 Prozent auf 141,3 Milliarden Dollar, das größte Plus seit Jänner 1974. Die Chip-Exporte wuchsen um 258,5 Prozent auf den Rekordwert von 74,45 Milliarden Dollar, die von Computern um 421,9 Prozent, vor allem wegen KI-Servern. Volkswirte hatten im Schnitt mit einem Plus von 87,9 Prozent gerechnet.",
+      "warum_wichtig": "Die Zahlen zeigen, wie stark der Bau von KI-Rechenzentren den Welthandel mit Chips derzeit antreibt.",
+      "themen": [
+        "wirtschaft",
+        "ki"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452554/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-wirtschaft-3",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "Chinas Immobilienkrise: Evergrande-Tochter pleite, Country Garden zahlt wieder nicht",
+      "text": "Ein Gericht in Guangzhou hat die Evergrande-Immobilientochter Hengda zu Silvester für bankrott erklärt, weil sie ihre Schulden nicht mehr bezahlen kann. Der Schritt war erwartet worden. Außerdem setzt der Konzern Country Garden laut Handelsblatt erneut Zahlungen aus.",
+      "warum_wichtig": "Die Pleite gilt als Symbol der Immobilienkrise in der zweitgrößten Volkswirtschaft der Welt.",
+      "themen": [
+        "wirtschaft"
+      ],
+      "hauptthema": "wirtschaft",
+      "update": false,
+      "quellen": [
+        {
+          "name": "DER STANDARD",
+          "url": "https://www.derstandard.at/story/3000000356511/gericht-erkl228rt-evergrandes-immobilientochter-f252r-bankrott?ref=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-chinesischer-immobilienriese-country-garden-setzt-erneut-zahlungen-aus/100281360.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-tirol-1",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "Föhnsturm in Tirol: AT-Alert in Lermoos, Außerfernbahn eingestellt",
+      "text": "Bei einer Sturmwarnung der Stufe Orange mit Böen bis 110 Kilometern pro Stunde wurde am Freitagabend in Lermoos ein AT-Alert ausgelöst. Dort wurde eine Person von einem umgestürzten Baum vermutlich schwer verletzt, die Oberleitung der Außerfernbahn wurde beschädigt und der Zugverkehr eingestellt. Gesperrt waren unter anderem die Ehrwalder Straße und der Landecker Tunnel Richtung Reschenstraße nach einem Stromausfall. In Innsbruck beschädigte ein Baum die Oberleitung der Straßenbahnlinie 6.",
+      "warum_wichtig": "Die Sperren und Ausfälle betrafen Straße und Schiene im ganzen Land.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3385837/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30950310/heftiger-foehnsturm-in-tirol-at-alert-in-lermoos-ausgeloest"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-tirol-2",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "Pitztal: Zwei Tourengeher nach Lawine lebend geborgen",
+      "text": "Am Kaunergrat in St. Leonhard im Pitztal wurden zwei tschechische Tourengeher von einem Schneebrett rund 80 Meter mitgerissen. Einer wurde ganz, der andere teilweise verschüttet; beide lösten ihre Lawinenairbags aus und wurden von der Bergrettung lebend geborgen. Im Gebiet galt Lawinenwarnstufe 3 von 5. In Kühtai wurde nach einem weiteren Lawinenabgang die Suche nach möglichen Verschütteten vorerst beendet, Spuren fand man laut Tiroler Tageszeitung keine.",
+      "warum_wichtig": "Die Lawinenlage ist laut Bergrettung derzeit nicht ohne, Tourengeher sollten vorsichtig sein.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "tirol.ORF.at",
+          "url": "https://tirol.orf.at/stories/3385809/"
+        },
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30950297/grosseinsatz-auf-3100-metern-zwei-tourengeher-im-pitztal-von-lawine-mitgerissen-und-verschuettet"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-tirol-3",
+      "datum": "2027-01-01",
+      "datum_bis": null,
+      "titel": "Innsbrucker Hauptbahnhof: Rückbau fertig, Gleisumbau ab Mitte 2027",
+      "text": "Die ÖBB haben den Rückbau am Innsbrucker Hauptbahnhof im Dezember 2026 abgeschlossen und dabei rund 14.000 Quadratmeter freigemacht, auch am früheren Frachtenbahnhof. Der Gleisumbau soll ab Mitte 2027 beginnen und zwei Jahre dauern. Der erste Abschnitt umfasst fünf Abstellgleise für Nahverkehrszüge.",
+      "warum_wichtig": "Die Großbaustelle wird den Bahnknoten Innsbruck in den kommenden Jahren prägen.",
+      "themen": [
+        "tirol"
+      ],
+      "hauptthema": "tirol",
+      "update": false,
+      "quellen": [
+        {
+          "name": "Tiroler Tageszeitung",
+          "url": "https://www.tt.com/artikel/30950292/innsbrucker-hauptbahnhof-neu-rueckbau-abgeschlossen-gleisumbau-startet-2027"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "abschnitte": []
+}
